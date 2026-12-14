@@ -1,0 +1,130 @@
+#%lvsdb-klayout
+
+# Layout
+layout(
+ top(inv)
+ unit(0.001)
+
+ # Layer section
+ # This section lists the mask layers (drawing or derived) and their connections.
+
+ # Mask layers
+
+ # Mask layer connectivity
+
+ # Device class section
+ class(SKY130_FD_PR__PFET_01V8 MOS4)
+ class(SKY130_FD_PR__NFET_01V8 MOS4)
+
+ # Circuit section
+ # Circuits are the hierarchical building blocks of the netlist.
+ circuit(INV
+
+  # Nets with their geometries
+  net(1 name('A_150_95#'))
+  net(2 name('A_64_247#'))
+  net(3 name('W_N38_309#'))
+  net(4 name('A_68_95#'))
+
+  # Devices and their connections
+  device(1 SKY130_FD_PR__PFET_01V8
+   name('0')
+   param(L 150000)
+   param(W 1000000)
+   param(AS 0)
+   param(AD 0)
+   param(PS 0)
+   param(PD 0)
+   terminal(S 3)
+   terminal(G 2)
+   terminal(D 1)
+   terminal(B 3)
+  )
+  device(2 SKY130_FD_PR__NFET_01V8
+   name('1')
+   param(L 150000)
+   param(W 650000)
+   param(AS 0)
+   param(AD 0)
+   param(PS 0)
+   param(PD 0)
+   terminal(S 4)
+   terminal(G 2)
+   terminal(D 1)
+   terminal(B 4)
+  )
+
+ )
+)
+
+# Reference netlist
+reference(
+
+ # Device class section
+ class(SKY130_FD_PR__PFET_01V8 MOS4)
+ class(SKY130_FD_PR__NFET_01V8 MOS4)
+
+ # Circuit section
+ # Circuits are the hierarchical building blocks of the netlist.
+ circuit(INV
+
+  # Nets
+  net(1 name(A))
+  net(2 name(Y))
+  net(3 name(DVDD))
+  net(4 name(DGND))
+
+  # Outgoing pins and their connections to nets
+  pin(1 name(A))
+  pin(2 name(Y))
+  pin(3 name(DVDD))
+  pin(4 name(DGND))
+
+  # Devices and their connections
+  device(1 SKY130_FD_PR__PFET_01V8
+   name(M2)
+   param(L 150000)
+   param(W 1000000)
+   param(AS 0)
+   param(AD 0)
+   param(PS 0)
+   param(PD 0)
+   terminal(S 3)
+   terminal(G 1)
+   terminal(D 2)
+   terminal(B 3)
+  )
+  device(2 SKY130_FD_PR__NFET_01V8
+   name(M1)
+   param(L 150000)
+   param(W 650000)
+   param(AS 0)
+   param(AD 0)
+   param(PS 0)
+   param(PD 0)
+   terminal(S 4)
+   terminal(G 1)
+   terminal(D 2)
+   terminal(B 4)
+  )
+
+ )
+)
+
+# Cross reference
+xref(
+ circuit(INV INV match
+  xref(
+   net(1 2 match)
+   net(2 1 match)
+   net(4 4 match)
+   net(3 3 match)
+   pin(() 0 match)
+   pin(() 3 match)
+   pin(() 2 match)
+   pin(() 1 match)
+   device(2 2 match)
+   device(1 1 match)
+  )
+ )
+)

@@ -1,0 +1,16 @@
+// sch_path: /home/student/ee5311/project/pp1.sch
+subckt pp1 ( a0 a1 a2 a3 a4 a5 b0 b1 b2 b3 b4 b5 DVDD DGND p00 p10 p20 p30 p40 p50 p01 p11 p21 p31 p41 p51 p02 p12 p22 p32 p42 p52 p03 p13 p23 p33 p43 p53 p04 p14 p24 p34 p44 p54 p05 p15 p25 p35 p45 p55 a0 a1 a2 a3 a4 a5 b0 b1 b2 b3 b4 b5 DVDD DGND p00 p10 p20 p30 p40 p50 p01 p11 p21 p31 p41 p51 p02 p12 p22 p32 p42 p52 p03 p13 p23 p33 p43 p53 p04 p14 p24 p34 p44 p54 p05 p15 p25 p35 p45 'p55)'
+//.PININFO a0:I a1:I a2:I a3:I a4:I a5:I b0:I b1:I b2:I b3:I b4:I b5:I DVDD:B DGND:B p00:O p10:O p20:O p30:O p40:O p50:O p01:O p11:O p21:O p31:O p41:O p51:O p02:O p12:O p22:O p32:O p42:O p52:O p03:O p13:O p23:O p33:O p43:O p53:O p04:O p14:O p24:O p34:O p44:O p54:O p05:O p15:O p25:O p35:O p45:O p55:O a0:I a1:I a2:I a3:I a4:I a5:I b0:I b1:I b2:I b3:I b4:I b5:I DVDD:B DGND:B p00:O p10:O p20:O p30:O p40:O p50:O p01:O p11:O p21:O p31:O p41:O p51:O p02:O p12:O p22:O p32:O p42:O p52:O p03:O p13:O p23:O p33:O p43:O p53:O p04:O p14:O p24:O p34:O p44:O p54:O p05:O p15:O p25:O p35:O p45:O p55:O 
+ends 
+
+// expanding   symbol:  /home/student/ee5311/project/sch_sym_files/sch_sym_files/nand2.sym # of pins=5
+// sym_path: /home/student/ee5311/project/sch_sym_files/sch_sym_files/nand2.sym
+// sch_path: /home/student/ee5311/project/sch_sym_files/sch_sym_files/nand2.sch
+subckt nand2 ( )
+//.PININFO Y:O A:I DVDD:B DGND:B B:I 
+XM2 Y A DVDD DVDD sky130_fd_pr__pfet_01v8 L=0.15 W=1.00 nf=1 m=1 
+XM1 Y A net1 DGND sky130_fd_pr__nfet_01v8 L=0.15 W=0.65 nf=1 m=1 
+XM3 net1 B DGND DGND sky130_fd_pr__nfet_01v8 L=0.15 W=0.65 nf=1 m=1 
+XM7 Y B DVDD DVDD sky130_fd_pr__pfet_01v8 L=0.15 W=1.00 nf=1 m=1 
+ends 
+

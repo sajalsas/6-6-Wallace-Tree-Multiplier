@@ -1,0 +1,30 @@
+** sch_path: /home/student/ee5311/project/simulation.sch
+**.subckt simulation
+x1 net2 net2 net2 net2 net2 net2 net3 GND net1 net2 GND net2 GND net2 m0 m1 m2 m3 m4 m5 m6 m7 m8 m9 m10 m11 fs
+V1 net2 GND 1.8
+V2 net1 GND 0
+V3 net3 GND 1.8
+**** begin user architecture code
+
+
+.control
+tran 100p 0.1n
+plot v(m0)
+plot v(m1)
+plot v(m2)
+plot v(m3)
+plot v(m4)
+plot v(m5)
+plot v(m6)
+plot v(m7)
+plot v(m8)
+plot v(m9)
+plot v(m10)
+plot v(m11)
+.endc
+
+.lib /cad/share/pdk/sky130B/libs.tech/combined/sky130.lib.spice tt
+**** end user architecture code
+**.ends
+.GLOBAL GND
+.end

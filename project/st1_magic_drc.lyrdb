@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<report-database>
+ <description>SKY130 DRC runset (converted from magic)</description>
+ <original-file>/home/student/ee5311/project/st1.gds</original-file>
+ <generator>magic drc listall why (converted by run_magic_drc.lym)</generator>
+ <top-cell>st1</top-cell>
+ <tags>
+ </tags>
+ <categories>
+  <category>
+   <name>li.3</name>
+   <description>li.3 : min. li spacing outside or crossing areaid:ce : 0.17um</description>
+   <categories>
+   </categories>
+  </category>
+ </categories>
+ <cells>
+  <cell>
+   <name>st1</name>
+   <variant/>
+   <layout-name/>
+   <references>
+   </references>
+  </cell>
+ </cells>
+ <items>
+  <item>
+   <tags/>
+   <category>'li.3'</category>
+   <cell>st1</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>box: (-6.005,-8.595;-6.0,-8.435)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'li.3'</category>
+   <cell>st1</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>box: (-6.005,-8.425;-6.0,-8.265)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'li.3'</category>
+   <cell>st1</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>box: (-6.005,-8.435;-6.0,-8.425)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'li.3'</category>
+   <cell>st1</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>box: (-6.005,-8.265;-6.0,-8.255)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'li.3'</category>
+   <cell>st1</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>box: (-6.005,-8.255;-6.0,-8.085)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'li.3'</category>
+   <cell>st1</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>box: (-6.175,-8.255;-6.17,-8.22)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'li.3'</category>
+   <cell>st1</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>box: (-6.175,-8.265;-6.17,-8.255)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'li.3'</category>
+   <cell>st1</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>box: (-6.175,-8.425;-6.17,-8.265)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'li.3'</category>
+   <cell>st1</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>box: (-6.175,-8.435;-6.17,-8.425)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'li.3'</category>
+   <cell>st1</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>box: (-6.175,-8.48;-6.17,-8.435)</value>
+   </values>
+  </item>
+ </items>
+</report-database>

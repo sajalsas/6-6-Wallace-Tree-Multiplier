@@ -1,0 +1,25 @@
+** sch_path: /home/student/ee5311/project/sim_final.sch
+**.subckt sim_final
+V1 i1 GND 1.8
+V2 net1 GND 0
+V3 net2 GND 1.8
+x1 i1 i2 i1 i1 GND i1 net2 GND net1 GND i1 i1 GND i1 m0 m1 m2 m3 m4 m5 m6 m7 m8 m9 m10 m11 fs
+V4 i2 GND PULSE(0 1.8 0 5p 5p 5n 10n)
+**** begin user architecture code
+
+
+.include fs_extracted.spice
+.control
+tran 10p 22n
+plot v(i2) v(m11)
+meas tran rise TRIG v(i2) val=0.9 rise=1 targ v(m11) val=0.9 rise=1
+meas tran fall TRIG v(i2) val=0.9 fall=1 targ v(m11) val=0.9 fall=1
+let delay=(rise+fall)/2
+print delay
+.endc
+
+.lib /cad/share/pdk/sky130B/libs.tech/combined/sky130.lib.spice tt
+**** end user architecture code
+**.ends
+.GLOBAL GND
+.end

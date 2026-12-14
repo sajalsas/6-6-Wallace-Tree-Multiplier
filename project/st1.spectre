@@ -1,0 +1,48 @@
+// sch_path: /home/student/ee5311/project/st1.sch
+subckt st1 ( a0 a1 a2 a3 a4 a5 b0 b1 b2 b3 b4 b5 DVDD 'DGND)'
+//.PININFO a0:I a1:I a2:I a3:I a4:I a5:I b0:I b1:I b2:I b3:I b4:I b5:I DVDD:B DGND:B 
+ends 
+
+// expanding   symbol:  /home/student/ee5311/project/sch_sym_files/sch_sym_files/nand2.sym # of pins=5
+// sym_path: /home/student/ee5311/project/sch_sym_files/sch_sym_files/nand2.sym
+// sch_path: /home/student/ee5311/project/sch_sym_files/sch_sym_files/nand2.sch
+subckt nand2 ( )
+//.PININFO Y:O A:I DVDD:B DGND:B B:I 
+XM2 Y A DVDD DVDD sky130_fd_pr__pfet_01v8 L=0.15 W=1.00 nf=1 m=1 
+XM1 Y A net1 DGND sky130_fd_pr__nfet_01v8 L=0.15 W=0.65 nf=1 m=1 
+XM3 net1 B DGND DGND sky130_fd_pr__nfet_01v8 L=0.15 W=0.65 nf=1 m=1 
+XM7 Y B DVDD DVDD sky130_fd_pr__pfet_01v8 L=0.15 W=1.00 nf=1 m=1 
+ends 
+
+
+// expanding   symbol:  /home/student/ee5311/project/sch_sym_files/sch_sym_files/fa.sym # of pins=7
+// sym_path: /home/student/ee5311/project/sch_sym_files/sch_sym_files/fa.sym
+// sch_path: /home/student/ee5311/project/sch_sym_files/sch_sym_files/fa.sch
+subckt fa ( )
+//.PININFO COUTB:O CIN:I DVDD:B DGND:B SUMB:O B:I A:I 
+XM3 SUMB CIN net4 DGND sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 m=1 
+XM1 net2 A DVDD DVDD sky130_fd_pr__pfet_01v8 L=0.15 W=0.42 nf=1 m=1 
+XM2 net1 B net2 DVDD sky130_fd_pr__pfet_01v8 L=0.15 W=0.42 nf=1 m=1 
+XM4 SUMB CIN net1 DVDD sky130_fd_pr__pfet_01v8 L=0.15 W=0.42 nf=1 m=1 
+XM5 net4 B net3 DGND sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 m=1 
+XM6 net3 A DGND DGND sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 m=1 
+XM7 net5 A DVDD DVDD sky130_fd_pr__pfet_01v8 L=0.15 W=0.42 nf=1 m=1 
+XM8 net5 B DVDD DVDD sky130_fd_pr__pfet_01v8 L=0.15 W=0.42 nf=1 m=1 
+XM9 net5 CIN DVDD DVDD sky130_fd_pr__pfet_01v8 L=0.15 W=0.42 nf=1 m=1 
+XM10 SUMB COUTB net5 DVDD sky130_fd_pr__pfet_01v8 L=0.15 W=0.42 nf=1 m=1 
+XM11 net6 A DGND DGND sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 m=1 
+XM12 net6 B DGND DGND sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 m=1 
+XM13 net6 CIN DGND DGND sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 m=1 
+XM14 SUMB COUTB net6 DGND sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 m=1 
+XM15 COUTB CIN net10 DGND sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 m=1 
+XM16 net7 A DVDD DVDD sky130_fd_pr__pfet_01v8 L=0.15 W=0.42 nf=1 m=1 
+XM17 COUTB B net7 DVDD sky130_fd_pr__pfet_01v8 L=0.15 W=0.42 nf=1 m=1 
+XM18 COUTB CIN net9 DVDD sky130_fd_pr__pfet_01v8 L=0.15 W=0.42 nf=1 m=1 
+XM19 COUTB B net8 DGND sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 m=1 
+XM20 net8 A DGND DGND sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 m=1 
+XM21 net9 A DVDD DVDD sky130_fd_pr__pfet_01v8 L=0.15 W=0.42 nf=1 m=1 
+XM22 net9 B DVDD DVDD sky130_fd_pr__pfet_01v8 L=0.15 W=0.42 nf=1 m=1 
+XM23 net10 A DGND DGND sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 m=1 
+XM24 net10 B DGND DGND sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 m=1 
+ends 
+
