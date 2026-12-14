@@ -1,0 +1,1706 @@
+| units: 500000 tech: sky130A format: MIT
+x a_4857_n2385# a_4883_n1445# DVDD DVDD s=6600,266 d=5400,254 l=30 w=200 x=5039 y=-1764 sky130_fd_pr__pfet_01v8
+x a_n239_n2135# DVDD a_343_n1765# DVDD s=2268,138 d=4368,272 l=30 w=84 x=481 y=-1764 sky130_fd_pr__pfet_01v8
+x a_n3596_n397# a_n3374_n159# DGND DGND s=2268,138 d=4368,272 l=30 w=84 x=-3146 y=-158 sky130_fd_pr__nfet_01v8
+x a_n591_n895# a_699_n779# DVDD DVDD s=2268,138 d=2268,138 l=30 w=84 x=753 y=-778 sky130_fd_pr__pfet_01v8
+x a_n6382_95# a_2874_n3005# DVDD DVDD s=2268,138 d=4368,272 l=30 w=84 x=3101 y=-3004 sky130_fd_pr__pfet_01v8
+x a_2580_n3031# a_4253_n3005# DVDD DVDD s=5400,254 d=5400,254 l=30 w=200 x=4307 y=-3004 sky130_fd_pr__pfet_01v8
+x a_2396_n2411# DVDD a_2522_n2019# DVDD s=2268,138 d=2268,138 l=30 w=84 x=2665 y=-2018 sky130_fd_pr__pfet_01v8
+x a_n591_n525# DGND a_343_n159# DGND s=2268,138 d=4368,272 l=30 w=84 x=481 y=-158 sky130_fd_pr__nfet_01v8
+x a_n3668_n551# DGND a_n3011_n159# DGND s=2268,138 d=2268,138 l=30 w=84 x=-2874 y=-158 sky130_fd_pr__nfet_01v8
+x a0 a_n239_n525# DVDD DVDD s=5400,254 d=10400,504 l=30 w=200 x=-184 y=-524 sky130_fd_pr__pfet_01v8
+x a_1866_n1765# a_2415_n159# DGND DGND s=2268,138 d=2268,138 l=30 w=84 x=2469 y=-158 sky130_fd_pr__nfet_01v8
+x a_2396_n2411# a_2354_n2385# m5 DGND s=1764,126 d=2772,150 l=30 w=84 x=2396 y=-2384 sky130_fd_pr__nfet_01v8
+x a_n943_n1765# a_1124_n2385# DGND DGND s=2772,150 d=4704,280 l=30 w=84 x=1190 y=-2384 sky130_fd_pr__nfet_01v8
+x b0 DVDD a_n591_345# DVDD s=10400,504 d=5400,254 l=30 w=200 x=-620 y=345 sky130_fd_pr__pfet_01v8
+x a_n7685_n525# a_n8159_n293# DGND DGND s=10010,284 d=8320,388 l=30 w=130 x=-7196 y=-204 sky130_fd_pr__nfet_01v8
+x a_n3500_n551# a_n3542_n159# a_n4956_69# DGND s=1764,126 d=2772,150 l=30 w=84 x=-3499 y=-158 sky130_fd_pr__nfet_01v8
+x a_n5404_n889# a_n5446_n779# a_n5350_n779# DVDD s=2772,150 d=1764,126 l=30 w=84 x=-5379 y=-778 sky130_fd_pr__pfet_01v8
+x a_2194_n1791# m4 DVDD DVDD s=10400,504 d=10400,504 l=30 w=200 x=2194 y=-1764 sky130_fd_pr__pfet_01v8
+x a_n5828_n3031# DGND a_n5798_n2639# DGND s=4704,280 d=2772,150 l=30 w=84 x=-5827 y=-2638 sky130_fd_pr__nfet_01v8
+x a_1975_n1145# a_3515_n779# DVDD DVDD s=2268,138 d=2268,138 l=30 w=84 x=3569 y=-778 sky130_fd_pr__pfet_01v8
+x a2 a_n943_n205# a_n943_n525# DGND s=3510,184 d=6760,364 l=30 w=130 x=-888 y=-204 sky130_fd_pr__nfet_01v8
+x DVDD a_n3011_n779# a_n5476_n1171# DVDD s=2268,138 d=2268,138 l=30 w=84 x=-2790 y=-778 sky130_fd_pr__pfet_01v8
+x a_n3470_95# DVDD a_2415_n779# DVDD s=4368,272 d=2268,138 l=30 w=84 x=2385 y=-778 sky130_fd_pr__pfet_01v8
+x a_2580_n3031# DVDD a_2610_n3005# DVDD s=6300,318 d=2772,150 l=30 w=84 x=2580 y=-3004 sky130_fd_pr__pfet_01v8
+x a_n591_n2135# DVDD a_343_n2019# DVDD s=2268,138 d=4368,272 l=30 w=84 x=481 y=-2018 sky130_fd_pr__pfet_01v8
+x a1 a_n591_n525# DVDD DVDD s=5400,254 d=10400,504 l=30 w=200 x=-536 y=-524 sky130_fd_pr__pfet_01v8
+x a_n5476_n1171# a_n4956_n551# a_n3374_n1145# DGND s=2772,150 d=2478,143 l=30 w=84 x=-3403 y=-1144 sky130_fd_pr__nfet_01v8
+x a_n3668_n1791# DVDD a_n3011_n1765# DVDD s=2268,138 d=2268,138 l=30 w=84 x=-2874 y=-1764 sky130_fd_pr__pfet_01v8
+x a_n591_345# a_343_461# DVDD DVDD s=2268,138 d=2268,138 l=30 w=84 x=397 y=461 sky130_fd_pr__pfet_01v8
+x a_259_95# DVDD a_2767_461# DVDD s=2268,138 d=2478,143 l=30 w=84 x=2905 y=461 sky130_fd_pr__pfet_01v8
+x a_n7549_n551# a_n7685_n525# DGND DGND s=3510,184 d=3510,184 l=30 w=130 x=-7548 y=-204 sky130_fd_pr__nfet_01v8
+x a0 a_n239_n1145# a_n239_n895# DGND s=3510,184 d=6760,364 l=30 w=130 x=-184 y=-1144 sky130_fd_pr__nfet_01v8
+x a_n1295_n1765# DVDD a_169_n3005# DVDD s=6300,318 d=2520,144 l=30 w=84 x=139 y=-3004 sky130_fd_pr__pfet_01v8
+x a_n591_n2135# a_169_n2385# a_n5052_n397# DGND s=2520,144 d=2268,138 l=30 w=84 x=229 y=-2384 sky130_fd_pr__nfet_01v8
+x a_n5404_n889# a_n5182_n1145# DGND DGND s=2268,138 d=4368,272 l=30 w=84 x=-4954 y=-1144 sky130_fd_pr__nfet_01v8
+x a_1975_n1145# a_2415_n1145# a_2672_n1145# DGND s=2478,143 d=2772,150 l=30 w=84 x=2642 y=-1144 sky130_fd_pr__nfet_01v8
+x a_956_n525# a_3120_95# a_3192_95# DGND s=1764,126 d=2772,150 l=30 w=84 x=3162 y=95 sky130_fd_pr__nfet_01v8
+x a_n3596_n1637# a_n3638_n1399# a_n3542_n1399# DGND s=2772,150 d=1764,126 l=30 w=84 x=-3571 y=-1398 sky130_fd_pr__nfet_01v8
+x a_n7544_n2411# a_n7250_n2385# DGND DGND s=2478,143 d=2268,138 l=30 w=84 x=-7190 y=-2384 sky130_fd_pr__nfet_01v8
+x a_956_n2385# DGND a_1866_n2385# DGND s=6760,364 d=6760,364 l=30 w=130 x=1836 y=-2384 sky130_fd_pr__nfet_01v8
+x a_n3668_n2411# DVDD a_n3011_n2019# DVDD s=2268,138 d=2268,138 l=30 w=84 x=-2874 y=-2018 sky130_fd_pr__pfet_01v8
+x DVDD a_n3542_n1145# a_n4956_n551# DGND s=1764,126 d=2772,150 l=30 w=84 x=-3499 y=-1144 sky130_fd_pr__nfet_01v8
+x a_n8177_n1171# a_n6822_n779# DVDD DVDD s=2478,143 d=2268,138 l=30 w=84 x=-6762 y=-778 sky130_fd_pr__pfet_01v8
+x a_2580_n1791# a_2874_n1765# DVDD DVDD s=2478,143 d=2268,138 l=30 w=84 x=2933 y=-1764 sky130_fd_pr__pfet_01v8
+x a_n4956_69# a_n4467_95# a_n6580_69# DGND s=2268,138 d=2268,138 l=30 w=84 x=-4246 y=95 sky130_fd_pr__nfet_01v8
+x a_1975_n1145# DVDD a_3341_n779# DVDD s=6300,318 d=2520,144 l=30 w=84 x=3311 y=-778 sky130_fd_pr__pfet_01v8
+x a_n3668_69# a_n3374_461# DVDD DVDD s=2478,143 d=2268,138 l=30 w=84 x=-3314 y=461 sky130_fd_pr__pfet_01v8
+x a_1975_n525# a_2415_n525# a_2672_n525# DVDD s=2478,143 d=2772,150 l=30 w=84 x=2642 y=-524 sky130_fd_pr__pfet_01v8
+x DVDD DVDD a_n5534_n3005# DVDD s=2268,138 d=2268,138 l=30 w=84 x=-5390 y=-3004 sky130_fd_pr__pfet_01v8
+x a_n5828_n2411# DGND a_n5798_n2385# DGND s=4704,280 d=2772,150 l=30 w=84 x=-5827 y=-2384 sky130_fd_pr__nfet_01v8
+x a_n9234_69# DGND a_n8630_95# DGND s=2268,138 d=2268,138 l=30 w=84 x=-8486 y=95 sky130_fd_pr__nfet_01v8
+x a_n6508_351# a_n6550_461# a_n6454_461# DVDD s=2772,150 d=1764,126 l=30 w=84 x=-6483 y=461 sky130_fd_pr__pfet_01v8
+x a_n7896_n3031# DVDD a_n7866_n3005# DVDD s=6300,318 d=2772,150 l=30 w=84 x=-7895 y=-3004 sky130_fd_pr__pfet_01v8
+x a_n5052_n397# a_n4830_n525# DVDD DVDD s=2268,138 d=4368,272 l=30 w=84 x=-4602 y=-524 sky130_fd_pr__pfet_01v8
+x a_n591_n1765# a_343_n1765# DVDD DVDD s=2268,138 d=2268,138 l=30 w=84 x=397 y=-1764 sky130_fd_pr__pfet_01v8
+x DVDD a_n5702_n3005# a_n7472_n2129# DVDD s=1764,126 d=2772,150 l=30 w=84 x=-5659 y=-3004 sky130_fd_pr__pfet_01v8
+x a_n8273_n993# a_n6459_n1145# DGND DGND s=4368,272 d=2268,138 l=30 w=84 x=-6406 y=-1144 sky130_fd_pr__nfet_01v8
+x a_n8572_n1791# a_n8614_n1765# m9 DVDD s=1764,126 d=2772,150 l=30 w=84 x=-8571 y=-1764 sky130_fd_pr__pfet_01v8
+x a_n943_n2135# a_1052_n3005# a_1124_n3005# DVDD s=1764,126 d=2772,150 l=30 w=84 x=1094 y=-3004 sky130_fd_pr__pfet_01v8
+x a_2468_n2257# DVDD a_2874_n3005# DVDD s=2268,138 d=2268,138 l=30 w=84 x=3017 y=-3004 sky130_fd_pr__pfet_01v8
+x a_n591_n1765# DVDD a_699_n1765# DVDD s=2268,138 d=2478,143 l=30 w=84 x=837 y=-1764 sky130_fd_pr__pfet_01v8
+x DGND a_2327_95# a_2411_461# DVDD s=2268,138 d=2268,138 l=30 w=84 x=2381 y=461 sky130_fd_pr__pfet_01v8
+x DVDD a_3871_n525# DVDD DVDD s=2268,138 d=2268,138 l=30 w=84 x=3925 y=-524 sky130_fd_pr__pfet_01v8
+x a_n591_345# DVDD a_699_461# DVDD s=2268,138 d=2478,143 l=30 w=84 x=837 y=461 sky130_fd_pr__pfet_01v8
+x a_n239_n895# a_956_n525# a_1052_n159# DGND s=2772,150 d=1764,126 l=30 w=84 x=1022 y=-158 sky130_fd_pr__nfet_01v8
+x a_n4956_n551# a_n4998_n525# a_n6508_351# DVDD s=1764,126 d=2772,150 l=30 w=84 x=-4955 y=-524 sky130_fd_pr__pfet_01v8
+x a_n5476_n1171# a_n5182_n1145# DGND DGND s=2478,143 d=2268,138 l=30 w=84 x=-5122 y=-1144 sky130_fd_pr__nfet_01v8
+x DVDD a_n5052_351# a_343_n1399# DGND s=2268,138 d=2268,138 l=30 w=84 x=313 y=-1398 sky130_fd_pr__nfet_01v8
+x a_n3668_n1791# a_n2677_n1765# DVDD DVDD s=2520,144 d=6300,318 l=30 w=84 x=-2616 y=-1764 sky130_fd_pr__pfet_01v8
+x a_n5828_n3031# a_n5534_n2639# DGND DGND s=2478,143 d=2268,138 l=30 w=84 x=-5474 y=-2638 sky130_fd_pr__nfet_01v8
+x a_n7728_n3031# a_n7770_n2639# m11 DGND s=1764,126 d=2772,150 l=30 w=84 x=-7727 y=-2638 sky130_fd_pr__nfet_01v8
+x a_n6508_351# a_n6286_95# DGND DGND s=2268,138 d=4368,272 l=30 w=84 x=-6058 y=95 sky130_fd_pr__nfet_01v8
+x a_n3668_n551# a_n3374_n525# DVDD DVDD s=2478,143 d=2268,138 l=30 w=84 x=-3314 y=-524 sky130_fd_pr__pfet_01v8
+x a_n5052_351# a_n4467_95# DGND DGND s=4368,272 d=2268,138 l=30 w=84 x=-4414 y=95 sky130_fd_pr__nfet_01v8
+x a_4981_n2992# a_4925_n2966# DVDD DVDD s=4704,280 d=2772,150 l=30 w=84 x=4981 y=-2965 sky130_fd_pr__pfet_01v8
+x DVDD m3 a_4928_461# DVDD s=2772,150 d=1764,126 l=30 w=84 x=4898 y=461 sky130_fd_pr__pfet_01v8
+x a_n8021_n293# a_n8063_n205# a_n7967_n205# DGND s=4290,196 d=3510,184 l=30 w=130 x=-7996 y=-204 sky130_fd_pr__nfet_01v8
+x a_n3668_n551# DVDD a_n3638_n525# DVDD s=6300,318 d=2772,150 l=30 w=84 x=-3667 y=-524 sky130_fd_pr__pfet_01v8
+x a_n943_n1765# a_343_n2019# DVDD DVDD s=2268,138 d=2268,138 l=30 w=84 x=397 y=-2018 sky130_fd_pr__pfet_01v8
+x a_n239_n525# a_169_95# a_259_95# DGND s=2520,144 d=2268,138 l=30 w=84 x=229 y=95 sky130_fd_pr__nfet_01v8
+x a_n591_n525# DGND a_699_n159# DGND s=4368,272 d=2268,138 l=30 w=84 x=669 y=-158 sky130_fd_pr__nfet_01v8
+x a_n6580_n551# a_n5589_n525# DVDD DVDD s=2520,144 d=6300,318 l=30 w=84 x=-5528 y=-524 sky130_fd_pr__pfet_01v8
+x DVDD a_2652_n1637# a_4224_n525# DVDD s=2772,150 d=1764,126 l=30 w=84 x=4194 y=-524 sky130_fd_pr__pfet_01v8
+x a_n943_n1765# DVDD a_699_n2019# DVDD s=2268,138 d=2478,143 l=30 w=84 x=837 y=-2018 sky130_fd_pr__pfet_01v8
+x b1 DGND a_n239_n205# DGND s=6760,364 d=3510,184 l=30 w=130 x=-268 y=-204 sky130_fd_pr__nfet_01v8
+x a_2580_n1791# a_4253_n1765# DVDD DVDD s=5400,254 d=5400,254 l=30 w=200 x=4307 y=-1764 sky130_fd_pr__pfet_01v8
+x a_2652_n1637# a_2874_n1765# DVDD DVDD s=2268,138 d=4368,272 l=30 w=84 x=3101 y=-1764 sky130_fd_pr__pfet_01v8
+x a_n7118_n1791# DVDD a_n6683_n1765# DVDD s=5400,254 d=5400,254 l=30 w=200 x=-6712 y=-1764 sky130_fd_pr__pfet_01v8
+x a_n3668_n2411# a_n2677_n2019# DVDD DVDD s=2520,144 d=6300,318 l=30 w=84 x=-2616 y=-2018 sky130_fd_pr__pfet_01v8
+x a_n6580_69# DVDD a_n6550_461# DVDD s=6300,318 d=2772,150 l=30 w=84 x=-6579 y=461 sky130_fd_pr__pfet_01v8
+x a_n3596_n1637# a_n4406_n1791# a_n2677_n1399# DGND s=2268,138 d=2520,144 l=30 w=84 x=-2706 y=-1398 sky130_fd_pr__nfet_01v8
+x a_n8259_n525# a_n7418_n2019# a_n7930_n2411# DVDD s=1764,126 d=2772,150 l=30 w=84 x=-7375 y=-2018 sky130_fd_pr__pfet_01v8
+x a_1975_n525# a_4224_n159# a_4296_n159# DGND s=1764,126 d=2772,150 l=30 w=84 x=4266 y=-158 sky130_fd_pr__nfet_01v8
+x a_n3668_69# a_n2677_95# DGND DGND s=2520,144 d=6384,320 l=30 w=84 x=-2616 y=95 sky130_fd_pr__nfet_01v8
+x a_956_n525# DGND a_2767_95# DGND s=4368,272 d=2268,138 l=30 w=84 x=2737 y=95 sky130_fd_pr__nfet_01v8
+x a_n3596_n1637# a_n3011_n1399# DGND DGND s=4368,272 d=2268,138 l=30 w=84 x=-2958 y=-1398 sky130_fd_pr__nfet_01v8
+x a_n591_n895# a_956_n1145# a_1052_n1145# DGND s=2772,150 d=1764,126 l=30 w=84 x=1022 y=-1144 sky130_fd_pr__nfet_01v8
+x a4 a_n1647_n1145# a_n3596_n889# DGND s=3510,184 d=6760,364 l=30 w=130 x=-1592 y=-1144 sky130_fd_pr__nfet_01v8
+x a_n6580_69# a_n6286_95# DGND DGND s=2478,143 d=2268,138 l=30 w=84 x=-6226 y=95 sky130_fd_pr__nfet_01v8
+x a_n6580_n551# a_n6286_n159# DGND DGND s=2478,143 d=2268,138 l=30 w=84 x=-6226 y=-158 sky130_fd_pr__nfet_01v8
+x a_2580_n1791# DVDD a_2610_n1765# DVDD s=6300,318 d=2772,150 l=30 w=84 x=2580 y=-1764 sky130_fd_pr__pfet_01v8
+x a_n9286_95# a_n8685_n486# a_n8464_n159# DGND s=3990,179 d=2772,150 l=30 w=84 x=-8493 y=-158 sky130_fd_pr__nfet_01v8
+x a_n6580_n551# DGND a_n6550_n159# DGND s=4704,280 d=2772,150 l=30 w=84 x=-6579 y=-158 sky130_fd_pr__nfet_01v8
+x a_n5124_n551# a_n4830_n159# DGND DGND s=2478,143 d=2268,138 l=30 w=84 x=-4770 y=-158 sky130_fd_pr__nfet_01v8
+x a_n8668_n1637# a_n8710_n1765# a_n8614_n1765# DVDD s=2772,150 d=1764,126 l=30 w=84 x=-8643 y=-1764 sky130_fd_pr__pfet_01v8
+x a_n5828_n2411# a_n5534_n2385# DGND DGND s=2478,143 d=2268,138 l=30 w=84 x=-5474 y=-2384 sky130_fd_pr__nfet_01v8
+x a_n591_n1765# DVDD a_169_n1765# DVDD s=6300,318 d=2520,144 l=30 w=84 x=139 y=-1764 sky130_fd_pr__pfet_01v8
+x a_n3596_n2877# a_n3638_n3005# a_n3542_n3005# DVDD s=2772,150 d=1764,126 l=30 w=84 x=-3571 y=-3004 sky130_fd_pr__pfet_01v8
+x DGND a_2767_461# DVDD DVDD s=2268,138 d=2268,138 l=30 w=84 x=2821 y=461 sky130_fd_pr__pfet_01v8
+x a_n5828_n1791# a_n6508_n397# a_n5182_n779# DVDD s=2772,150 d=2478,143 l=30 w=84 x=-5211 y=-778 sky130_fd_pr__pfet_01v8
+x a_n591_n1765# a_1124_n1399# DGND DGND s=2772,150 d=4704,280 l=30 w=84 x=1190 y=-1398 sky130_fd_pr__nfet_01v8
+x a_n9234_69# DVDD a_n8630_461# DVDD s=2268,138 d=2268,138 l=30 w=84 x=-8486 y=461 sky130_fd_pr__pfet_01v8
+x a0 a_n239_n1445# a_n239_n1765# DGND s=3510,184 d=6760,364 l=30 w=130 x=-184 y=-1444 sky130_fd_pr__nfet_01v8
+x a_n4926_95# a_3341_n779# a_2580_n3031# DVDD s=2520,144 d=2268,138 l=30 w=84 x=3401 y=-778 sky130_fd_pr__pfet_01v8
+x a_956_n525# a_3120_461# a_3192_461# DVDD s=1764,126 d=2772,150 l=30 w=84 x=3162 y=461 sky130_fd_pr__pfet_01v8
+x a_n7118_n1791# a_n8740_n1791# DVDD DVDD s=10400,504 d=10400,504 l=30 w=200 x=-7117 y=-1764 sky130_fd_pr__pfet_01v8
+x a0 a_n239_n2135# DVDD DVDD s=5400,254 d=10400,504 l=30 w=200 x=-184 y=-2134 sky130_fd_pr__pfet_01v8
+x a_n6580_69# DGND a_n6550_95# DGND s=4704,280 d=2772,150 l=30 w=84 x=-6579 y=95 sky130_fd_pr__nfet_01v8
+x a_n4406_n3031# a_n4054_n3031# a_n3374_n2639# DGND s=2772,150 d=2478,143 l=30 w=84 x=-3403 y=-2638 sky130_fd_pr__nfet_01v8
+x a_259_95# DGND a_2767_95# DGND s=2268,138 d=2478,143 l=30 w=84 x=2905 y=95 sky130_fd_pr__nfet_01v8
+x DVDD a_n7602_n2639# DGND DGND s=2268,138 d=4368,272 l=30 w=84 x=-7374 y=-2638 sky130_fd_pr__nfet_01v8
+x a_259_n1145# a_2059_n779# DVDD DVDD s=2268,138 d=2268,138 l=30 w=84 x=2113 y=-778 sky130_fd_pr__pfet_01v8
+x a_956_n3005# DGND a_n6412_69# DGND s=6760,364 d=6760,364 l=30 w=130 x=1836 y=-2684 sky130_fd_pr__nfet_01v8
+x a_n943_n1765# DVDD a_169_n2019# DVDD s=6300,318 d=2520,144 l=30 w=84 x=139 y=-2018 sky130_fd_pr__pfet_01v8
+x a_n6508_351# a_n7549_n551# a_n5589_95# DGND s=2268,138 d=2520,144 l=30 w=84 x=-5618 y=95 sky130_fd_pr__nfet_01v8
+x a0 a_n239_95# a_n239_345# DGND s=3510,184 d=6760,364 l=30 w=130 x=-184 y=95 sky130_fd_pr__nfet_01v8
+x a_n5308_n1171# DGND a_n5182_n1145# DGND s=2268,138 d=2268,138 l=30 w=84 x=-5038 y=-1144 sky130_fd_pr__nfet_01v8
+x a_n239_n2135# a_169_n1399# a_n5052_351# DGND s=2520,144 d=2268,138 l=30 w=84 x=229 y=-1398 sky130_fd_pr__nfet_01v8
+x a_n8273_n993# a_n6822_n779# DVDD DVDD s=2268,138 d=4368,272 l=30 w=84 x=-6594 y=-778 sky130_fd_pr__pfet_01v8
+x a_n8574_n1171# a_n8883_n512# DGND DGND s=6760,364 d=6760,364 l=30 w=130 x=-8573 y=-1144 sky130_fd_pr__nfet_01v8
+x a_n5660_n1791# DVDD a_n5534_n1765# DVDD s=2268,138 d=2268,138 l=30 w=84 x=-5390 y=-1764 sky130_fd_pr__pfet_01v8
+x a_2468_n2257# m5 a_2522_n2385# DGND s=2772,150 d=2478,143 l=30 w=84 x=2492 y=-2384 sky130_fd_pr__nfet_01v8
+x a_n3668_n1171# a_n2677_n779# DVDD DVDD s=2520,144 d=6300,318 l=30 w=84 x=-2616 y=-778 sky130_fd_pr__pfet_01v8
+x a_n7472_n2129# a_n7514_n2019# a_n7418_n2019# DVDD s=2772,150 d=1764,126 l=30 w=84 x=-7447 y=-2018 sky130_fd_pr__pfet_01v8
+x a_n3500_69# DVDD a_n3374_461# DVDD s=2268,138 d=2268,138 l=30 w=84 x=-3230 y=461 sky130_fd_pr__pfet_01v8
+x a_n5660_n1791# a_n5702_n1765# a_n8273_n993# DVDD s=1764,126 d=2772,150 l=30 w=84 x=-5659 y=-1764 sky130_fd_pr__pfet_01v8
+x a_n591_n3005# a_n5404_n889# a_343_n3005# DVDD s=2268,138 d=2268,138 l=30 w=84 x=313 y=-3004 sky130_fd_pr__pfet_01v8
+x DVDD a_n3542_n2639# a_n4054_n3031# DGND s=1764,126 d=2772,150 l=30 w=84 x=-3499 y=-2638 sky130_fd_pr__nfet_01v8
+x a_4883_n1445# DVDD a_4981_n2992# DVDD s=10400,504 d=10400,504 l=30 w=200 x=5512 y=-1764 sky130_fd_pr__pfet_01v8
+x a_n4926_95# DGND a_3871_n1145# DGND s=4368,272 d=2268,138 l=30 w=84 x=3841 y=-1144 sky130_fd_pr__nfet_01v8
+x a_4981_n2992# a_4925_n2966# DGND DGND s=4368,272 d=5796,222 l=30 w=84 x=4981 y=-2638 sky130_fd_pr__nfet_01v8
+x a_n239_n2135# a_1052_n1765# a_1124_n1765# DVDD s=1764,126 d=2772,150 l=30 w=84 x=1094 y=-1764 sky130_fd_pr__pfet_01v8
+x a1 a_n591_345# DVDD DVDD s=5400,254 d=10400,504 l=30 w=200 x=-536 y=345 sky130_fd_pr__pfet_01v8
+x a1 a_n591_95# a_n591_345# DGND s=3510,184 d=6760,364 l=30 w=130 x=-536 y=95 sky130_fd_pr__nfet_01v8
+x a_n6508_n397# a_n8177_n1171# a_n5589_n525# DVDD s=2268,138 d=2520,144 l=30 w=84 x=-5618 y=-524 sky130_fd_pr__pfet_01v8
+x DGND DVDD a_2874_n1765# DVDD s=2268,138 d=2268,138 l=30 w=84 x=3017 y=-1764 sky130_fd_pr__pfet_01v8
+x a_n943_345# DVDD a_699_n525# DVDD s=2268,138 d=2478,143 l=30 w=84 x=837 y=-524 sky130_fd_pr__pfet_01v8
+x a_n7394_n1791# a_n6683_n1765# DVDD DVDD s=5400,254 d=10400,504 l=30 w=200 x=-6628 y=-1764 sky130_fd_pr__pfet_01v8
+x a_259_95# a_3192_461# DVDD DVDD s=2772,150 d=6300,318 l=30 w=84 x=3258 y=461 sky130_fd_pr__pfet_01v8
+x a_n8852_351# a_n8267_461# DVDD DVDD s=4368,272 d=2268,138 l=30 w=84 x=-8214 y=461 sky130_fd_pr__pfet_01v8
+x a_n8313_n895# a_n8063_n895# a_n8021_n293# DVDD s=10400,504 d=12000,520 l=30 w=200 x=-7820 y=-894 sky130_fd_pr__pfet_01v8
+x DVDD DVDD a_n5534_n2019# DVDD s=2268,138 d=2268,138 l=30 w=84 x=-5390 y=-2018 sky130_fd_pr__pfet_01v8
+x DVDD a_699_461# DVDD DVDD s=2268,138 d=2268,138 l=30 w=84 x=753 y=461 sky130_fd_pr__pfet_01v8
+x a_n8177_n1171# DVDD a_n7086_n779# DVDD s=6300,318 d=2772,150 l=30 w=84 x=-7115 y=-778 sky130_fd_pr__pfet_01v8
+x b2 DVDD a_n3596_n889# DVDD s=10400,504 d=5400,254 l=30 w=200 x=-1676 y=-894 sky130_fd_pr__pfet_01v8
+x a_n5828_n1791# DGND a_n5798_n1399# DGND s=4704,280 d=2772,150 l=30 w=84 x=-5827 y=-1398 sky130_fd_pr__nfet_01v8
+x a_n8924_69# DGND a_n8267_95# DGND s=2268,138 d=2268,138 l=30 w=84 x=-8130 y=95 sky130_fd_pr__nfet_01v8
+x a_n591_345# a_343_95# DGND DGND s=2268,138 d=2268,138 l=30 w=84 x=397 y=95 sky130_fd_pr__nfet_01v8
+x a_n3596_n397# a_n3374_n525# DVDD DVDD s=2268,138 d=4368,272 l=30 w=84 x=-3146 y=-524 sky130_fd_pr__pfet_01v8
+x a_n4406_n2411# a_n4054_n2411# a_n3374_n2385# DGND s=2772,150 d=2478,143 l=30 w=84 x=-3403 y=-2384 sky130_fd_pr__nfet_01v8
+x a_n591_n525# DVDD a_343_n525# DVDD s=2268,138 d=4368,272 l=30 w=84 x=481 y=-524 sky130_fd_pr__pfet_01v8
+x b2 DGND a_n943_n1145# DGND s=6760,364 d=3510,184 l=30 w=130 x=-972 y=-1144 sky130_fd_pr__nfet_01v8
+x DVDD a_n5702_n2019# a_n7394_n1791# DVDD s=1764,126 d=2772,150 l=30 w=84 x=-5659 y=-2018 sky130_fd_pr__pfet_01v8
+x a_n3668_n551# DVDD a_n3011_n525# DVDD s=2268,138 d=2268,138 l=30 w=84 x=-2874 y=-524 sky130_fd_pr__pfet_01v8
+x a_1866_n1765# a_2415_n525# DVDD DVDD s=2268,138 d=2268,138 l=30 w=84 x=2469 y=-524 sky130_fd_pr__pfet_01v8
+x a_n3596_n2877# a_n4406_n3031# a_n2677_n3005# DVDD s=2268,138 d=2520,144 l=30 w=84 x=-2706 y=-3004 sky130_fd_pr__pfet_01v8
+x a_n591_n2135# a_1052_n2019# a_1124_n2019# DVDD s=1764,126 d=2772,150 l=30 w=84 x=1094 y=-2018 sky130_fd_pr__pfet_01v8
+x a_4505_n2685# a_4883_n1445# DVDD DVDD s=5400,254 d=10400,504 l=30 w=200 x=5207 y=-1764 sky130_fd_pr__pfet_01v8
+x a_n6580_n551# a_n6508_351# a_n4830_n159# DGND s=2772,150 d=2478,143 l=30 w=84 x=-4859 y=-158 sky130_fd_pr__nfet_01v8
+x a_n3500_n551# a_n3542_n525# a_n4956_69# DVDD s=1764,126 d=2772,150 l=30 w=84 x=-3499 y=-524 sky130_fd_pr__pfet_01v8
+x a_n4054_n1171# a_n5308_n1171# DGND DGND s=6760,364 d=6760,364 l=30 w=130 x=-4053 y=-1144 sky130_fd_pr__nfet_01v8
+x a_n3596_n2877# a_n3011_n3005# DVDD DVDD s=4368,272 d=2268,138 l=30 w=84 x=-2958 y=-3004 sky130_fd_pr__pfet_01v8
+x a0 a_n239_n2385# a_n239_n2135# DGND s=3510,184 d=6760,364 l=30 w=130 x=-184 y=-2384 sky130_fd_pr__nfet_01v8
+x a3 a_n1295_95# a_n1295_345# DGND s=3510,184 d=6760,364 l=30 w=130 x=-1240 y=95 sky130_fd_pr__nfet_01v8
+x a_n3500_n2411# a_n3542_n2385# a_n4054_n2411# DGND s=1764,126 d=2772,150 l=30 w=84 x=-3499 y=-2384 sky130_fd_pr__nfet_01v8
+x a_3431_n525# a_3871_n159# a_2652_n1637# DGND s=2478,143 d=2772,150 l=30 w=84 x=4098 y=-158 sky130_fd_pr__nfet_01v8
+x a_n7925_n293# a_n8574_n1171# DVDD DVDD s=5400,254 d=10400,504 l=30 w=200 x=-7828 y=-524 sky130_fd_pr__pfet_01v8
+x a4 a_n1647_n1445# a_n3668_n1791# DGND s=3510,184 d=6760,364 l=30 w=130 x=-1592 y=-1444 sky130_fd_pr__nfet_01v8
+x a_n1295_n1765# a_1124_n3005# DVDD DVDD s=2772,150 d=6300,318 l=30 w=84 x=1190 y=-3004 sky130_fd_pr__pfet_01v8
+x a_n239_345# DGND m0 DGND s=6760,364 d=6760,364 l=30 w=130 x=1836 y=95 sky130_fd_pr__nfet_01v8
+x a4 a_n3596_n2129# DVDD DVDD s=5400,254 d=10400,504 l=30 w=200 x=-1592 y=-2134 sky130_fd_pr__pfet_01v8
+x a_n4956_69# a_n4998_461# a_n4926_95# DVDD s=1764,126 d=2772,150 l=30 w=84 x=-4955 y=461 sky130_fd_pr__pfet_01v8
+x a_n6508_n397# a_n6286_n159# DGND DGND s=2268,138 d=4368,272 l=30 w=84 x=-6058 y=-158 sky130_fd_pr__nfet_01v8
+x a_259_n1145# a_699_n1145# a_956_n1145# DGND s=2478,143 d=2772,150 l=30 w=84 x=926 y=-1144 sky130_fd_pr__nfet_01v8
+x a_n3596_n1637# a_n3638_n1765# a_n3542_n1765# DVDD s=2772,150 d=1764,126 l=30 w=84 x=-3571 y=-1764 sky130_fd_pr__pfet_01v8
+x a_n6580_n551# DGND a_n5923_n159# DGND s=2268,138 d=2268,138 l=30 w=84 x=-5786 y=-158 sky130_fd_pr__nfet_01v8
+x a_n5476_n1171# DGND a_n4819_n1145# DGND s=2268,138 d=2268,138 l=30 w=84 x=-4682 y=-1144 sky130_fd_pr__nfet_01v8
+x a_n591_n3005# a_956_n3005# a_1052_n2639# DGND s=2772,150 d=1764,126 l=30 w=84 x=1022 y=-2638 sky130_fd_pr__nfet_01v8
+x a_956_n525# a_2237_461# a_2327_95# DVDD s=2520,144 d=2268,138 l=30 w=84 x=2297 y=461 sky130_fd_pr__pfet_01v8
+x DVDD m1 a_1052_95# DGND s=2772,150 d=1764,126 l=30 w=84 x=1022 y=95 sky130_fd_pr__nfet_01v8
+x a_n591_n895# a_259_n1145# a_343_n779# DVDD s=2268,138 d=2268,138 l=30 w=84 x=313 y=-778 sky130_fd_pr__pfet_01v8
+x a3 a_n1295_n1145# a_n3500_n551# DGND s=3510,184 d=6760,364 l=30 w=130 x=-1240 y=-1144 sky130_fd_pr__nfet_01v8
+x a_n7394_n1791# a_n8668_n1637# DVDD DVDD s=10400,504 d=10400,504 l=30 w=200 x=-7393 y=-1764 sky130_fd_pr__pfet_01v8
+x a_n3596_n889# a_n5476_n1171# a_n2677_n779# DVDD s=2268,138 d=2520,144 l=30 w=84 x=-2706 y=-778 sky130_fd_pr__pfet_01v8
+x a_n3470_95# a_2768_n1145# a_2840_n1145# DGND s=1764,126 d=2772,150 l=30 w=84 x=2810 y=-1144 sky130_fd_pr__nfet_01v8
+x a_n943_n2135# a_169_n3005# a_n5404_n889# DVDD s=2520,144 d=2268,138 l=30 w=84 x=229 y=-3004 sky130_fd_pr__pfet_01v8
+x a_n6580_69# a_n4926_95# a_n4830_461# DVDD s=2772,150 d=2478,143 l=30 w=84 x=-4859 y=461 sky130_fd_pr__pfet_01v8
+x a_n6580_69# DGND a_n5923_95# DGND s=2268,138 d=2268,138 l=30 w=84 x=-5786 y=95 sky130_fd_pr__nfet_01v8
+x a_1866_n1765# a_1975_n525# a_2059_n159# DGND s=2268,138 d=2268,138 l=30 w=84 x=2029 y=-158 sky130_fd_pr__nfet_01v8
+x a_n3470_95# a_2768_n779# a_2840_n779# DVDD s=1764,126 d=2772,150 l=30 w=84 x=2810 y=-778 sky130_fd_pr__pfet_01v8
+x a2 a_n943_95# a_n943_345# DGND s=3510,184 d=6760,364 l=30 w=130 x=-888 y=95 sky130_fd_pr__nfet_01v8
+x a_n6412_n551# a_n6454_n159# a_n7645_n293# DGND s=1764,126 d=2772,150 l=30 w=84 x=-6411 y=-158 sky130_fd_pr__nfet_01v8
+x a_n5828_n1791# a_n5534_n1399# DGND DGND s=2478,143 d=2268,138 l=30 w=84 x=-5474 y=-1398 sky130_fd_pr__nfet_01v8
+x a_n943_345# DGND a_169_n159# DGND s=6384,320 d=2520,144 l=30 w=84 x=139 y=-158 sky130_fd_pr__nfet_01v8
+x a_n3668_n1171# DGND a_n3638_n1145# DGND s=4704,280 d=2772,150 l=30 w=84 x=-3667 y=-1144 sky130_fd_pr__nfet_01v8
+x a_n3596_n2129# a_n3638_n2019# a_n3542_n2019# DVDD s=2772,150 d=1764,126 l=30 w=84 x=-3571 y=-2018 sky130_fd_pr__pfet_01v8
+x a_n7544_n2411# a_n6553_n2385# DGND DGND s=2520,144 d=6384,320 l=30 w=84 x=-6492 y=-2384 sky130_fd_pr__nfet_01v8
+x a_n3596_351# a_n3011_461# DVDD DVDD s=4368,272 d=2268,138 l=30 w=84 x=-2958 y=461 sky130_fd_pr__pfet_01v8
+x a_n8159_n293# a_n8574_n1171# a_n8063_n205# DGND s=7800,380 d=4290,196 l=30 w=130 x=-8092 y=-204 sky130_fd_pr__nfet_01v8
+x a_n5124_n551# DGND a_n5094_n159# DGND s=4704,280 d=2772,150 l=30 w=84 x=-5123 y=-158 sky130_fd_pr__nfet_01v8
+x a_956_n3005# DVDD a_n6412_69# DVDD s=10400,504 d=10400,504 l=30 w=200 x=1836 y=-3004 sky130_fd_pr__pfet_01v8
+x a_n6382_95# a_2610_n2639# a_2706_n2639# DGND s=2772,150 d=1764,126 l=30 w=84 x=2676 y=-2638 sky130_fd_pr__nfet_01v8
+x b0 DVDD a_n943_345# DVDD s=10400,504 d=5400,254 l=30 w=200 x=-972 y=345 sky130_fd_pr__pfet_01v8
+x DVDD a_5179_n2966# a_5400_n2639# DGND s=3990,179 d=2772,150 l=30 w=84 x=5370 y=-2638 sky130_fd_pr__nfet_01v8
+x a_n239_n895# a_956_n525# a_1052_n525# DVDD s=2772,150 d=1764,126 l=30 w=84 x=1022 y=-524 sky130_fd_pr__pfet_01v8
+x a_n5308_n1171# DVDD a_n5182_n779# DVDD s=2268,138 d=2268,138 l=30 w=84 x=-5038 y=-778 sky130_fd_pr__pfet_01v8
+x a2 a_n943_n1145# a_n3500_69# DGND s=3510,184 d=6760,364 l=30 w=130 x=-888 y=-1144 sky130_fd_pr__nfet_01v8
+x DVDD a_n5052_351# a_343_n1765# DVDD s=2268,138 d=2268,138 l=30 w=84 x=313 y=-1764 sky130_fd_pr__pfet_01v8
+x a_n5404_n889# a_n4819_n779# DVDD DVDD s=4368,272 d=2268,138 l=30 w=84 x=-4766 y=-778 sky130_fd_pr__pfet_01v8
+x a_n5828_n3031# DVDD a_n5798_n3005# DVDD s=6300,318 d=2772,150 l=30 w=84 x=-5827 y=-3004 sky130_fd_pr__pfet_01v8
+x a_2300_n2129# a_2522_n2019# DVDD DVDD s=2268,138 d=4368,272 l=30 w=84 x=2749 y=-2018 sky130_fd_pr__pfet_01v8
+x a_1975_n1145# a_4296_n779# DVDD DVDD s=2772,150 d=6300,318 l=30 w=84 x=4362 y=-778 sky130_fd_pr__pfet_01v8
+x a_2228_n2411# DGND a_2258_n2385# DGND s=4704,280 d=2772,150 l=30 w=84 x=2228 y=-2384 sky130_fd_pr__nfet_01v8
+x a_n239_n3005# a_956_n2385# a_1052_n2385# DGND s=2772,150 d=1764,126 l=30 w=84 x=1022 y=-2384 sky130_fd_pr__nfet_01v8
+x a_n8924_69# DVDD a_n8267_461# DVDD s=2268,138 d=2268,138 l=30 w=84 x=-8130 y=461 sky130_fd_pr__pfet_01v8
+x a_n591_n525# DVDD a_699_n525# DVDD s=4368,272 d=2268,138 l=30 w=84 x=669 y=-524 sky130_fd_pr__pfet_01v8
+x a_n7502_n1171# m8 DVDD DVDD s=10400,504 d=10400,504 l=30 w=200 x=-7501 y=-894 sky130_fd_pr__pfet_01v8
+x a4 a_n1647_n2385# a_n3596_n2129# DGND s=3510,184 d=6760,364 l=30 w=130 x=-1592 y=-2384 sky130_fd_pr__nfet_01v8
+x a4 a_n1647_95# a_n3668_69# DGND s=3510,184 d=6760,364 l=30 w=130 x=-1592 y=95 sky130_fd_pr__nfet_01v8
+x b1 DVDD a_n3596_n397# DVDD s=10400,504 d=5400,254 l=30 w=200 x=-1676 y=-524 sky130_fd_pr__pfet_01v8
+x a_n8177_n1171# DVDD a_n6459_n779# DVDD s=2268,138 d=2268,138 l=30 w=84 x=-6322 y=-778 sky130_fd_pr__pfet_01v8
+x a_956_n525# DVDD a_2767_461# DVDD s=4368,272 d=2268,138 l=30 w=84 x=2737 y=461 sky130_fd_pr__pfet_01v8
+x DGND a_2327_95# a_2411_95# DGND s=2268,138 d=2268,138 l=30 w=84 x=2381 y=95 sky130_fd_pr__nfet_01v8
+x a_n5476_n1171# a_n4485_n1145# DGND DGND s=2520,144 d=6384,320 l=30 w=84 x=-4424 y=-1144 sky130_fd_pr__nfet_01v8
+x a2 a_n3500_69# DVDD DVDD s=5400,254 d=10400,504 l=30 w=200 x=-888 y=-894 sky130_fd_pr__pfet_01v8
+x a_n239_n3005# a_n5052_n397# a_343_n2019# DVDD s=2268,138 d=2268,138 l=30 w=84 x=313 y=-2018 sky130_fd_pr__pfet_01v8
+x a_n3596_n1637# a_n4406_n1791# a_n2677_n1765# DVDD s=2268,138 d=2520,144 l=30 w=84 x=-2706 y=-1764 sky130_fd_pr__pfet_01v8
+x a_n5828_n3031# a_n4837_n2639# DGND DGND s=2520,144 d=6384,320 l=30 w=84 x=-4776 y=-2638 sky130_fd_pr__nfet_01v8
+x a_1975_n525# a_4224_n525# a_4296_n525# DVDD s=1764,126 d=2772,150 l=30 w=84 x=4266 y=-524 sky130_fd_pr__pfet_01v8
+x b3 DGND a_n943_n1445# DGND s=6760,364 d=3510,184 l=30 w=130 x=-972 y=-1444 sky130_fd_pr__nfet_01v8
+x a_n3596_n1637# a_n3011_n1765# DVDD DVDD s=4368,272 d=2268,138 l=30 w=84 x=-2958 y=-1764 sky130_fd_pr__pfet_01v8
+x b4 DVDD a_n943_n2135# DVDD s=10400,504 d=5400,254 l=30 w=200 x=-972 y=-2134 sky130_fd_pr__pfet_01v8
+x a_n6933_n1765# a_n6683_n1765# a_n7925_n293# DVDD s=10400,504 d=12000,520 l=30 w=200 x=-6440 y=-1764 sky130_fd_pr__pfet_01v8
+x a5 a_n1999_95# a_n3668_n551# DGND s=3510,184 d=6760,364 l=30 w=130 x=-1944 y=95 sky130_fd_pr__nfet_01v8
+x a_n6580_n551# a_n6286_n525# DVDD DVDD s=2478,143 d=2268,138 l=30 w=84 x=-6226 y=-524 sky130_fd_pr__pfet_01v8
+x a_n4054_n1791# a_n6412_n551# DGND DGND s=6760,364 d=6760,364 l=30 w=130 x=-4053 y=-1444 sky130_fd_pr__nfet_01v8
+x a0 a_n239_n2685# a_n239_n3005# DGND s=3510,184 d=6760,364 l=30 w=130 x=-184 y=-2684 sky130_fd_pr__nfet_01v8
+x a_n5124_69# a_n3470_95# a_n3374_95# DGND s=2772,150 d=2478,143 l=30 w=84 x=-3403 y=95 sky130_fd_pr__nfet_01v8
+x a_n5308_n1171# a_n4819_n1145# a_n5828_n1791# DGND s=2268,138 d=2268,138 l=30 w=84 x=-4598 y=-1144 sky130_fd_pr__nfet_01v8
+x a_n4054_n2411# a_n5660_n1791# DVDD DVDD s=10400,504 d=10400,504 l=30 w=200 x=-4053 y=-2134 sky130_fd_pr__pfet_01v8
+x b2 DGND a_n239_n1145# DGND s=6760,364 d=3510,184 l=30 w=130 x=-268 y=-1144 sky130_fd_pr__nfet_01v8
+x a_n7544_n2411# DVDD a_n7514_n2019# DVDD s=6300,318 d=2772,150 l=30 w=84 x=-7543 y=-2018 sky130_fd_pr__pfet_01v8
+x a_n5124_n551# a_n4830_n525# DVDD DVDD s=2478,143 d=2268,138 l=30 w=84 x=-4770 y=-524 sky130_fd_pr__pfet_01v8
+x b2 DGND a_n591_n1145# DGND s=6760,364 d=3510,184 l=30 w=130 x=-620 y=-1144 sky130_fd_pr__nfet_01v8
+x a_n4406_n1791# a_n4054_n1791# a_n3374_n1399# DGND s=2772,150 d=2478,143 l=30 w=84 x=-3403 y=-1398 sky130_fd_pr__nfet_01v8
+x a_n7472_n2129# a_n7250_n2385# DGND DGND s=2268,138 d=4368,272 l=30 w=84 x=-7022 y=-2384 sky130_fd_pr__nfet_01v8
+x a_n6580_n551# DVDD a_n6550_n525# DVDD s=6300,318 d=2772,150 l=30 w=84 x=-6579 y=-524 sky130_fd_pr__pfet_01v8
+x a_n8177_n1171# a_n6125_n779# DVDD DVDD s=2520,144 d=6300,318 l=30 w=84 x=-6064 y=-778 sky130_fd_pr__pfet_01v8
+x a_n3596_n2129# a_n4406_n2411# a_n2677_n2019# DVDD s=2268,138 d=2520,144 l=30 w=84 x=-2706 y=-2018 sky130_fd_pr__pfet_01v8
+x a_2468_n2257# a_2706_n2639# a_2194_n3031# DGND s=1764,126 d=2772,150 l=30 w=84 x=2748 y=-2638 sky130_fd_pr__nfet_01v8
+x a_n591_n1765# a_1124_n1765# DVDD DVDD s=2772,150 d=6300,318 l=30 w=84 x=1190 y=-1764 sky130_fd_pr__pfet_01v8
+x a_n5124_69# a_n4133_95# DGND DGND s=2520,144 d=6384,320 l=30 w=84 x=-4072 y=95 sky130_fd_pr__nfet_01v8
+x a_n943_345# a_1124_n159# DGND DGND s=2772,150 d=4704,280 l=30 w=84 x=1190 y=-158 sky130_fd_pr__nfet_01v8
+x a_n3596_n2129# a_n3011_n2019# DVDD DVDD s=4368,272 d=2268,138 l=30 w=84 x=-2958 y=-2018 sky130_fd_pr__pfet_01v8
+x a_n3596_351# a_n3374_461# DVDD DVDD s=2268,138 d=4368,272 l=30 w=84 x=-3146 y=461 sky130_fd_pr__pfet_01v8
+x a_n591_345# a_1124_95# DGND DGND s=2772,150 d=4704,280 l=30 w=84 x=1190 y=95 sky130_fd_pr__nfet_01v8
+x a_n5124_n551# a_n4956_69# a_n3374_n159# DGND s=2772,150 d=2478,143 l=30 w=84 x=-3403 y=-158 sky130_fd_pr__nfet_01v8
+x a_n591_n525# a_169_n159# a_259_n525# DGND s=2520,144 d=2268,138 l=30 w=84 x=229 y=-158 sky130_fd_pr__nfet_01v8
+x a_n3500_n1791# a_n3542_n1399# a_n4054_n1791# DGND s=1764,126 d=2772,150 l=30 w=84 x=-3499 y=-1398 sky130_fd_pr__nfet_01v8
+x a_n5828_n3031# a_n5534_n3005# DVDD DVDD s=2478,143 d=2268,138 l=30 w=84 x=-5474 y=-3004 sky130_fd_pr__pfet_01v8
+x a_n7728_n3031# a_n7770_n3005# m11 DVDD s=1764,126 d=2772,150 l=30 w=84 x=-7727 y=-3004 sky130_fd_pr__pfet_01v8
+x a_2327_95# DGND a_4575_95# DGND s=4368,272 d=2268,138 l=30 w=84 x=4545 y=95 sky130_fd_pr__nfet_01v8
+x a3 a_n1295_n1445# a_n1295_n1765# DGND s=3510,184 d=6760,364 l=30 w=130 x=-1240 y=-1444 sky130_fd_pr__nfet_01v8
+x a_n239_n2135# a_169_n1765# a_n5052_351# DVDD s=2520,144 d=2268,138 l=30 w=84 x=229 y=-1764 sky130_fd_pr__pfet_01v8
+x a_n5828_n2411# a_n4837_n2385# DGND DGND s=2520,144 d=6384,320 l=30 w=84 x=-4776 y=-2384 sky130_fd_pr__nfet_01v8
+x a_n239_n525# DVDD a_699_461# DVDD s=4368,272 d=2268,138 l=30 w=84 x=669 y=461 sky130_fd_pr__pfet_01v8
+x a_2396_n2411# a_2354_n2019# m5 DVDD s=1764,126 d=2772,150 l=30 w=84 x=2396 y=-2018 sky130_fd_pr__pfet_01v8
+x a_n943_n1765# a_1124_n2019# DVDD DVDD s=2772,150 d=6300,318 l=30 w=84 x=1190 y=-2018 sky130_fd_pr__pfet_01v8
+x a3 a_n3596_n1637# DVDD DVDD s=5400,254 d=10400,504 l=30 w=200 x=-1240 y=-2134 sky130_fd_pr__pfet_01v8
+x a_n8643_n257# a_n8685_n486# a_n8471_n486# DVDD s=7728,268 d=3066,157 l=30 w=84 x=-8500 y=-485 sky130_fd_pr__pfet_01v8
+x a5 a_n3668_n551# DVDD DVDD s=5400,254 d=10400,504 l=30 w=200 x=-1944 y=345 sky130_fd_pr__pfet_01v8
+x a_n8883_n512# a_n8471_n486# DVDD DVDD s=3066,157 d=6334,279 l=30 w=84 x=-8397 y=-485 sky130_fd_pr__pfet_01v8
+x a_n7896_n3031# a_n7602_n2639# DGND DGND s=2478,143 d=2268,138 l=30 w=84 x=-7542 y=-2638 sky130_fd_pr__nfet_01v8
+x a_1975_n1145# a_2415_n779# a_2672_n1145# DVDD s=2478,143 d=2772,150 l=30 w=84 x=2642 y=-778 sky130_fd_pr__pfet_01v8
+x a_n5404_n889# a_699_n2639# a_956_n3005# DGND s=2478,143 d=2772,150 l=30 w=84 x=926 y=-2638 sky130_fd_pr__nfet_01v8
+x a_n5756_n2877# a_n5534_n2639# DGND DGND s=2268,138 d=4368,272 l=30 w=84 x=-5306 y=-2638 sky130_fd_pr__nfet_01v8
+x a_n239_345# DVDD m0 DVDD s=10400,504 d=10400,504 l=30 w=200 x=1836 y=345 sky130_fd_pr__pfet_01v8
+x a_n8273_n993# a_n7086_n1145# a_n6990_n1145# DGND s=2772,150 d=1764,126 l=30 w=84 x=-7019 y=-1144 sky130_fd_pr__nfet_01v8
+x a_n239_n1765# DVDD a_1866_n1765# DVDD s=10400,504 d=10400,504 l=30 w=200 x=1836 y=-1764 sky130_fd_pr__pfet_01v8
+x a_n3668_69# DVDD a_n3011_461# DVDD s=2268,138 d=2268,138 l=30 w=84 x=-2874 y=461 sky130_fd_pr__pfet_01v8
+x b4 DGND a_n943_n2385# DGND s=6760,364 d=3510,184 l=30 w=130 x=-972 y=-2384 sky130_fd_pr__nfet_01v8
+x a_n5124_n551# DGND a_n4467_n159# DGND s=2268,138 d=2268,138 l=30 w=84 x=-4330 y=-158 sky130_fd_pr__nfet_01v8
+x a_n6412_69# a_n5923_461# a_n7549_n551# DVDD s=2268,138 d=2268,138 l=30 w=84 x=-5702 y=461 sky130_fd_pr__pfet_01v8
+x DVDD m3 a_4928_95# DGND s=2772,150 d=1764,126 l=30 w=84 x=4898 y=95 sky130_fd_pr__nfet_01v8
+x a_1866_n2385# a_3871_n779# DVDD DVDD s=2268,138 d=2268,138 l=30 w=84 x=3925 y=-778 sky130_fd_pr__pfet_01v8
+x a_n591_n2135# a_169_n2019# a_n5052_n397# DVDD s=2520,144 d=2268,138 l=30 w=84 x=229 y=-2018 sky130_fd_pr__pfet_01v8
+x b2 DVDD a_n239_n895# DVDD s=10400,504 d=5400,254 l=30 w=200 x=-268 y=-894 sky130_fd_pr__pfet_01v8
+x a_n4054_n2411# a_n5660_n1791# DGND DGND s=6760,364 d=6760,364 l=30 w=130 x=-4053 y=-2384 sky130_fd_pr__nfet_01v8
+x a_1975_n525# DGND a_3515_n159# DGND s=2268,138 d=4368,272 l=30 w=84 x=3653 y=-158 sky130_fd_pr__nfet_01v8
+x a2 a_n943_n1445# a_n943_n1765# DGND s=3510,184 d=6760,364 l=30 w=130 x=-888 y=-1444 sky130_fd_pr__nfet_01v8
+x a_2672_n525# DGND a_4575_95# DGND s=2268,138 d=2478,143 l=30 w=84 x=4713 y=95 sky130_fd_pr__nfet_01v8
+x a_n3668_n1171# a_n3374_n779# DVDD DVDD s=2478,143 d=2268,138 l=30 w=84 x=-3314 y=-778 sky130_fd_pr__pfet_01v8
+x a_n5828_n1791# DVDD a_n5798_n1765# DVDD s=6300,318 d=2772,150 l=30 w=84 x=-5827 y=-1764 sky130_fd_pr__pfet_01v8
+x a_n3668_n3031# DGND a_n3638_n2639# DGND s=4704,280 d=2772,150 l=30 w=84 x=-3667 y=-2638 sky130_fd_pr__nfet_01v8
+x a2 a_n943_n2135# DVDD DVDD s=5400,254 d=10400,504 l=30 w=200 x=-888 y=-2134 sky130_fd_pr__pfet_01v8
+x a_n7544_n2411# a_n7250_n2019# DVDD DVDD s=2478,143 d=2268,138 l=30 w=84 x=-7190 y=-2018 sky130_fd_pr__pfet_01v8
+x a_n7930_n2411# m10 DVDD DVDD s=10400,504 d=10400,504 l=30 w=200 x=-7929 y=-2134 sky130_fd_pr__pfet_01v8
+x a_n5308_n1171# a_n4819_n779# a_n5828_n1791# DVDD s=2268,138 d=2268,138 l=30 w=84 x=-4598 y=-778 sky130_fd_pr__pfet_01v8
+x a_n3668_n1171# DVDD a_n3638_n779# DVDD s=6300,318 d=2772,150 l=30 w=84 x=-3667 y=-778 sky130_fd_pr__pfet_01v8
+x DGND a_3024_95# a_3120_461# DVDD s=2772,150 d=1764,126 l=30 w=84 x=3090 y=461 sky130_fd_pr__pfet_01v8
+x a_n6580_n551# a_n6508_351# a_n4830_n525# DVDD s=2772,150 d=2478,143 l=30 w=84 x=-4859 y=-524 sky130_fd_pr__pfet_01v8
+x a1 a_n591_n1145# a_n591_n895# DGND s=3510,184 d=6760,364 l=30 w=130 x=-536 y=-1144 sky130_fd_pr__nfet_01v8
+x a_1866_n2385# a_3650_n2411# a_4224_n779# DVDD s=2772,150 d=1764,126 l=30 w=84 x=4194 y=-778 sky130_fd_pr__pfet_01v8
+x a4 a_n1647_n2685# a_n3596_n2877# DGND s=3510,184 d=6760,364 l=30 w=130 x=-1592 y=-2684 sky130_fd_pr__nfet_01v8
+x a_n5124_n551# a_n4133_n159# DGND DGND s=2520,144 d=6384,320 l=30 w=84 x=-4072 y=-158 sky130_fd_pr__nfet_01v8
+x a2 a_n943_n525# DVDD DVDD s=5400,254 d=10400,504 l=30 w=200 x=-888 y=-524 sky130_fd_pr__pfet_01v8
+x b2 DGND a_n1647_n1145# DGND s=6760,364 d=3510,184 l=30 w=130 x=-1676 y=-1144 sky130_fd_pr__nfet_01v8
+x a_n8273_n993# a_n8572_n1791# a_n6125_n779# DVDD s=2268,138 d=2520,144 l=30 w=84 x=-6154 y=-778 sky130_fd_pr__pfet_01v8
+x a_n5828_n2411# DVDD a_n5798_n2019# DVDD s=6300,318 d=2772,150 l=30 w=84 x=-5827 y=-2018 sky130_fd_pr__pfet_01v8
+x a_n8924_69# a_n7933_95# DGND DGND s=2520,144 d=6384,320 l=30 w=84 x=-7872 y=95 sky130_fd_pr__nfet_01v8
+x a_n3596_351# a_n3638_95# a_n3542_95# DGND s=2772,150 d=1764,126 l=30 w=84 x=-3571 y=95 sky130_fd_pr__nfet_01v8
+x a_n5052_n397# a_699_n2385# a_956_n2385# DGND s=2478,143 d=2772,150 l=30 w=84 x=926 y=-2384 sky130_fd_pr__nfet_01v8
+x a_n5756_n2129# a_n5534_n2385# DGND DGND s=2268,138 d=4368,272 l=30 w=84 x=-5306 y=-2384 sky130_fd_pr__nfet_01v8
+x a_n4406_n3031# a_n4054_n3031# a_n3374_n3005# DVDD s=2772,150 d=2478,143 l=30 w=84 x=-3403 y=-3004 sky130_fd_pr__pfet_01v8
+x a_n7549_n551# a_n7603_n525# DVDD DVDD s=5400,254 d=5400,254 l=30 w=200 x=-7548 y=-524 sky130_fd_pr__pfet_01v8
+x a_3431_n525# a_3871_n525# a_2652_n1637# DVDD s=2478,143 d=2772,150 l=30 w=84 x=4098 y=-524 sky130_fd_pr__pfet_01v8
+x DVDD a_956_n1765# a_1052_n1399# DGND s=2772,150 d=1764,126 l=30 w=84 x=1022 y=-1398 sky130_fd_pr__nfet_01v8
+x DVDD a_n7602_n3005# DVDD DVDD s=2268,138 d=4368,272 l=30 w=84 x=-7374 y=-3004 sky130_fd_pr__pfet_01v8
+x a3 a_n1295_n2385# a_n3596_n1637# DGND s=3510,184 d=6760,364 l=30 w=130 x=-1240 y=-2384 sky130_fd_pr__nfet_01v8
+x b1 DGND a_n1999_n205# DGND s=6760,364 d=3510,184 l=30 w=130 x=-2028 y=-204 sky130_fd_pr__nfet_01v8
+x a_n6508_n397# a_n6286_n525# DVDD DVDD s=2268,138 d=4368,272 l=30 w=84 x=-6058 y=-524 sky130_fd_pr__pfet_01v8
+x a0 a_n239_n3005# DVDD DVDD s=5400,254 d=10400,504 l=30 w=200 x=-184 y=-3004 sky130_fd_pr__pfet_01v8
+x b3 DGND a_n239_n1445# DGND s=6760,364 d=3510,184 l=30 w=130 x=-268 y=-1444 sky130_fd_pr__nfet_01v8
+x a_2580_n1791# a_4575_461# m3 DVDD s=2478,143 d=2772,150 l=30 w=84 x=4802 y=461 sky130_fd_pr__pfet_01v8
+x b3 DGND a_n591_n1445# DGND s=6760,364 d=3510,184 l=30 w=130 x=-620 y=-1444 sky130_fd_pr__nfet_01v8
+x b4 DVDD a_n239_n2135# DVDD s=10400,504 d=5400,254 l=30 w=200 x=-268 y=-2134 sky130_fd_pr__pfet_01v8
+x a_n7685_n525# a_n7435_n525# a_n8159_n293# DVDD s=10400,504 d=12000,520 l=30 w=200 x=-7192 y=-524 sky130_fd_pr__pfet_01v8
+x a_n6580_n551# DVDD a_n5923_n525# DVDD s=2268,138 d=2268,138 l=30 w=84 x=-5786 y=-524 sky130_fd_pr__pfet_01v8
+x a_n3668_n2411# DGND a_n3638_n2385# DGND s=4704,280 d=2772,150 l=30 w=84 x=-3667 y=-2384 sky130_fd_pr__nfet_01v8
+x b4 DVDD a_n591_n2135# DVDD s=10400,504 d=5400,254 l=30 w=200 x=-620 y=-2134 sky130_fd_pr__pfet_01v8
+x a_n8273_n993# a_n8313_n895# a_n8231_n895# DVDD s=10400,504 d=5400,254 l=30 w=200 x=-8260 y=-894 sky130_fd_pr__pfet_01v8
+x a_n7728_n3031# DGND a_n7602_n2639# DGND s=2268,138 d=2268,138 l=30 w=84 x=-7458 y=-2638 sky130_fd_pr__nfet_01v8
+x a2 a_n943_345# DVDD DVDD s=5400,254 d=10400,504 l=30 w=200 x=-888 y=345 sky130_fd_pr__pfet_01v8
+x a_259_n525# a_699_n159# a_956_n525# DGND s=2478,143 d=2772,150 l=30 w=84 x=926 y=-158 sky130_fd_pr__nfet_01v8
+x a_1975_n1145# DGND a_3341_n1145# DGND s=6384,320 d=2520,144 l=30 w=84 x=3311 y=-1144 sky130_fd_pr__nfet_01v8
+x DVDD a_n3542_n3005# a_n4054_n3031# DVDD s=1764,126 d=2772,150 l=30 w=84 x=-3499 y=-3004 sky130_fd_pr__pfet_01v8
+x a_2652_n1637# a_2610_n1399# a_2706_n1399# DGND s=2772,150 d=1764,126 l=30 w=84 x=2676 y=-1398 sky130_fd_pr__nfet_01v8
+x a_4925_n2966# DVDD a_5107_n2966# DVDD s=2772,150 d=1764,126 l=30 w=84 x=5077 y=-2965 sky130_fd_pr__pfet_01v8
+x DVDD a_n5171_n2639# a_n6474_n3031# DGND s=2268,138 d=2268,138 l=30 w=84 x=-4950 y=-2638 sky130_fd_pr__nfet_01v8
+x a_2300_n2129# a_2258_n2385# a_2354_n2385# DGND s=2772,150 d=1764,126 l=30 w=84 x=2324 y=-2384 sky130_fd_pr__nfet_01v8
+x a_n8883_n512# a_n8464_n159# DGND DGND s=2772,150 d=4514,209 l=30 w=84 x=-8397 y=-158 sky130_fd_pr__nfet_01v8
+x a_n6412_n551# a_n6454_n525# a_n7645_n293# DVDD s=1764,126 d=2772,150 l=30 w=84 x=-6411 y=-524 sky130_fd_pr__pfet_01v8
+x a_1866_n1765# a_1975_n525# a_2059_n525# DVDD s=2268,138 d=2268,138 l=30 w=84 x=2029 y=-524 sky130_fd_pr__pfet_01v8
+x a2 a_n943_n2385# a_n943_n2135# DGND s=3510,184 d=6760,364 l=30 w=130 x=-888 y=-2384 sky130_fd_pr__nfet_01v8
+x a_n5828_n1791# a_n5534_n1765# DVDD DVDD s=2478,143 d=2268,138 l=30 w=84 x=-5474 y=-1764 sky130_fd_pr__pfet_01v8
+x a_n7930_n2411# m10 DGND DGND s=6760,364 d=6760,364 l=30 w=130 x=-7929 y=-2384 sky130_fd_pr__nfet_01v8
+x a_n8740_n1791# DGND a_n8710_n1399# DGND s=4704,280 d=2772,150 l=30 w=84 x=-8739 y=-1398 sky130_fd_pr__nfet_01v8
+x a_n943_345# DVDD a_169_n525# DVDD s=6300,318 d=2520,144 l=30 w=84 x=139 y=-524 sky130_fd_pr__pfet_01v8
+x a_n9234_69# a_n8267_461# a_n8684_223# DVDD s=2268,138 d=2268,138 l=30 w=84 x=-8046 y=461 sky130_fd_pr__pfet_01v8
+x a_1866_n2385# a_2580_n3031# a_3515_n1145# DGND s=2268,138 d=2268,138 l=30 w=84 x=3485 y=-1144 sky130_fd_pr__nfet_01v8
+x a_n5124_n551# DVDD a_n5094_n525# DVDD s=6300,318 d=2772,150 l=30 w=84 x=-5123 y=-524 sky130_fd_pr__pfet_01v8
+x a_1866_n2385# a_3871_n1145# DGND DGND s=2268,138 d=2268,138 l=30 w=84 x=3925 y=-1144 sky130_fd_pr__nfet_01v8
+x a_3024_95# DGND m2 DGND s=6760,364 d=6760,364 l=30 w=130 x=3644 y=95 sky130_fd_pr__nfet_01v8
+x a_n8684_223# a_n6990_n1145# a_n7502_n1171# DGND s=1764,126 d=2772,150 l=30 w=84 x=-6947 y=-1144 sky130_fd_pr__nfet_01v8
+x a_n5828_n1791# a_n4837_n1399# DGND DGND s=2520,144 d=6384,320 l=30 w=84 x=-4776 y=-1398 sky130_fd_pr__nfet_01v8
+x a_n5828_n2411# a_n5534_n2019# DVDD DVDD s=2478,143 d=2268,138 l=30 w=84 x=-5474 y=-2018 sky130_fd_pr__pfet_01v8
+x a_n3500_69# a_n3011_461# a_n5124_69# DVDD s=2268,138 d=2268,138 l=30 w=84 x=-2790 y=461 sky130_fd_pr__pfet_01v8
+x a_n8021_n293# a_n8574_n1171# DVDD DVDD s=6600,266 d=5400,254 l=30 w=200 x=-7996 y=-524 sky130_fd_pr__pfet_01v8
+x b5 DGND a_n943_n2685# DGND s=6760,364 d=3510,184 l=30 w=130 x=-972 y=-2684 sky130_fd_pr__nfet_01v8
+x a_n1295_345# DVDD a_699_n779# DVDD s=2268,138 d=2478,143 l=30 w=84 x=837 y=-778 sky130_fd_pr__pfet_01v8
+x a_2820_n2749# a_2194_n3031# a_2874_n2639# DGND s=2772,150 d=2478,143 l=30 w=84 x=2844 y=-2638 sky130_fd_pr__nfet_01v8
+x a_n7472_n2129# a_n7728_n3031# a_n6553_n2385# DGND s=2268,138 d=2520,144 l=30 w=84 x=-6582 y=-2384 sky130_fd_pr__nfet_01v8
+x a_n5052_n397# a_n6580_n551# a_n4133_n159# DGND s=2268,138 d=2520,144 l=30 w=84 x=-4162 y=-158 sky130_fd_pr__nfet_01v8
+x a5 a_n1999_n1145# a_n4054_n1171# DGND s=3510,184 d=6760,364 l=30 w=130 x=-1944 y=-1144 sky130_fd_pr__nfet_01v8
+x a_2580_n3031# DGND a_3237_n2639# DGND s=2268,138 d=2268,138 l=30 w=84 x=3373 y=-2638 sky130_fd_pr__nfet_01v8
+x a_n3596_n397# a_n3011_n159# DGND DGND s=4368,272 d=2268,138 l=30 w=84 x=-2958 y=-158 sky130_fd_pr__nfet_01v8
+x b1 DVDD a_n239_n525# DVDD s=10400,504 d=5400,254 l=30 w=200 x=-268 y=-524 sky130_fd_pr__pfet_01v8
+x a_n4054_n3031# a_n5828_n2411# DGND DGND s=6760,364 d=6760,364 l=30 w=130 x=-4053 y=-2684 sky130_fd_pr__nfet_01v8
+x DVDD a_3431_n525# a_3515_n159# DGND s=2268,138 d=2268,138 l=30 w=84 x=3485 y=-158 sky130_fd_pr__nfet_01v8
+x b4 DGND a_n239_n2385# DGND s=6760,364 d=3510,184 l=30 w=130 x=-268 y=-2384 sky130_fd_pr__nfet_01v8
+x DVDD a_n5171_n2385# a_n7544_n2411# DGND s=2268,138 d=2268,138 l=30 w=84 x=-4950 y=-2384 sky130_fd_pr__nfet_01v8
+x a3 a_n1295_n205# a_n3596_351# DGND s=3510,184 d=6760,364 l=30 w=130 x=-1240 y=-204 sky130_fd_pr__nfet_01v8
+x b1 DGND a_n591_n205# DGND s=6760,364 d=3510,184 l=30 w=130 x=-620 y=-204 sky130_fd_pr__nfet_01v8
+x a_n3596_n889# a_n3374_n779# DVDD DVDD s=2268,138 d=4368,272 l=30 w=84 x=-3146 y=-778 sky130_fd_pr__pfet_01v8
+x b4 DGND a_n591_n2385# DGND s=6760,364 d=3510,184 l=30 w=130 x=-620 y=-2384 sky130_fd_pr__nfet_01v8
+x a_n943_n525# DVDD a_343_n779# DVDD s=2268,138 d=4368,272 l=30 w=84 x=481 y=-778 sky130_fd_pr__pfet_01v8
+x a_n239_n525# a_1052_95# a_1124_95# DGND s=1764,126 d=2772,150 l=30 w=84 x=1094 y=95 sky130_fd_pr__nfet_01v8
+x a_n3668_n1171# DVDD a_n3011_n779# DVDD s=2268,138 d=2268,138 l=30 w=84 x=-2874 y=-778 sky130_fd_pr__pfet_01v8
+x a_956_n1765# a_2415_n779# DVDD DVDD s=2268,138 d=2268,138 l=30 w=84 x=2469 y=-778 sky130_fd_pr__pfet_01v8
+x DGND a_2706_n1399# a_2194_n1791# DGND s=1764,126 d=2772,150 l=30 w=84 x=2748 y=-1398 sky130_fd_pr__nfet_01v8
+x DVDD a_5107_n2966# a_5179_n2966# DVDD s=1764,126 d=7728,268 l=30 w=84 x=5149 y=-2965 sky130_fd_pr__pfet_01v8
+x a_956_n1145# DGND a_2059_n159# DGND s=2268,138 d=4368,272 l=30 w=84 x=2197 y=-158 sky130_fd_pr__nfet_01v8
+x a_n8572_n1791# a_n7502_n1171# a_n6822_n779# DVDD s=2772,150 d=2478,143 l=30 w=84 x=-6851 y=-778 sky130_fd_pr__pfet_01v8
+x DVDD a_n3542_n779# a_n4956_n551# DVDD s=1764,126 d=2772,150 l=30 w=84 x=-3499 y=-778 sky130_fd_pr__pfet_01v8
+x a1 a_n591_n1445# a_n591_n1765# DGND s=3510,184 d=6760,364 l=30 w=130 x=-536 y=-1444 sky130_fd_pr__nfet_01v8
+x a_n591_n3005# a_956_n3005# a_1052_n3005# DVDD s=2772,150 d=1764,126 l=30 w=84 x=1022 y=-3004 sky130_fd_pr__pfet_01v8
+x a_2468_n2257# m5 a_2522_n2019# DVDD s=2772,150 d=2478,143 l=30 w=84 x=2492 y=-2018 sky130_fd_pr__pfet_01v8
+x DVDD a_259_95# a_343_461# DVDD s=2268,138 d=2268,138 l=30 w=84 x=313 y=461 sky130_fd_pr__pfet_01v8
+x a_n8273_n993# a_n7086_n779# a_n6990_n779# DVDD s=2772,150 d=1764,126 l=30 w=84 x=-7019 y=-778 sky130_fd_pr__pfet_01v8
+x a4 a_n3596_n2877# DVDD DVDD s=5400,254 d=10400,504 l=30 w=200 x=-1592 y=-3004 sky130_fd_pr__pfet_01v8
+x a1 a_n591_n2135# DVDD DVDD s=5400,254 d=10400,504 l=30 w=200 x=-536 y=-2134 sky130_fd_pr__pfet_01v8
+x a_n9234_69# a_n8267_95# a_n8684_223# DGND s=2268,138 d=2268,138 l=30 w=84 x=-8046 y=95 sky130_fd_pr__nfet_01v8
+x b0 DGND a_n239_95# DGND s=6760,364 d=3510,184 l=30 w=130 x=-268 y=95 sky130_fd_pr__nfet_01v8
+x a_259_n525# a_2840_n159# DGND DGND s=2772,150 d=4704,280 l=30 w=84 x=2906 y=-158 sky130_fd_pr__nfet_01v8
+x b3 DGND a_n1647_n1445# DGND s=6760,364 d=3510,184 l=30 w=130 x=-1676 y=-1444 sky130_fd_pr__nfet_01v8
+x a_n5124_69# a_n4830_461# DVDD DVDD s=2478,143 d=2268,138 l=30 w=84 x=-4770 y=461 sky130_fd_pr__pfet_01v8
+x a_n4406_n1791# a_n4054_n1791# a_n3374_n1765# DVDD s=2772,150 d=2478,143 l=30 w=84 x=-3403 y=-1764 sky130_fd_pr__pfet_01v8
+x a_n7645_n293# a_n7435_n205# a_n8159_n293# DGND s=3510,184 d=10010,284 l=30 w=130 x=-7380 y=-204 sky130_fd_pr__nfet_01v8
+x a_n8177_n1171# DGND a_n7086_n1145# DGND s=4704,280 d=2772,150 l=30 w=84 x=-7115 y=-1144 sky130_fd_pr__nfet_01v8
+x b4 DVDD a_n3596_n2129# DVDD s=10400,504 d=5400,254 l=30 w=200 x=-1676 y=-2134 sky130_fd_pr__pfet_01v8
+x a_n5404_n889# a_n5828_n1791# a_n4485_n1145# DGND s=2268,138 d=2520,144 l=30 w=84 x=-4514 y=-1144 sky130_fd_pr__nfet_01v8
+x a_n8740_n1791# a_n8446_n1399# DGND DGND s=2478,143 d=2268,138 l=30 w=84 x=-8386 y=-1398 sky130_fd_pr__nfet_01v8
+x a_n5756_n2877# a_n6474_n3031# a_n4837_n2639# DGND s=2268,138 d=2520,144 l=30 w=84 x=-4866 y=-2638 sky130_fd_pr__nfet_01v8
+x a3 a_n1295_n2685# a_n3500_n2411# DGND s=3510,184 d=6760,364 l=30 w=130 x=-1240 y=-2684 sky130_fd_pr__nfet_01v8
+x a0 a_n239_n1765# DVDD DVDD s=5400,254 d=10400,504 l=30 w=200 x=-184 y=-1764 sky130_fd_pr__pfet_01v8
+x a_n943_345# a_1124_n525# DVDD DVDD s=2772,150 d=6300,318 l=30 w=84 x=1190 y=-524 sky130_fd_pr__pfet_01v8
+x a_n5404_n889# a_n4819_n1145# DGND DGND s=4368,272 d=2268,138 l=30 w=84 x=-4766 y=-1144 sky130_fd_pr__nfet_01v8
+x DVDD DGND a_n3374_n1145# DGND s=2268,138 d=2268,138 l=30 w=84 x=-3230 y=-1144 sky130_fd_pr__nfet_01v8
+x b2 DGND a_n1295_n1145# DGND s=6760,364 d=3510,184 l=30 w=130 x=-1324 y=-1144 sky130_fd_pr__nfet_01v8
+x a_n5124_n551# a_n4956_69# a_n3374_n525# DVDD s=2772,150 d=2478,143 l=30 w=84 x=-3403 y=-524 sky130_fd_pr__pfet_01v8
+x a_n5052_351# a_699_n1399# a_956_n1765# DGND s=2478,143 d=2772,150 l=30 w=84 x=926 y=-1398 sky130_fd_pr__nfet_01v8
+x a_n591_n525# a_169_n525# a_259_n525# DVDD s=2520,144 d=2268,138 l=30 w=84 x=229 y=-524 sky130_fd_pr__pfet_01v8
+x a_n8273_n993# a_n6822_n1145# DGND DGND s=2268,138 d=4368,272 l=30 w=84 x=-6594 y=-1144 sky130_fd_pr__nfet_01v8
+x a_n5756_n1637# a_n5534_n1399# DGND DGND s=2268,138 d=4368,272 l=30 w=84 x=-5306 y=-1398 sky130_fd_pr__nfet_01v8
+x a_n6382_95# a_2610_n3005# a_2706_n3005# DVDD s=2772,150 d=1764,126 l=30 w=84 x=2676 y=-3004 sky130_fd_pr__pfet_01v8
+x a_n6508_351# a_n7549_n551# a_n5589_461# DVDD s=2268,138 d=2520,144 l=30 w=84 x=-5618 y=461 sky130_fd_pr__pfet_01v8
+x a_n3500_69# DGND a_n3374_95# DGND s=2268,138 d=2268,138 l=30 w=84 x=-3230 y=95 sky130_fd_pr__nfet_01v8
+x a_n4406_n2411# a_n4054_n2411# a_n3374_n2019# DVDD s=2772,150 d=2478,143 l=30 w=84 x=-3403 y=-2018 sky130_fd_pr__pfet_01v8
+x a_n3596_351# a_n3638_461# a_n3542_461# DVDD s=2772,150 d=1764,126 l=30 w=84 x=-3571 y=461 sky130_fd_pr__pfet_01v8
+x a_n3500_n1791# a_n3542_n1765# a_n4054_n1791# DVDD s=1764,126 d=2772,150 l=30 w=84 x=-3499 y=-1764 sky130_fd_pr__pfet_01v8
+x a_n8177_n1171# DVDD a_n8063_n895# DVDD s=5400,254 d=5400,254 l=30 w=200 x=-8092 y=-894 sky130_fd_pr__pfet_01v8
+x a_n8852_351# a_n8267_95# DGND DGND s=4368,272 d=2268,138 l=30 w=84 x=-8214 y=95 sky130_fd_pr__nfet_01v8
+x a_n8177_n1171# DGND a_n8063_n1145# DGND s=3510,184 d=3510,184 l=30 w=130 x=-8092 y=-1144 sky130_fd_pr__nfet_01v8
+x a_259_95# a_3192_95# DGND DGND s=2772,150 d=4704,280 l=30 w=84 x=3258 y=95 sky130_fd_pr__nfet_01v8
+x a_956_n1765# a_2672_n1145# a_2768_n1145# DGND s=2772,150 d=1764,126 l=30 w=84 x=2738 y=-1144 sky130_fd_pr__nfet_01v8
+x a2 a_n943_n2685# a_n3500_n1791# DGND s=3510,184 d=6760,364 l=30 w=130 x=-888 y=-2684 sky130_fd_pr__nfet_01v8
+x a_259_95# a_699_95# m1 DGND s=2478,143 d=2772,150 l=30 w=84 x=926 y=95 sky130_fd_pr__nfet_01v8
+x a_n3668_n1791# DGND a_n3638_n1399# DGND s=4704,280 d=2772,150 l=30 w=84 x=-3667 y=-1398 sky130_fd_pr__nfet_01v8
+x a_n6382_95# a_3237_n2639# DGND DGND s=4368,272 d=2268,138 l=30 w=84 x=3289 y=-2638 sky130_fd_pr__nfet_01v8
+x a_n3500_n2411# a_n3542_n2019# a_n4054_n2411# DVDD s=1764,126 d=2772,150 l=30 w=84 x=-3499 y=-2018 sky130_fd_pr__pfet_01v8
+x a_n5124_n551# DVDD a_n4467_n525# DVDD s=2268,138 d=2268,138 l=30 w=84 x=-4330 y=-524 sky130_fd_pr__pfet_01v8
+x a_n5828_n3031# a_n4837_n3005# DVDD DVDD s=2520,144 d=6300,318 l=30 w=84 x=-4776 y=-3004 sky130_fd_pr__pfet_01v8
+x a_n5828_n3031# DGND a_n5171_n2639# DGND s=2268,138 d=2268,138 l=30 w=84 x=-5034 y=-2638 sky130_fd_pr__nfet_01v8
+x a_n5756_n2129# a_n7544_n2411# a_n4837_n2385# DGND s=2268,138 d=2520,144 l=30 w=84 x=-4866 y=-2384 sky130_fd_pr__nfet_01v8
+x b0 DGND a_n1295_95# DGND s=6760,364 d=3510,184 l=30 w=130 x=-1324 y=95 sky130_fd_pr__nfet_01v8
+x a_n8177_n1171# a_n7645_n293# a_n6286_n159# DGND s=2772,150 d=2478,143 l=30 w=84 x=-6315 y=-158 sky130_fd_pr__nfet_01v8
+x a1 a_n591_n2385# a_n591_n2135# DGND s=3510,184 d=6760,364 l=30 w=130 x=-536 y=-2384 sky130_fd_pr__nfet_01v8
+x a_1975_n525# DVDD a_3515_n525# DVDD s=2268,138 d=4368,272 l=30 w=84 x=3653 y=-524 sky130_fd_pr__pfet_01v8
+x a_n591_n895# a_956_n1145# a_1052_n779# DVDD s=2772,150 d=1764,126 l=30 w=84 x=1022 y=-778 sky130_fd_pr__pfet_01v8
+x a_n7896_n3031# a_n6905_n2639# DGND DGND s=2520,144 d=6384,320 l=30 w=84 x=-6844 y=-2638 sky130_fd_pr__nfet_01v8
+x b4 DGND a_n1647_n2385# DGND s=6760,364 d=3510,184 l=30 w=130 x=-1676 y=-2384 sky130_fd_pr__nfet_01v8
+x a_n3668_69# DVDD a_n3638_461# DVDD s=6300,318 d=2772,150 l=30 w=84 x=-3667 y=461 sky130_fd_pr__pfet_01v8
+x a_n5052_n397# a_n5094_n159# a_n4998_n159# DGND s=2772,150 d=1764,126 l=30 w=84 x=-5027 y=-158 sky130_fd_pr__nfet_01v8
+x a_1975_n1145# DGND a_3871_n1145# DGND s=2268,138 d=2478,143 l=30 w=84 x=4009 y=-1144 sky130_fd_pr__nfet_01v8
+x a_2327_95# DVDD a_4219_461# DVDD s=2268,138 d=4368,272 l=30 w=84 x=4357 y=461 sky130_fd_pr__pfet_01v8
+x b5 DVDD a_n3500_n1791# DVDD s=10400,504 d=5400,254 l=30 w=200 x=-972 y=-3004 sky130_fd_pr__pfet_01v8
+x a_4925_n2966# DGND a_5179_n2639# DGND s=5796,222 d=2772,150 l=30 w=84 x=5149 y=-2638 sky130_fd_pr__nfet_01v8
+x a_n943_n525# DVDD a_699_n779# DVDD s=4368,272 d=2268,138 l=30 w=84 x=669 y=-778 sky130_fd_pr__pfet_01v8
+x a5 a_n1999_n1445# a_n3668_n2411# DGND s=3510,184 d=6760,364 l=30 w=130 x=-1944 y=-1444 sky130_fd_pr__nfet_01v8
+x a_n3596_n397# a_n3638_n159# a_n3542_n159# DGND s=2772,150 d=1764,126 l=30 w=84 x=-3571 y=-158 sky130_fd_pr__nfet_01v8
+x a_n943_345# a_343_n159# DGND DGND s=2268,138 d=2268,138 l=30 w=84 x=397 y=-158 sky130_fd_pr__nfet_01v8
+x a_2468_n2257# a_2706_n3005# a_2194_n3031# DVDD s=1764,126 d=2772,150 l=30 w=84 x=2748 y=-3004 sky130_fd_pr__pfet_01v8
+x a_n5124_n551# a_n4133_n525# DVDD DVDD s=2520,144 d=6300,318 l=30 w=84 x=-4072 y=-524 sky130_fd_pr__pfet_01v8
+x a_n4054_n3031# a_n5828_n2411# DVDD DVDD s=10400,504 d=10400,504 l=30 w=200 x=-4053 y=-3004 sky130_fd_pr__pfet_01v8
+x a_4523_n2135# a_4773_n2135# a_4857_n2385# DVDD s=10400,504 d=12000,520 l=30 w=200 x=5015 y=-2134 sky130_fd_pr__pfet_01v8
+x a5 a_n3668_n3031# DVDD DVDD s=5400,254 d=10400,504 l=30 w=200 x=-1944 y=-2134 sky130_fd_pr__pfet_01v8
+x a_2580_n1791# DGND a_4421_n1445# DGND s=3510,184 d=3510,184 l=30 w=130 x=4391 y=-1444 sky130_fd_pr__nfet_01v8
+x b5 DGND a_n239_n2685# DGND s=6760,364 d=3510,184 l=30 w=130 x=-268 y=-2684 sky130_fd_pr__nfet_01v8
+x b5 DGND a_n591_n2685# DGND s=6760,364 d=3510,184 l=30 w=130 x=-620 y=-2684 sky130_fd_pr__nfet_01v8
+x a_n6580_69# a_n5589_461# DVDD DVDD s=2520,144 d=6300,318 l=30 w=84 x=-5528 y=461 sky130_fd_pr__pfet_01v8
+x a_n3596_n889# a_n3374_n1145# DGND DGND s=2268,138 d=4368,272 l=30 w=84 x=-3146 y=-1144 sky130_fd_pr__nfet_01v8
+x a_n4926_95# a_4224_n779# a_4296_n779# DVDD s=1764,126 d=2772,150 l=30 w=84 x=4266 y=-778 sky130_fd_pr__pfet_01v8
+x a_n7544_n2411# a_n6553_n2019# DVDD DVDD s=2520,144 d=6300,318 l=30 w=84 x=-6492 y=-2018 sky130_fd_pr__pfet_01v8
+x b2 DGND a_n1999_n1145# DGND s=6760,364 d=3510,184 l=30 w=130 x=-2028 y=-1144 sky130_fd_pr__nfet_01v8
+x DVDD a_956_n1765# a_1052_n1765# DVDD s=2772,150 d=1764,126 l=30 w=84 x=1022 y=-1764 sky130_fd_pr__pfet_01v8
+x a4 a_n3668_n1791# DVDD DVDD s=5400,254 d=10400,504 l=30 w=200 x=-1592 y=-1764 sky130_fd_pr__pfet_01v8
+x a_n8259_n525# DGND a_n7250_n2385# DGND s=2268,138 d=2268,138 l=30 w=84 x=-7106 y=-2384 sky130_fd_pr__nfet_01v8
+x a_n5828_n2411# DGND a_n5171_n2385# DGND s=2268,138 d=2268,138 l=30 w=84 x=-5034 y=-2384 sky130_fd_pr__nfet_01v8
+x a_n8852_351# a_n8630_461# DVDD DVDD s=2268,138 d=4368,272 l=30 w=84 x=-8402 y=461 sky130_fd_pr__pfet_01v8
+x a_956_n525# a_2237_95# a_2327_95# DGND s=2520,144 d=2268,138 l=30 w=84 x=2297 y=95 sky130_fd_pr__nfet_01v8
+x a_n5660_n1791# a_n5171_n1399# a_n7118_n1791# DGND s=2268,138 d=2268,138 l=30 w=84 x=-4950 y=-1398 sky130_fd_pr__nfet_01v8
+x a_1866_n1765# a_2672_n525# a_2768_n159# DGND s=2772,150 d=1764,126 l=30 w=84 x=2738 y=-158 sky130_fd_pr__nfet_01v8
+x a_n3470_95# DGND a_2415_n1145# DGND s=4368,272 d=2268,138 l=30 w=84 x=2385 y=-1144 sky130_fd_pr__nfet_01v8
+x a_n7502_n1171# m8 DGND DGND s=6760,364 d=6760,364 l=30 w=130 x=-7501 y=-1144 sky130_fd_pr__nfet_01v8
+x a_n5404_n889# a_699_n3005# a_956_n3005# DVDD s=2478,143 d=2772,150 l=30 w=84 x=926 y=-3004 sky130_fd_pr__pfet_01v8
+x a_n7896_n3031# a_n7602_n3005# DVDD DVDD s=2478,143 d=2268,138 l=30 w=84 x=-7542 y=-3004 sky130_fd_pr__pfet_01v8
+x a_n5756_n2877# a_n5534_n3005# DVDD DVDD s=2268,138 d=4368,272 l=30 w=84 x=-5306 y=-3004 sky130_fd_pr__pfet_01v8
+x a_3650_n2411# a_2300_n2129# DVDD DVDD s=10400,504 d=10400,504 l=30 w=200 x=3650 y=-2134 sky130_fd_pr__pfet_01v8
+x a_n9286_95# a_n8757_n486# a_n8685_n486# DVDD s=1764,126 d=7728,268 l=30 w=84 x=-8714 y=-485 sky130_fd_pr__pfet_01v8
+x a_259_n525# a_699_n525# a_956_n525# DVDD s=2478,143 d=2772,150 l=30 w=84 x=926 y=-524 sky130_fd_pr__pfet_01v8
+x a_2228_n2411# DVDD a_2258_n2019# DVDD s=6300,318 d=2772,150 l=30 w=84 x=2228 y=-2018 sky130_fd_pr__pfet_01v8
+x a_n239_n3005# a_956_n2385# a_1052_n2019# DVDD s=2772,150 d=1764,126 l=30 w=84 x=1022 y=-2018 sky130_fd_pr__pfet_01v8
+x b3 DGND a_n1295_n1445# DGND s=6760,364 d=3510,184 l=30 w=130 x=-1324 y=-1444 sky130_fd_pr__nfet_01v8
+x a3 a_n3500_n2411# DVDD DVDD s=5400,254 d=10400,504 l=30 w=200 x=-1240 y=-3004 sky130_fd_pr__pfet_01v8
+x a_n6474_n3031# a_n7896_n3031# DGND DGND s=6760,364 d=6760,364 l=30 w=130 x=-6473 y=-2684 sky130_fd_pr__nfet_01v8
+x a_2652_n1637# a_2610_n1765# a_2706_n1765# DVDD s=2772,150 d=1764,126 l=30 w=84 x=2676 y=-1764 sky130_fd_pr__pfet_01v8
+x a_n8684_223# DVDD a_n6822_n779# DVDD s=2268,138 d=2268,138 l=30 w=84 x=-6678 y=-778 sky130_fd_pr__pfet_01v8
+x DVDD a_n7239_n2639# DGND DGND s=4368,272 d=2268,138 l=30 w=84 x=-7186 y=-2638 sky130_fd_pr__nfet_01v8
+x b4 DVDD a_n3596_n1637# DVDD s=10400,504 d=5400,254 l=30 w=200 x=-1324 y=-2134 sky130_fd_pr__pfet_01v8
+x a_n5052_351# a_n4830_95# DGND DGND s=2268,138 d=4368,272 l=30 w=84 x=-4602 y=95 sky130_fd_pr__nfet_01v8
+x a_259_n525# DGND a_1885_n159# DGND s=6384,320 d=2520,144 l=30 w=84 x=1855 y=-158 sky130_fd_pr__nfet_01v8
+x a_n8740_n1791# DVDD a_n8710_n1765# DVDD s=6300,318 d=2772,150 l=30 w=84 x=-8739 y=-1764 sky130_fd_pr__pfet_01v8
+x b0 DGND a_n1647_95# DGND s=6760,364 d=3510,184 l=30 w=130 x=-1676 y=95 sky130_fd_pr__nfet_01v8
+x a_n8159_n293# DVDD a_n8574_n1171# DVDD s=12000,520 d=6600,266 l=30 w=200 x=-8092 y=-524 sky130_fd_pr__pfet_01v8
+x a_n591_n525# a_1052_n159# a_1124_n159# DGND s=1764,126 d=2772,150 l=30 w=84 x=1094 y=-158 sky130_fd_pr__nfet_01v8
+x a_n3668_n3031# DVDD a_n3638_n3005# DVDD s=6300,318 d=2772,150 l=30 w=84 x=-3667 y=-3004 sky130_fd_pr__pfet_01v8
+x a_2396_n2411# a_2194_n1791# a_2874_n1399# DGND s=2772,150 d=2478,143 l=30 w=84 x=2844 y=-1398 sky130_fd_pr__nfet_01v8
+x a_259_95# a_2411_95# DGND DGND s=2268,138 d=2268,138 l=30 w=84 x=2465 y=95 sky130_fd_pr__nfet_01v8
+x DVDD DGND a_n3374_n2639# DGND s=2268,138 d=2268,138 l=30 w=84 x=-3230 y=-2638 sky130_fd_pr__nfet_01v8
+x a_2228_n2411# DGND a_2885_n2385# DGND s=2268,138 d=2268,138 l=30 w=84 x=3021 y=-2384 sky130_fd_pr__nfet_01v8
+x a_2580_n1791# DGND a_3237_n1399# DGND s=2268,138 d=2268,138 l=30 w=84 x=3373 y=-1398 sky130_fd_pr__nfet_01v8
+x a5 a_n1999_n2385# a_n3668_n3031# DGND s=3510,184 d=6760,364 l=30 w=130 x=-1944 y=-2384 sky130_fd_pr__nfet_01v8
+x a_n4926_95# a_3341_n1145# a_2580_n3031# DGND s=2520,144 d=2268,138 l=30 w=84 x=3401 y=-1144 sky130_fd_pr__nfet_01v8
+x a2 a_n3500_n1791# DVDD DVDD s=5400,254 d=10400,504 l=30 w=200 x=-888 y=-3004 sky130_fd_pr__pfet_01v8
+x a_n591_345# a_1124_461# DVDD DVDD s=2772,150 d=6300,318 l=30 w=84 x=1190 y=461 sky130_fd_pr__pfet_01v8
+x a_n8685_n486# DGND a_n8259_n525# DGND s=4514,209 d=6760,364 l=30 w=130 x=-8288 y=-204 sky130_fd_pr__nfet_01v8
+x a_n4926_95# DGND a_3515_n1145# DGND s=2268,138 d=4368,272 l=30 w=84 x=3653 y=-1144 sky130_fd_pr__nfet_01v8
+x a_n7472_n2129# a_n7250_n2019# DVDD DVDD s=2268,138 d=4368,272 l=30 w=84 x=-7022 y=-2018 sky130_fd_pr__pfet_01v8
+x a_n4956_69# a_n4998_95# a_n4926_95# DGND s=1764,126 d=2772,150 l=30 w=84 x=-4955 y=95 sky130_fd_pr__nfet_01v8
+x a_n3500_69# a_n3011_95# a_n5124_69# DGND s=2268,138 d=2268,138 l=30 w=84 x=-2790 y=95 sky130_fd_pr__nfet_01v8
+x a_n5828_n1791# a_n4837_n1765# DVDD DVDD s=2520,144 d=6300,318 l=30 w=84 x=-4776 y=-1764 sky130_fd_pr__pfet_01v8
+x a_n239_n525# a_169_461# a_259_95# DVDD s=2520,144 d=2268,138 l=30 w=84 x=229 y=461 sky130_fd_pr__pfet_01v8
+x a_4171_n3005# a_4421_n3005# a_4505_n2685# DVDD s=10400,504 d=12000,520 l=30 w=200 x=4663 y=-3004 sky130_fd_pr__pfet_01v8
+x a_n4956_69# DVDD a_n4830_461# DVDD s=2268,138 d=2268,138 l=30 w=84 x=-4686 y=461 sky130_fd_pr__pfet_01v8
+x a_n5052_n397# a_n6580_n551# a_n4133_n525# DVDD s=2268,138 d=2520,144 l=30 w=84 x=-4162 y=-524 sky130_fd_pr__pfet_01v8
+x a_n4406_n1791# a_n5756_n1637# DGND DGND s=6760,364 d=6760,364 l=30 w=130 x=-4405 y=-1444 sky130_fd_pr__nfet_01v8
+x a1 a_n591_n2685# a_n591_n3005# DGND s=3510,184 d=6760,364 l=30 w=130 x=-536 y=-2684 sky130_fd_pr__nfet_01v8
+x a_n9234_69# a_n9286_95# DGND DGND s=6760,364 d=6760,364 l=30 w=130 x=-9233 y=95 sky130_fd_pr__nfet_01v8
+x a_259_95# DVDD a_2237_461# DVDD s=6300,318 d=2520,144 l=30 w=84 x=2207 y=461 sky130_fd_pr__pfet_01v8
+x a_n3596_n397# a_n3011_n525# DVDD DVDD s=4368,272 d=2268,138 l=30 w=84 x=-2958 y=-524 sky130_fd_pr__pfet_01v8
+x DVDD a_3431_n525# a_3515_n525# DVDD s=2268,138 d=2268,138 l=30 w=84 x=3485 y=-524 sky130_fd_pr__pfet_01v8
+x a_n4406_n2411# a_n5756_n2129# DVDD DVDD s=10400,504 d=10400,504 l=30 w=200 x=-4405 y=-2134 sky130_fd_pr__pfet_01v8
+x a_n9234_69# a_n9286_95# DVDD DVDD s=10400,504 d=10400,504 l=30 w=200 x=-9233 y=345 sky130_fd_pr__pfet_01v8
+x a_n239_n525# a_1052_461# a_1124_461# DVDD s=1764,126 d=2772,150 l=30 w=84 x=1094 y=461 sky130_fd_pr__pfet_01v8
+x a_2820_n2749# a_5179_n2966# a_5393_n2966# DVDD s=7728,268 d=3066,157 l=30 w=84 x=5363 y=-2965 sky130_fd_pr__pfet_01v8
+x b5 DGND a_n1647_n2685# DGND s=6760,364 d=3510,184 l=30 w=130 x=-1676 y=-2684 sky130_fd_pr__nfet_01v8
+x DVDD a_n3011_n1145# a_n5476_n1171# DGND s=2268,138 d=2268,138 l=30 w=84 x=-2790 y=-1144 sky130_fd_pr__nfet_01v8
+x b3 DVDD a_n943_n1765# DVDD s=10400,504 d=5400,254 l=30 w=200 x=-972 y=-1764 sky130_fd_pr__pfet_01v8
+x a_3650_n2411# a_2300_n2129# DGND DGND s=6760,364 d=6760,364 l=30 w=130 x=3650 y=-2384 sky130_fd_pr__nfet_01v8
+x a_n7544_n2411# DGND a_n6887_n2385# DGND s=2268,138 d=2268,138 l=30 w=84 x=-6750 y=-2384 sky130_fd_pr__nfet_01v8
+x a_n5828_n2411# a_n4837_n2019# DVDD DVDD s=2520,144 d=6300,318 l=30 w=84 x=-4776 y=-2018 sky130_fd_pr__pfet_01v8
+x a_n6412_69# a_n6454_461# a_n6382_95# DVDD s=1764,126 d=2772,150 l=30 w=84 x=-6411 y=461 sky130_fd_pr__pfet_01v8
+x a_2672_n525# a_4219_461# DVDD DVDD s=2268,138 d=2268,138 l=30 w=84 x=4273 y=461 sky130_fd_pr__pfet_01v8
+x a_n7925_n293# a_n7967_n205# a_n7883_n205# DGND s=3510,184 d=3510,184 l=30 w=130 x=-7912 y=-204 sky130_fd_pr__nfet_01v8
+x a_n5756_n1637# a_n7118_n1791# a_n4837_n1399# DGND s=2268,138 d=2520,144 l=30 w=84 x=-4866 y=-1398 sky130_fd_pr__nfet_01v8
+x a_n6382_95# a_2820_n2749# a_3571_n2639# DGND s=2268,138 d=2520,144 l=30 w=84 x=3541 y=-2638 sky130_fd_pr__nfet_01v8
+x DGND a_2706_n1765# a_2194_n1791# DVDD s=1764,126 d=2772,150 l=30 w=84 x=2748 y=-1764 sky130_fd_pr__pfet_01v8
+x a_956_n1145# DVDD a_2059_n525# DVDD s=2268,138 d=4368,272 l=30 w=84 x=2197 y=-524 sky130_fd_pr__pfet_01v8
+x b2 DVDD a_n4054_n1171# DVDD s=10400,504 d=5400,254 l=30 w=200 x=-2028 y=-894 sky130_fd_pr__pfet_01v8
+x a_n4054_n1791# a_n6412_n551# DVDD DVDD s=10400,504 d=10400,504 l=30 w=200 x=-4053 y=-1764 sky130_fd_pr__pfet_01v8
+x a_4505_n1445# a_4883_n1445# a_4973_n1445# DGND s=7800,380 d=4290,196 l=30 w=130 x=4943 y=-1444 sky130_fd_pr__nfet_01v8
+x a_4981_n2992# a_5393_n2966# DVDD DVDD s=3066,157 d=6334,279 l=30 w=84 x=5466 y=-2965 sky130_fd_pr__pfet_01v8
+x DVDD a_4575_95# DGND DGND s=2268,138 d=2268,138 l=30 w=84 x=4629 y=95 sky130_fd_pr__nfet_01v8
+x a_n7728_n3031# DVDD a_n7602_n3005# DVDD s=2268,138 d=2268,138 l=30 w=84 x=-7458 y=-3004 sky130_fd_pr__pfet_01v8
+x b4 DGND a_n1295_n2385# DGND s=6760,364 d=3510,184 l=30 w=130 x=-1324 y=-2384 sky130_fd_pr__nfet_01v8
+x a_n3500_n2411# DGND a_n3374_n2385# DGND s=2268,138 d=2268,138 l=30 w=84 x=-3230 y=-2384 sky130_fd_pr__nfet_01v8
+x a_259_n525# a_2840_n525# DVDD DVDD s=2772,150 d=6300,318 l=30 w=84 x=2906 y=-524 sky130_fd_pr__pfet_01v8
+x b5 DVDD a_n239_n3005# DVDD s=10400,504 d=5400,254 l=30 w=200 x=-268 y=-3004 sky130_fd_pr__pfet_01v8
+x b5 DVDD a_n591_n3005# DVDD s=10400,504 d=5400,254 l=30 w=200 x=-620 y=-3004 sky130_fd_pr__pfet_01v8
+x DVDD a_n5171_n3005# a_n6474_n3031# DVDD s=2268,138 d=2268,138 l=30 w=84 x=-4950 y=-3004 sky130_fd_pr__pfet_01v8
+x a_n7549_n551# a_n6382_95# a_n6286_461# DVDD s=2772,150 d=2478,143 l=30 w=84 x=-6315 y=461 sky130_fd_pr__pfet_01v8
+x a_2580_n3031# a_3871_n779# a_3650_n2411# DVDD s=2478,143 d=2772,150 l=30 w=84 x=4098 y=-778 sky130_fd_pr__pfet_01v8
+x a_n8740_n1791# a_n8446_n1765# DVDD DVDD s=2478,143 d=2268,138 l=30 w=84 x=-8386 y=-1764 sky130_fd_pr__pfet_01v8
+x b3 DGND a_n1999_n1445# DGND s=6760,364 d=3510,184 l=30 w=130 x=-2028 y=-1444 sky130_fd_pr__nfet_01v8
+x a_n8939_n486# DGND a_n8685_n159# DGND s=5796,222 d=2772,150 l=30 w=84 x=-8714 y=-158 sky130_fd_pr__nfet_01v8
+x b4 DVDD a_n3668_n3031# DVDD s=10400,504 d=5400,254 l=30 w=200 x=-2028 y=-2134 sky130_fd_pr__pfet_01v8
+x a_n4956_n551# DGND a_n4830_n159# DGND s=2268,138 d=2268,138 l=30 w=84 x=-4686 y=-158 sky130_fd_pr__nfet_01v8
+x a_n8572_n1791# DGND a_n8446_n1399# DGND s=2268,138 d=2268,138 l=30 w=84 x=-8302 y=-1398 sky130_fd_pr__nfet_01v8
+x a_n5052_351# a_n4467_461# DVDD DVDD s=4368,272 d=2268,138 l=30 w=84 x=-4414 y=461 sky130_fd_pr__pfet_01v8
+x a_n591_345# DGND a_169_95# DGND s=6384,320 d=2520,144 l=30 w=84 x=139 y=95 sky130_fd_pr__nfet_01v8
+x a_956_n1145# a_1885_n159# a_1975_n525# DGND s=2520,144 d=2268,138 l=30 w=84 x=1945 y=-158 sky130_fd_pr__nfet_01v8
+x a_n8574_n1171# a_n8883_n512# DVDD DVDD s=10400,504 d=10400,504 l=30 w=200 x=-8573 y=-894 sky130_fd_pr__pfet_01v8
+x a_n5756_n1637# a_n5534_n1765# DVDD DVDD s=2268,138 d=4368,272 l=30 w=84 x=-5306 y=-1764 sky130_fd_pr__pfet_01v8
+x a_n5052_351# a_699_n1765# a_956_n1765# DVDD s=2478,143 d=2772,150 l=30 w=84 x=926 y=-1764 sky130_fd_pr__pfet_01v8
+x a_n3596_n2877# a_n3374_n2639# DGND DGND s=2268,138 d=4368,272 l=30 w=84 x=-3146 y=-2638 sky130_fd_pr__nfet_01v8
+x a_n591_345# DVDD a_169_461# DVDD s=6300,318 d=2520,144 l=30 w=84 x=139 y=461 sky130_fd_pr__pfet_01v8
+x a_n5124_69# a_n4830_95# DGND DGND s=2478,143 d=2268,138 l=30 w=84 x=-4770 y=95 sky130_fd_pr__nfet_01v8
+x a_n5828_n1791# a_n6508_n397# a_n5182_n1145# DGND s=2772,150 d=2478,143 l=30 w=84 x=-5211 y=-1144 sky130_fd_pr__nfet_01v8
+x a3 a_n1295_n1765# DVDD DVDD s=5400,254 d=10400,504 l=30 w=200 x=-1240 y=-1764 sky130_fd_pr__pfet_01v8
+x a_2652_n1637# a_3237_n1399# DGND DGND s=4368,272 d=2268,138 l=30 w=84 x=3289 y=-1398 sky130_fd_pr__nfet_01v8
+x a_n6474_n3031# a_n7472_n2129# a_n5534_n2639# DGND s=2772,150 d=2478,143 l=30 w=84 x=-5563 y=-2638 sky130_fd_pr__nfet_01v8
+x a_n8740_n1791# a_n7749_n1399# DGND DGND s=2520,144 d=6384,320 l=30 w=84 x=-7688 y=-1398 sky130_fd_pr__nfet_01v8
+x a_2820_n2749# a_5179_n2639# a_5179_n2966# DGND s=2772,150 d=3990,179 l=30 w=84 x=5245 y=-2638 sky130_fd_pr__nfet_01v8
+x a_2300_n2129# a_2468_n2257# a_3219_n2385# DGND s=2268,138 d=2520,144 l=30 w=84 x=3189 y=-2384 sky130_fd_pr__nfet_01v8
+x a_n591_n895# a_699_n1145# DGND DGND s=2268,138 d=2268,138 l=30 w=84 x=753 y=-1144 sky130_fd_pr__nfet_01v8
+x a_1975_n1145# a_3515_n1145# DGND DGND s=2268,138 d=2268,138 l=30 w=84 x=3569 y=-1144 sky130_fd_pr__nfet_01v8
+x a_n5828_n1791# DGND a_n5171_n1399# DGND s=2268,138 d=2268,138 l=30 w=84 x=-5034 y=-1398 sky130_fd_pr__nfet_01v8
+x a_n4406_n2411# a_n5756_n2129# DGND DGND s=6760,364 d=6760,364 l=30 w=130 x=-4405 y=-2384 sky130_fd_pr__nfet_01v8
+x a_n8177_n1171# a_n6822_n1145# DGND DGND s=2478,143 d=2268,138 l=30 w=84 x=-6762 y=-1144 sky130_fd_pr__nfet_01v8
+x a_956_n1765# a_1975_n1145# a_2059_n779# DVDD s=2268,138 d=2268,138 l=30 w=84 x=2029 y=-778 sky130_fd_pr__pfet_01v8
+x a_2580_n3031# a_3871_n1145# a_3650_n2411# DGND s=2478,143 d=2772,150 l=30 w=84 x=4098 y=-1144 sky130_fd_pr__nfet_01v8
+x a_2820_n2749# a_2194_n3031# a_2874_n3005# DVDD s=2772,150 d=2478,143 l=30 w=84 x=2844 y=-3004 sky130_fd_pr__pfet_01v8
+x a_2580_n3031# DVDD a_3237_n3005# DVDD s=2268,138 d=2268,138 l=30 w=84 x=3373 y=-3004 sky130_fd_pr__pfet_01v8
+x a_n6474_n3031# a_n7896_n3031# DVDD DVDD s=10400,504 d=10400,504 l=30 w=200 x=-6473 y=-3004 sky130_fd_pr__pfet_01v8
+x a_2672_n525# DVDD a_4575_461# DVDD s=2268,138 d=2478,143 l=30 w=84 x=4713 y=461 sky130_fd_pr__pfet_01v8
+x a_n5404_n889# a_n5182_n779# DVDD DVDD s=2268,138 d=4368,272 l=30 w=84 x=-4954 y=-778 sky130_fd_pr__pfet_01v8
+x a_n3668_n1791# DVDD a_n3638_n1765# DVDD s=6300,318 d=2772,150 l=30 w=84 x=-3667 y=-1764 sky130_fd_pr__pfet_01v8
+x a_n5052_n397# a_699_n2019# a_956_n2385# DVDD s=2478,143 d=2772,150 l=30 w=84 x=926 y=-2018 sky130_fd_pr__pfet_01v8
+x a_n1295_345# DVDD a_169_n779# DVDD s=6300,318 d=2520,144 l=30 w=84 x=139 y=-778 sky130_fd_pr__pfet_01v8
+x a_3650_n2411# a_4523_n2135# a_4605_n2135# DVDD s=10400,504 d=5400,254 l=30 w=200 x=4575 y=-2134 sky130_fd_pr__pfet_01v8
+x a_n5756_n2129# a_n5534_n2019# DVDD DVDD s=2268,138 d=4368,272 l=30 w=84 x=-5306 y=-2018 sky130_fd_pr__pfet_01v8
+x a_n8273_n993# DGND a_n8313_n895# DGND s=6760,364 d=3510,184 l=30 w=130 x=-8260 y=-1144 sky130_fd_pr__nfet_01v8
+x a_259_n1145# a_2840_n1145# DGND DGND s=2772,150 d=4704,280 l=30 w=84 x=2906 y=-1144 sky130_fd_pr__nfet_01v8
+x a_n8177_n1171# a_n7645_n293# a_n6286_n525# DVDD s=2772,150 d=2478,143 l=30 w=84 x=-6315 y=-524 sky130_fd_pr__pfet_01v8
+x a2 a_n943_n1765# DVDD DVDD s=5400,254 d=10400,504 l=30 w=200 x=-888 y=-1764 sky130_fd_pr__pfet_01v8
+x a5 a_n1999_n2685# a_n5828_n3031# DGND s=3510,184 d=6760,364 l=30 w=130 x=-1944 y=-2684 sky130_fd_pr__nfet_01v8
+x a_2580_n3031# DGND a_4421_n2685# DGND s=3510,184 d=3510,184 l=30 w=130 x=4391 y=-2684 sky130_fd_pr__nfet_01v8
+x a_n8259_n525# a_n6887_n2385# a_n7728_n3031# DGND s=2268,138 d=2268,138 l=30 w=84 x=-6666 y=-2384 sky130_fd_pr__nfet_01v8
+x a_2468_n2257# a_3237_n2639# a_2820_n2749# DGND s=2268,138 d=2268,138 l=30 w=84 x=3457 y=-2638 sky130_fd_pr__nfet_01v8
+x a_n8273_n993# a_n8063_n895# DVDD DVDD s=5400,254 d=10400,504 l=30 w=200 x=-8008 y=-894 sky130_fd_pr__pfet_01v8
+x a3 a_n3500_n551# DVDD DVDD s=5400,254 d=10400,504 l=30 w=200 x=-1240 y=-894 sky130_fd_pr__pfet_01v8
+x b2 DVDD a_n591_n895# DVDD s=10400,504 d=5400,254 l=30 w=200 x=-620 y=-894 sky130_fd_pr__pfet_01v8
+x DVDD a_699_95# DGND DGND s=2268,138 d=2268,138 l=30 w=84 x=753 y=95 sky130_fd_pr__nfet_01v8
+x a_n8273_n993# a_n6459_n779# DVDD DVDD s=4368,272 d=2268,138 l=30 w=84 x=-6406 y=-778 sky130_fd_pr__pfet_01v8
+x a_n3668_n2411# DVDD a_n3638_n2019# DVDD s=6300,318 d=2772,150 l=30 w=84 x=-3667 y=-2018 sky130_fd_pr__pfet_01v8
+x a_4171_n1765# a_4421_n1765# a_4505_n1445# DVDD s=10400,504 d=12000,520 l=30 w=200 x=4663 y=-1764 sky130_fd_pr__pfet_01v8
+x a_2327_95# a_2767_461# a_3024_95# DVDD s=2478,143 d=2772,150 l=30 w=84 x=2994 y=461 sky130_fd_pr__pfet_01v8
+x a_n5052_n397# a_n5094_n525# a_n4998_n525# DVDD s=2772,150 d=1764,126 l=30 w=84 x=-5027 y=-524 sky130_fd_pr__pfet_01v8
+x b4 DGND a_n1999_n2385# DGND s=6760,364 d=3510,184 l=30 w=130 x=-2028 y=-2384 sky130_fd_pr__nfet_01v8
+x a_n3596_n2129# a_n3374_n2385# DGND DGND s=2268,138 d=4368,272 l=30 w=84 x=-3146 y=-2384 sky130_fd_pr__nfet_01v8
+x a_n7544_n2411# a_n7394_n1791# a_n5534_n2385# DGND s=2772,150 d=2478,143 l=30 w=84 x=-5563 y=-2384 sky130_fd_pr__nfet_01v8
+x a_2672_n525# a_5000_95# DGND DGND s=2772,150 d=4704,280 l=30 w=84 x=5066 y=95 sky130_fd_pr__nfet_01v8
+x a_2300_n2129# a_2258_n2019# a_2354_n2019# DVDD s=2772,150 d=1764,126 l=30 w=84 x=2324 y=-2018 sky130_fd_pr__pfet_01v8
+x a_n6580_69# a_n5589_95# DGND DGND s=2520,144 d=6384,320 l=30 w=84 x=-5528 y=95 sky130_fd_pr__nfet_01v8
+x a_n3596_n397# a_n3638_n525# a_n3542_n525# DVDD s=2772,150 d=1764,126 l=30 w=84 x=-3571 y=-524 sky130_fd_pr__pfet_01v8
+x a_n943_345# a_343_n525# DVDD DVDD s=2268,138 d=2268,138 l=30 w=84 x=397 y=-524 sky130_fd_pr__pfet_01v8
+x a1 a_n591_n3005# DVDD DVDD s=5400,254 d=10400,504 l=30 w=200 x=-536 y=-3004 sky130_fd_pr__pfet_01v8
+x a_4981_n2992# a_5400_n2639# DGND DGND s=2772,150 d=4514,209 l=30 w=84 x=5466 y=-2638 sky130_fd_pr__nfet_01v8
+x a_n5756_n2877# a_n6474_n3031# a_n4837_n3005# DVDD s=2268,138 d=2520,144 l=30 w=84 x=-4866 y=-3004 sky130_fd_pr__pfet_01v8
+x a_2327_95# a_4045_95# a_2580_n1791# DGND s=2520,144 d=2268,138 l=30 w=84 x=4105 y=95 sky130_fd_pr__nfet_01v8
+x b5 DVDD a_n3596_n2877# DVDD s=10400,504 d=5400,254 l=30 w=200 x=-1676 y=-3004 sky130_fd_pr__pfet_01v8
+x a_n8668_n1637# a_n8446_n1399# DGND DGND s=2268,138 d=4368,272 l=30 w=84 x=-8218 y=-1398 sky130_fd_pr__nfet_01v8
+x DVDD a_n7656_n2749# a_n6905_n2639# DGND s=2268,138 d=2520,144 l=30 w=84 x=-6934 y=-2638 sky130_fd_pr__nfet_01v8
+x b0 DVDD a_n1295_345# DVDD s=10400,504 d=5400,254 l=30 w=200 x=-1324 y=345 sky130_fd_pr__pfet_01v8
+x b1 DVDD a_n3668_n1171# DVDD s=10400,504 d=5400,254 l=30 w=200 x=-2028 y=-524 sky130_fd_pr__pfet_01v8
+x a_n8177_n1171# a_n6125_n1145# DGND DGND s=2520,144 d=6384,320 l=30 w=84 x=-6064 y=-1144 sky130_fd_pr__nfet_01v8
+x b3 DVDD a_n239_n1765# DVDD s=10400,504 d=5400,254 l=30 w=200 x=-268 y=-1764 sky130_fd_pr__pfet_01v8
+x b5 DGND a_n1295_n2685# DGND s=6760,364 d=3510,184 l=30 w=130 x=-1324 y=-2684 sky130_fd_pr__nfet_01v8
+x a_n5660_n1791# a_n5171_n1765# a_n7118_n1791# DVDD s=2268,138 d=2268,138 l=30 w=84 x=-4950 y=-1764 sky130_fd_pr__pfet_01v8
+x b3 DVDD a_n591_n1765# DVDD s=10400,504 d=5400,254 l=30 w=200 x=-620 y=-1764 sky130_fd_pr__pfet_01v8
+x DVDD a_n3011_n2639# a_n4406_n3031# DGND s=2268,138 d=2268,138 l=30 w=84 x=-2790 y=-2638 sky130_fd_pr__nfet_01v8
+x a_1866_n1765# a_2672_n525# a_2768_n525# DVDD s=2772,150 d=1764,126 l=30 w=84 x=2738 y=-524 sky130_fd_pr__pfet_01v8
+x a_n5404_n889# a_n5446_n1145# a_n5350_n1145# DGND s=2772,150 d=1764,126 l=30 w=84 x=-5379 y=-1144 sky130_fd_pr__nfet_01v8
+x a_n3668_n1171# a_n3374_n1145# DGND DGND s=2478,143 d=2268,138 l=30 w=84 x=-3314 y=-1144 sky130_fd_pr__nfet_01v8
+x a_3650_n2411# DGND a_4523_n2135# DGND s=6760,364 d=3510,184 l=30 w=130 x=4575 y=-2384 sky130_fd_pr__nfet_01v8
+x a_2228_n2411# a_2522_n2385# DGND DGND s=2478,143 d=2268,138 l=30 w=84 x=2581 y=-2384 sky130_fd_pr__nfet_01v8
+x a_n943_n525# DGND a_699_n1145# DGND s=4368,272 d=2268,138 l=30 w=84 x=669 y=-1144 sky130_fd_pr__nfet_01v8
+x a_n8684_223# DGND a_n6822_n1145# DGND s=2268,138 d=2268,138 l=30 w=84 x=-6678 y=-1144 sky130_fd_pr__nfet_01v8
+x a_n6508_n397# a_n6550_n159# a_n6454_n159# DGND s=2772,150 d=1764,126 l=30 w=84 x=-6483 y=-158 sky130_fd_pr__nfet_01v8
+x a_n6382_95# a_3237_n3005# DVDD DVDD s=4368,272 d=2268,138 l=30 w=84 x=3289 y=-3004 sky130_fd_pr__pfet_01v8
+x a_n7472_n2129# a_n7728_n3031# a_n6553_n2019# DVDD s=2268,138 d=2520,144 l=30 w=84 x=-6582 y=-2018 sky130_fd_pr__pfet_01v8
+x a_n6412_69# a_n6454_95# a_n6382_95# DGND s=1764,126 d=2772,150 l=30 w=84 x=-6411 y=95 sky130_fd_pr__nfet_01v8
+x a_n1295_345# a_1124_n779# DVDD DVDD s=2772,150 d=6300,318 l=30 w=84 x=1190 y=-778 sky130_fd_pr__pfet_01v8
+x a_n3500_n1791# DGND a_n3374_n1399# DGND s=2268,138 d=2268,138 l=30 w=84 x=-3230 y=-1398 sky130_fd_pr__nfet_01v8
+x a_n7549_n551# a_n8924_69# DVDD DVDD s=10400,504 d=10400,504 l=30 w=200 x=-7225 y=345 sky130_fd_pr__pfet_01v8
+x a_259_n1145# DGND a_2415_n1145# DGND s=2268,138 d=2478,143 l=30 w=84 x=2553 y=-1144 sky130_fd_pr__nfet_01v8
+x a_n5124_69# DVDD a_n4467_461# DVDD s=2268,138 d=2268,138 l=30 w=84 x=-4330 y=461 sky130_fd_pr__pfet_01v8
+x a_n6580_69# a_n4926_95# a_n4830_95# DGND s=2772,150 d=2478,143 l=30 w=84 x=-4859 y=95 sky130_fd_pr__nfet_01v8
+x a_n5476_n1171# a_n4956_n551# a_n3374_n779# DVDD s=2772,150 d=2478,143 l=30 w=84 x=-3403 y=-778 sky130_fd_pr__pfet_01v8
+x a_n5828_n3031# DVDD a_n5171_n3005# DVDD s=2268,138 d=2268,138 l=30 w=84 x=-5034 y=-3004 sky130_fd_pr__pfet_01v8
+x a_n8177_n1171# a_n8313_n895# DGND DGND s=3510,184 d=3510,184 l=30 w=130 x=-8176 y=-1144 sky130_fd_pr__nfet_01v8
+x a_n943_n525# a_169_n779# a_259_n1145# DVDD s=2520,144 d=2268,138 l=30 w=84 x=229 y=-778 sky130_fd_pr__pfet_01v8
+x DVDD a_n5171_n2019# a_n7544_n2411# DVDD s=2268,138 d=2268,138 l=30 w=84 x=-4950 y=-2018 sky130_fd_pr__pfet_01v8
+x a_n6412_n551# a_n5923_n159# a_n8177_n1171# DGND s=2268,138 d=2268,138 l=30 w=84 x=-5702 y=-158 sky130_fd_pr__nfet_01v8
+x a_259_n525# DVDD a_1885_n525# DVDD s=6300,318 d=2520,144 l=30 w=84 x=1855 y=-524 sky130_fd_pr__pfet_01v8
+x a_n591_n525# a_1052_n525# a_1124_n525# DVDD s=1764,126 d=2772,150 l=30 w=84 x=1094 y=-524 sky130_fd_pr__pfet_01v8
+x a_n7896_n3031# a_n6905_n3005# DVDD DVDD s=2520,144 d=6300,318 l=30 w=84 x=-6844 y=-3004 sky130_fd_pr__pfet_01v8
+x a_n7896_n3031# DGND a_n7239_n2639# DGND s=2268,138 d=2268,138 l=30 w=84 x=-7102 y=-2638 sky130_fd_pr__nfet_01v8
+x a_2396_n2411# a_2194_n1791# a_2874_n1765# DVDD s=2772,150 d=2478,143 l=30 w=84 x=2844 y=-1764 sky130_fd_pr__pfet_01v8
+x a_1975_n525# DGND a_3871_n159# DGND s=4368,272 d=2268,138 l=30 w=84 x=3841 y=-158 sky130_fd_pr__nfet_01v8
+x a_2580_n1791# DVDD a_3237_n1765# DVDD s=2268,138 d=2268,138 l=30 w=84 x=3373 y=-1764 sky130_fd_pr__pfet_01v8
+x a_n3500_69# a_n3542_461# a_n3470_95# DVDD s=1764,126 d=2772,150 l=30 w=84 x=-3499 y=461 sky130_fd_pr__pfet_01v8
+x a_n5052_n397# a_n4467_n159# DGND DGND s=4368,272 d=2268,138 l=30 w=84 x=-4414 y=-158 sky130_fd_pr__nfet_01v8
+x a_2672_n1145# DGND a_3871_n159# DGND s=2268,138 d=2478,143 l=30 w=84 x=4009 y=-158 sky130_fd_pr__nfet_01v8
+x a_n4406_n3031# a_n5756_n2877# DGND DGND s=6760,364 d=6760,364 l=30 w=130 x=-4405 y=-2684 sky130_fd_pr__nfet_01v8
+x a_n3500_n551# DGND a_n3374_n159# DGND s=2268,138 d=2268,138 l=30 w=84 x=-3230 y=-158 sky130_fd_pr__nfet_01v8
+x a_n5756_n2877# a_n5171_n2639# DGND DGND s=4368,272 d=2268,138 l=30 w=84 x=-5118 y=-2638 sky130_fd_pr__nfet_01v8
+x a_n3596_351# a_n3374_95# DGND DGND s=2268,138 d=4368,272 l=30 w=84 x=-3146 y=95 sky130_fd_pr__nfet_01v8
+x DVDD a_2580_n1791# a_4219_461# DVDD s=2268,138 d=2268,138 l=30 w=84 x=4189 y=461 sky130_fd_pr__pfet_01v8
+x a_n3500_n2411# a_n3011_n2385# a_n4406_n2411# DGND s=2268,138 d=2268,138 l=30 w=84 x=-2790 y=-2384 sky130_fd_pr__nfet_01v8
+x a_259_n525# DGND a_2415_n159# DGND s=2268,138 d=2478,143 l=30 w=84 x=2553 y=-158 sky130_fd_pr__nfet_01v8
+x a_n8924_69# DVDD a_n8894_461# DVDD s=6300,318 d=2772,150 l=30 w=84 x=-8923 y=461 sky130_fd_pr__pfet_01v8
+x a_2652_n1637# a_2396_n2411# a_3571_n1399# DGND s=2268,138 d=2520,144 l=30 w=84 x=3541 y=-1398 sky130_fd_pr__nfet_01v8
+x a_n591_n3005# a_699_n2639# DGND DGND s=2268,138 d=2268,138 l=30 w=84 x=753 y=-2638 sky130_fd_pr__nfet_01v8
+x a_n4926_95# DVDD a_3515_n779# DVDD s=2268,138 d=4368,272 l=30 w=84 x=3653 y=-778 sky130_fd_pr__pfet_01v8
+x a4 a_n1647_n205# a_n3596_n397# DGND s=3510,184 d=6760,364 l=30 w=130 x=-1592 y=-204 sky130_fd_pr__nfet_01v8
+x b1 DGND a_n943_n205# DGND s=6760,364 d=3510,184 l=30 w=130 x=-972 y=-204 sky130_fd_pr__nfet_01v8
+x a5 a_n5828_n3031# DVDD DVDD s=5400,254 d=10400,504 l=30 w=200 x=-1944 y=-3004 sky130_fd_pr__pfet_01v8
+x a_2652_n1637# DGND a_4171_n1765# DGND s=6760,364 d=3510,184 l=30 w=130 x=4223 y=-1444 sky130_fd_pr__nfet_01v8
+x b1 DVDD a_n591_n525# DVDD s=10400,504 d=5400,254 l=30 w=200 x=-620 y=-524 sky130_fd_pr__pfet_01v8
+x b0 DVDD a_n239_345# DVDD s=10400,504 d=5400,254 l=30 w=200 x=-268 y=345 sky130_fd_pr__pfet_01v8
+x a3 a_n3596_351# DVDD DVDD s=5400,254 d=10400,504 l=30 w=200 x=-1240 y=-524 sky130_fd_pr__pfet_01v8
+x a_n8572_n1791# a_n8083_n1399# a_n8643_n257# DGND s=2268,138 d=2268,138 l=30 w=84 x=-7862 y=-1398 sky130_fd_pr__nfet_01v8
+x a_2580_n3031# DVDD a_4421_n3005# DVDD s=5400,254 d=5400,254 l=30 w=200 x=4391 y=-3004 sky130_fd_pr__pfet_01v8
+x a_2652_n1637# a_4421_n1445# a_4505_n1445# DGND s=3510,184 d=10010,284 l=30 w=130 x=4475 y=-1444 sky130_fd_pr__nfet_01v8
+x a_n8852_351# a_n8894_461# a_n8798_461# DVDD s=2772,150 d=1764,126 l=30 w=84 x=-8827 y=461 sky130_fd_pr__pfet_01v8
+x a_n3500_69# a_n3542_95# a_n3470_95# DGND s=1764,126 d=2772,150 l=30 w=84 x=-3499 y=95 sky130_fd_pr__nfet_01v8
+x a_n7645_n293# DGND a_n7685_n525# DGND s=6760,364 d=3510,184 l=30 w=130 x=-7632 y=-204 sky130_fd_pr__nfet_01v8
+x a_n8883_n512# a_n8939_n486# DVDD DVDD s=4704,280 d=2772,150 l=30 w=84 x=-8882 y=-485 sky130_fd_pr__pfet_01v8
+x a_n8684_223# a_n6459_n779# a_n8572_n1791# DVDD s=2268,138 d=2268,138 l=30 w=84 x=-6238 y=-778 sky130_fd_pr__pfet_01v8
+x a_n7394_n1791# DGND a_n6933_n1765# DGND s=6760,364 d=3510,184 l=30 w=130 x=-6880 y=-1444 sky130_fd_pr__nfet_01v8
+x b5 DGND a_n1999_n2685# DGND s=6760,364 d=3510,184 l=30 w=130 x=-2028 y=-2684 sky130_fd_pr__nfet_01v8
+x a_2672_n525# a_4219_95# DGND DGND s=2268,138 d=2268,138 l=30 w=84 x=4273 y=95 sky130_fd_pr__nfet_01v8
+x a_n5308_n1171# a_n5350_n779# a_n6508_n397# DVDD s=1764,126 d=2772,150 l=30 w=84 x=-5307 y=-778 sky130_fd_pr__pfet_01v8
+x a_n5756_n1637# a_n7118_n1791# a_n4837_n1765# DVDD s=2268,138 d=2520,144 l=30 w=84 x=-4866 y=-1764 sky130_fd_pr__pfet_01v8
+x a1 a_n591_n1765# DVDD DVDD s=5400,254 d=10400,504 l=30 w=200 x=-536 y=-1764 sky130_fd_pr__pfet_01v8
+x a5 a_n1999_n205# a_n3668_n1171# DGND s=3510,184 d=6760,364 l=30 w=130 x=-1944 y=-204 sky130_fd_pr__nfet_01v8
+x a_5179_n2966# DGND a_n9234_69# DGND s=4514,209 d=6760,364 l=30 w=130 x=5575 y=-2684 sky130_fd_pr__nfet_01v8
+x a_n3668_69# a_n3374_95# DGND DGND s=2478,143 d=2268,138 l=30 w=84 x=-3314 y=95 sky130_fd_pr__nfet_01v8
+x a_2300_n2129# a_2885_n2385# DGND DGND s=4368,272 d=2268,138 l=30 w=84 x=2937 y=-2384 sky130_fd_pr__nfet_01v8
+x b3 DVDD a_n3668_n1791# DVDD s=10400,504 d=5400,254 l=30 w=200 x=-1676 y=-1764 sky130_fd_pr__pfet_01v8
+x a_n7645_n293# a_n7435_n525# DVDD DVDD s=5400,254 d=10400,504 l=30 w=200 x=-7380 y=-524 sky130_fd_pr__pfet_01v8
+x a_1866_n2385# a_3650_n2411# a_4224_n1145# DGND s=2772,150 d=1764,126 l=30 w=84 x=4194 y=-1144 sky130_fd_pr__nfet_01v8
+x a_n3596_n1637# a_n3374_n1399# DGND DGND s=2268,138 d=4368,272 l=30 w=84 x=-3146 y=-1398 sky130_fd_pr__nfet_01v8
+x a_n5756_n2129# a_n5171_n2385# DGND DGND s=4368,272 d=2268,138 l=30 w=84 x=-5118 y=-2384 sky130_fd_pr__nfet_01v8
+x a_2672_n525# a_5000_461# DVDD DVDD s=2772,150 d=6300,318 l=30 w=84 x=5066 y=461 sky130_fd_pr__pfet_01v8
+x a_956_n1765# a_2415_n1145# DGND DGND s=2268,138 d=2268,138 l=30 w=84 x=2469 y=-1144 sky130_fd_pr__nfet_01v8
+x DVDD a_n7239_n3005# DVDD DVDD s=4368,272 d=2268,138 l=30 w=84 x=-7186 y=-3004 sky130_fd_pr__pfet_01v8
+x a3 a_n1295_345# DVDD DVDD s=5400,254 d=10400,504 l=30 w=200 x=-1240 y=345 sky130_fd_pr__pfet_01v8
+x a_n7118_n1791# a_n8273_n993# a_n5534_n1399# DGND s=2772,150 d=2478,143 l=30 w=84 x=-5563 y=-1398 sky130_fd_pr__nfet_01v8
+x a_n5476_n1171# a_n4485_n779# DVDD DVDD s=2520,144 d=6300,318 l=30 w=84 x=-4424 y=-778 sky130_fd_pr__pfet_01v8
+x a_n5756_n2129# a_n7544_n2411# a_n4837_n2019# DVDD s=2268,138 d=2520,144 l=30 w=84 x=-4866 y=-2018 sky130_fd_pr__pfet_01v8
+x DVDD a_4575_461# DVDD DVDD s=2268,138 d=2268,138 l=30 w=84 x=4629 y=461 sky130_fd_pr__pfet_01v8
+x a_n4956_n551# DVDD a_n4830_n525# DVDD s=2268,138 d=2268,138 l=30 w=84 x=-4686 y=-524 sky130_fd_pr__pfet_01v8
+x a_2580_n3031# a_3571_n2639# DGND DGND s=2520,144 d=6384,320 l=30 w=84 x=3631 y=-2638 sky130_fd_pr__nfet_01v8
+x a_n239_n3005# a_699_n2385# DGND DGND s=2268,138 d=2268,138 l=30 w=84 x=753 y=-2384 sky130_fd_pr__nfet_01v8
+x a_n8572_n1791# DVDD a_n8446_n1765# DVDD s=2268,138 d=2268,138 l=30 w=84 x=-8302 y=-1764 sky130_fd_pr__pfet_01v8
+x a_n3668_69# DGND a_n3638_95# DGND s=4704,280 d=2772,150 l=30 w=84 x=-3667 y=95 sky130_fd_pr__nfet_01v8
+x a_956_n1145# a_1885_n525# a_1975_n525# DVDD s=2520,144 d=2268,138 l=30 w=84 x=1945 y=-524 sky130_fd_pr__pfet_01v8
+x DVDD DVDD a_n3374_n3005# DVDD s=2268,138 d=2268,138 l=30 w=84 x=-3230 y=-3004 sky130_fd_pr__pfet_01v8
+x b5 DVDD a_n3500_n2411# DVDD s=10400,504 d=5400,254 l=30 w=200 x=-1324 y=-3004 sky130_fd_pr__pfet_01v8
+x a_n7728_n3031# a_n7239_n2639# a_n7656_n2749# DGND s=2268,138 d=2268,138 l=30 w=84 x=-7018 y=-2638 sky130_fd_pr__nfet_01v8
+x a_n8852_351# a_n8684_223# a_n7933_461# DVDD s=2268,138 d=2520,144 l=30 w=84 x=-7962 y=461 sky130_fd_pr__pfet_01v8
+x a_2652_n1637# a_3237_n1765# DVDD DVDD s=4368,272 d=2268,138 l=30 w=84 x=3289 y=-1764 sky130_fd_pr__pfet_01v8
+x a_n8668_n1637# a_n8083_n1399# DGND DGND s=4368,272 d=2268,138 l=30 w=84 x=-8030 y=-1398 sky130_fd_pr__nfet_01v8
+x a_n3596_351# a_n5124_69# a_n2677_95# DGND s=2268,138 d=2520,144 l=30 w=84 x=-2706 y=95 sky130_fd_pr__nfet_01v8
+x a_259_n1145# a_699_n779# a_956_n1145# DVDD s=2478,143 d=2772,150 l=30 w=84 x=926 y=-778 sky130_fd_pr__pfet_01v8
+x a_n8740_n1791# a_n7749_n1765# DVDD DVDD s=2520,144 d=6300,318 l=30 w=84 x=-7688 y=-1764 sky130_fd_pr__pfet_01v8
+x a_n5828_n1791# DVDD a_n5171_n1765# DVDD s=2268,138 d=2268,138 l=30 w=84 x=-5034 y=-1764 sky130_fd_pr__pfet_01v8
+x a_n3668_n3031# a_n3374_n2639# DGND DGND s=2478,143 d=2268,138 l=30 w=84 x=-3314 y=-2638 sky130_fd_pr__nfet_01v8
+x DGND a_3237_n1399# a_2396_n2411# DGND s=2268,138 d=2268,138 l=30 w=84 x=3457 y=-1398 sky130_fd_pr__nfet_01v8
+x a_n943_n2135# DGND a_699_n2639# DGND s=4368,272 d=2268,138 l=30 w=84 x=669 y=-2638 sky130_fd_pr__nfet_01v8
+x a_4523_n2135# a_4857_n2385# DGND DGND s=10010,284 d=8320,388 l=30 w=130 x=5011 y=-2384 sky130_fd_pr__nfet_01v8
+x a_2396_n2411# a_2885_n2385# a_2468_n2257# DGND s=2268,138 d=2268,138 l=30 w=84 x=3105 y=-2384 sky130_fd_pr__nfet_01v8
+x a_n5756_n2877# a_n5798_n2639# a_n5702_n2639# DGND s=2772,150 d=1764,126 l=30 w=84 x=-5731 y=-2638 sky130_fd_pr__nfet_01v8
+x a_n943_n525# DGND a_343_n1145# DGND s=2268,138 d=4368,272 l=30 w=84 x=481 y=-1144 sky130_fd_pr__nfet_01v8
+x a_n239_n895# a_699_n159# DGND DGND s=2268,138 d=2268,138 l=30 w=84 x=753 y=-158 sky130_fd_pr__nfet_01v8
+x a_n8259_n525# DVDD a_n7250_n2019# DVDD s=2268,138 d=2268,138 l=30 w=84 x=-7106 y=-2018 sky130_fd_pr__pfet_01v8
+x a_n4926_95# a_4224_n1145# a_4296_n1145# DGND s=1764,126 d=2772,150 l=30 w=84 x=4266 y=-1144 sky130_fd_pr__nfet_01v8
+x a_n8668_n1637# a_n8643_n257# a_n7749_n1399# DGND s=2268,138 d=2520,144 l=30 w=84 x=-7778 y=-1398 sky130_fd_pr__nfet_01v8
+x a_n6382_95# a_2820_n2749# a_3571_n3005# DVDD s=2268,138 d=2520,144 l=30 w=84 x=3541 y=-3004 sky130_fd_pr__pfet_01v8
+x a_2228_n2411# a_3219_n2385# DGND DGND s=2520,144 d=6384,320 l=30 w=84 x=3279 y=-2384 sky130_fd_pr__nfet_01v8
+x a_n5828_n2411# DVDD a_n5171_n2019# DVDD s=2268,138 d=2268,138 l=30 w=84 x=-5034 y=-2018 sky130_fd_pr__pfet_01v8
+x a_n4956_n551# a_n4467_n159# a_n6580_n551# DGND s=2268,138 d=2268,138 l=30 w=84 x=-4246 y=-158 sky130_fd_pr__nfet_01v8
+x a_n7118_n1791# a_n6933_n1765# DGND DGND s=3510,184 d=3510,184 l=30 w=130 x=-6796 y=-1444 sky130_fd_pr__nfet_01v8
+x a_n4406_n3031# a_n5756_n2877# DVDD DVDD s=10400,504 d=10400,504 l=30 w=200 x=-4405 y=-3004 sky130_fd_pr__pfet_01v8
+x a_3431_n525# DVDD a_4773_n2135# DVDD s=5400,254 d=5400,254 l=30 w=200 x=4743 y=-2134 sky130_fd_pr__pfet_01v8
+x a_n8883_n512# a_n8939_n486# DGND DGND s=4368,272 d=5796,222 l=30 w=84 x=-8882 y=-158 sky130_fd_pr__nfet_01v8
+x a_n3500_n551# a_n3011_n159# a_n5124_n551# DGND s=2268,138 d=2268,138 l=30 w=84 x=-2790 y=-158 sky130_fd_pr__nfet_01v8
+x a_2672_n1145# a_3515_n159# DGND DGND s=2268,138 d=2268,138 l=30 w=84 x=3569 y=-158 sky130_fd_pr__nfet_01v8
+x a_n5476_n1171# DGND a_n5446_n1145# DGND s=4704,280 d=2772,150 l=30 w=84 x=-5475 y=-1144 sky130_fd_pr__nfet_01v8
+x b1 DGND a_n1295_n205# DGND s=6760,364 d=3510,184 l=30 w=130 x=-1324 y=-204 sky130_fd_pr__nfet_01v8
+x a_956_n1145# DGND a_2415_n159# DGND s=4368,272 d=2268,138 l=30 w=84 x=2385 y=-158 sky130_fd_pr__nfet_01v8
+x a_n3668_n1171# DGND a_n3011_n1145# DGND s=2268,138 d=2268,138 l=30 w=84 x=-2874 y=-1144 sky130_fd_pr__nfet_01v8
+x a_4505_n2685# a_5069_n1445# a_5153_n1445# DGND s=3510,184 d=3510,184 l=30 w=130 x=5123 y=-1444 sky130_fd_pr__nfet_01v8
+x a5 a_n3668_n2411# DVDD DVDD s=5400,254 d=10400,504 l=30 w=200 x=-1944 y=-1764 sky130_fd_pr__pfet_01v8
+x a_n7472_n2129# a_n6887_n2385# DGND DGND s=4368,272 d=2268,138 l=30 w=84 x=-6834 y=-2384 sky130_fd_pr__nfet_01v8
+x a_n3596_n889# a_n3011_n779# DVDD DVDD s=4368,272 d=2268,138 l=30 w=84 x=-2958 y=-778 sky130_fd_pr__pfet_01v8
+x a_2580_n1791# DVDD a_4421_n1765# DVDD s=5400,254 d=5400,254 l=30 w=200 x=4391 y=-1764 sky130_fd_pr__pfet_01v8
+x a_1866_n2385# a_2580_n3031# a_3515_n779# DVDD s=2268,138 d=2268,138 l=30 w=84 x=3485 y=-778 sky130_fd_pr__pfet_01v8
+x a_n4054_n1171# a_n5308_n1171# DVDD DVDD s=10400,504 d=10400,504 l=30 w=200 x=-4053 y=-894 sky130_fd_pr__pfet_01v8
+x a_n3500_n1791# a_n3011_n1399# a_n4406_n1791# DGND s=2268,138 d=2268,138 l=30 w=84 x=-2790 y=-1398 sky130_fd_pr__nfet_01v8
+x a_n8924_69# a_n7933_461# DVDD DVDD s=2520,144 d=6300,318 l=30 w=84 x=-7872 y=461 sky130_fd_pr__pfet_01v8
+x a0 a_n239_345# DVDD DVDD s=5400,254 d=10400,504 l=30 w=200 x=-184 y=345 sky130_fd_pr__pfet_01v8
+x a_n3668_n2411# a_n3374_n2385# DGND DGND s=2478,143 d=2268,138 l=30 w=84 x=-3314 y=-2384 sky130_fd_pr__nfet_01v8
+x a_n7549_n551# a_n6382_95# a_n6286_95# DGND s=2772,150 d=2478,143 l=30 w=84 x=-6315 y=95 sky130_fd_pr__nfet_01v8
+x a_n591_n2135# DGND a_699_n2385# DGND s=4368,272 d=2268,138 l=30 w=84 x=669 y=-2384 sky130_fd_pr__nfet_01v8
+x a_n7549_n551# DGND a_n7435_n205# DGND s=3510,184 d=3510,184 l=30 w=130 x=-7464 y=-204 sky130_fd_pr__nfet_01v8
+x a_n5404_n889# a_n5828_n1791# a_n4485_n779# DVDD s=2268,138 d=2520,144 l=30 w=84 x=-4514 y=-778 sky130_fd_pr__pfet_01v8
+x a_n8668_n1637# a_n8446_n1765# DVDD DVDD s=2268,138 d=4368,272 l=30 w=84 x=-8218 y=-1764 sky130_fd_pr__pfet_01v8
+x a_n5756_n2129# a_n5798_n2385# a_n5702_n2385# DGND s=2772,150 d=1764,126 l=30 w=84 x=-5731 y=-2384 sky130_fd_pr__nfet_01v8
+x a_n4956_69# a_n4467_461# a_n6580_69# DVDD s=2268,138 d=2268,138 l=30 w=84 x=-4246 y=461 sky130_fd_pr__pfet_01v8
+x a_n3470_95# DVDD a_2059_n779# DVDD s=2268,138 d=4368,272 l=30 w=84 x=2197 y=-778 sky130_fd_pr__pfet_01v8
+x a_n3596_n2877# a_n3374_n3005# DVDD DVDD s=2268,138 d=4368,272 l=30 w=84 x=-3146 y=-3004 sky130_fd_pr__pfet_01v8
+x b5 DVDD a_n5828_n3031# DVDD s=10400,504 d=5400,254 l=30 w=200 x=-2028 y=-3004 sky130_fd_pr__pfet_01v8
+x a_n6474_n3031# a_n7472_n2129# a_n5534_n3005# DVDD s=2772,150 d=2478,143 l=30 w=84 x=-5563 y=-3004 sky130_fd_pr__pfet_01v8
+x a_2228_n2411# DVDD a_2885_n2019# DVDD s=2268,138 d=2268,138 l=30 w=84 x=3021 y=-2018 sky130_fd_pr__pfet_01v8
+x a_259_n1145# a_2840_n779# DVDD DVDD s=2772,150 d=6300,318 l=30 w=84 x=2906 y=-778 sky130_fd_pr__pfet_01v8
+x a_5179_n2966# DVDD a_n9234_69# DVDD s=6334,279 d=10400,504 l=30 w=200 x=5575 y=-3004 sky130_fd_pr__pfet_01v8
+x a_956_n525# DGND a_2411_95# DGND s=2268,138 d=4368,272 l=30 w=84 x=2549 y=95 sky130_fd_pr__nfet_01v8
+x a_n7656_n2749# m11 a_n7602_n2639# DGND s=2772,150 d=2478,143 l=30 w=84 x=-7631 y=-2638 sky130_fd_pr__nfet_01v8
+x a_2672_n1145# DGND a_3341_n159# DGND s=6384,320 d=2520,144 l=30 w=84 x=3311 y=-158 sky130_fd_pr__nfet_01v8
+x a_n3596_351# a_n5124_69# a_n2677_461# DVDD s=2268,138 d=2520,144 l=30 w=84 x=-2706 y=461 sky130_fd_pr__pfet_01v8
+x a_n6508_n397# a_n6550_n525# a_n6454_n525# DVDD s=2772,150 d=1764,126 l=30 w=84 x=-6483 y=-524 sky130_fd_pr__pfet_01v8
+x a_2327_95# DVDD a_4575_461# DVDD s=4368,272 d=2268,138 l=30 w=84 x=4545 y=461 sky130_fd_pr__pfet_01v8
+x a_n8273_n993# a_n8572_n1791# a_n6125_n1145# DGND s=2268,138 d=2520,144 l=30 w=84 x=-6154 y=-1144 sky130_fd_pr__nfet_01v8
+x a_n3500_n1791# DVDD a_n3374_n1765# DVDD s=2268,138 d=2268,138 l=30 w=84 x=-3230 y=-1764 sky130_fd_pr__pfet_01v8
+x b3 DVDD a_n1295_n1765# DVDD s=10400,504 d=5400,254 l=30 w=200 x=-1324 y=-1764 sky130_fd_pr__pfet_01v8
+x a_n3668_69# DGND a_n3011_95# DGND s=2268,138 d=2268,138 l=30 w=84 x=-2874 y=95 sky130_fd_pr__nfet_01v8
+x a_n8177_n1171# a_n8231_n895# DVDD DVDD s=5400,254 d=5400,254 l=30 w=200 x=-8176 y=-894 sky130_fd_pr__pfet_01v8
+x a_n1295_345# a_343_n1145# DGND DGND s=2268,138 d=2268,138 l=30 w=84 x=397 y=-1144 sky130_fd_pr__nfet_01v8
+x a_n1295_345# DGND a_699_n1145# DGND s=2268,138 d=2478,143 l=30 w=84 x=837 y=-1144 sky130_fd_pr__nfet_01v8
+x a_n5756_n1637# a_n5171_n1399# DGND DGND s=4368,272 d=2268,138 l=30 w=84 x=-5118 y=-1398 sky130_fd_pr__nfet_01v8
+x a_3431_n525# DGND a_4773_n2385# DGND s=3510,184 d=3510,184 l=30 w=130 x=4743 y=-2384 sky130_fd_pr__nfet_01v8
+x a_n6580_69# a_n6286_461# DVDD DVDD s=2478,143 d=2268,138 l=30 w=84 x=-6226 y=461 sky130_fd_pr__pfet_01v8
+x a_n6412_n551# a_n5923_n525# a_n8177_n1171# DVDD s=2268,138 d=2268,138 l=30 w=84 x=-5702 y=-524 sky130_fd_pr__pfet_01v8
+x a_n3668_n1171# a_n2677_n1145# DGND DGND s=2520,144 d=6384,320 l=30 w=84 x=-2616 y=-1144 sky130_fd_pr__nfet_01v8
+x a_n7544_n2411# DVDD a_n6887_n2019# DVDD s=2268,138 d=2268,138 l=30 w=84 x=-6750 y=-2018 sky130_fd_pr__pfet_01v8
+x a_n8643_n257# a_n8685_n159# a_n8685_n486# DGND s=2772,150 d=3990,179 l=30 w=84 x=-8618 y=-158 sky130_fd_pr__nfet_01v8
+x a_2468_n2257# a_3237_n3005# a_2820_n2749# DVDD s=2268,138 d=2268,138 l=30 w=84 x=3457 y=-3004 sky130_fd_pr__pfet_01v8
+x a_4171_n1765# a_4505_n1445# DGND DGND s=10010,284 d=8320,388 l=30 w=130 x=4659 y=-1444 sky130_fd_pr__nfet_01v8
+x b0 DGND a_n1999_95# DGND s=6760,364 d=3510,184 l=30 w=130 x=-2028 y=95 sky130_fd_pr__nfet_01v8
+x DVDD a_699_n1399# DGND DGND s=2268,138 d=2268,138 l=30 w=84 x=753 y=-1398 sky130_fd_pr__nfet_01v8
+x a_3431_n525# a_4605_n2135# DVDD DVDD s=5400,254 d=5400,254 l=30 w=200 x=4659 y=-2134 sky130_fd_pr__pfet_01v8
+x a_n5124_69# DVDD a_n5094_461# DVDD s=6300,318 d=2772,150 l=30 w=84 x=-5123 y=461 sky130_fd_pr__pfet_01v8
+x a_1975_n525# DVDD a_3871_n525# DVDD s=4368,272 d=2268,138 l=30 w=84 x=3841 y=-524 sky130_fd_pr__pfet_01v8
+x a_n3500_n2411# DVDD a_n3374_n2019# DVDD s=2268,138 d=2268,138 l=30 w=84 x=-3230 y=-2018 sky130_fd_pr__pfet_01v8
+x a_n5052_n397# a_n4467_n525# DVDD DVDD s=4368,272 d=2268,138 l=30 w=84 x=-4414 y=-524 sky130_fd_pr__pfet_01v8
+x a_2672_n1145# DVDD a_3871_n525# DVDD s=2268,138 d=2478,143 l=30 w=84 x=4009 y=-524 sky130_fd_pr__pfet_01v8
+x a_259_n1145# DGND a_1885_n1145# DGND s=6384,320 d=2520,144 l=30 w=84 x=1855 y=-1144 sky130_fd_pr__nfet_01v8
+x a_n6382_95# DGND a_4171_n3005# DGND s=6760,364 d=3510,184 l=30 w=130 x=4223 y=-2684 sky130_fd_pr__nfet_01v8
+x a_n3500_n551# DVDD a_n3374_n525# DVDD s=2268,138 d=2268,138 l=30 w=84 x=-3230 y=-524 sky130_fd_pr__pfet_01v8
+x a_4857_n2385# a_4973_n1445# a_5069_n1445# DGND s=4290,196 d=3510,184 l=30 w=130 x=5039 y=-1444 sky130_fd_pr__nfet_01v8
+x a_n4956_69# DGND a_n4830_95# DGND s=2268,138 d=2268,138 l=30 w=84 x=-4686 y=95 sky130_fd_pr__nfet_01v8
+x a_n8685_n486# DVDD a_n8259_n525# DVDD s=6334,279 d=10400,504 l=30 w=200 x=-8288 y=-524 sky130_fd_pr__pfet_01v8
+x a_259_n525# DVDD a_2415_n525# DVDD s=2268,138 d=2478,143 l=30 w=84 x=2553 y=-524 sky130_fd_pr__pfet_01v8
+x a_n6382_95# a_4421_n2685# a_4505_n2685# DGND s=3510,184 d=10010,284 l=30 w=130 x=4475 y=-2684 sky130_fd_pr__nfet_01v8
+x a_n7728_n3031# a_n7930_n2411# a_n7250_n2385# DGND s=2772,150 d=2478,143 l=30 w=84 x=-7279 y=-2384 sky130_fd_pr__nfet_01v8
+x a_n5052_351# a_n5094_461# a_n4998_461# DVDD s=2772,150 d=1764,126 l=30 w=84 x=-5027 y=461 sky130_fd_pr__pfet_01v8
+x b0 DVDD a_n3668_69# DVDD s=10400,504 d=5400,254 l=30 w=200 x=-1676 y=345 sky130_fd_pr__pfet_01v8
+x a_2652_n1637# a_2396_n2411# a_3571_n1765# DVDD s=2268,138 d=2520,144 l=30 w=84 x=3541 y=-1764 sky130_fd_pr__pfet_01v8
+x a_n4406_n1791# a_n5756_n1637# DVDD DVDD s=10400,504 d=10400,504 l=30 w=200 x=-4405 y=-1764 sky130_fd_pr__pfet_01v8
+x DVDD a_n7656_n2749# a_n6905_n3005# DVDD s=2268,138 d=2520,144 l=30 w=84 x=-6934 y=-3004 sky130_fd_pr__pfet_01v8
+x a0 a_n239_n205# a_n239_n525# DGND s=3510,184 d=6760,364 l=30 w=130 x=-184 y=-204 sky130_fd_pr__nfet_01v8
+x a_2194_n1791# m4 DGND DGND s=6760,364 d=6760,364 l=30 w=130 x=2194 y=-1444 sky130_fd_pr__nfet_01v8
+x a_n943_n2135# DGND a_343_n2639# DGND s=2268,138 d=4368,272 l=30 w=84 x=481 y=-2638 sky130_fd_pr__nfet_01v8
+x a_2327_95# a_2767_95# a_3024_95# DGND s=2478,143 d=2772,150 l=30 w=84 x=2994 y=95 sky130_fd_pr__nfet_01v8
+x a_n8572_n1791# a_n8083_n1765# a_n8643_n257# DVDD s=2268,138 d=2268,138 l=30 w=84 x=-7862 y=-1764 sky130_fd_pr__pfet_01v8
+x a_n3668_69# a_n2677_461# DVDD DVDD s=2520,144 d=6300,318 l=30 w=84 x=-2616 y=461 sky130_fd_pr__pfet_01v8
+x a_n5124_69# DGND a_n5094_95# DGND s=4704,280 d=2772,150 l=30 w=84 x=-5123 y=95 sky130_fd_pr__nfet_01v8
+x DVDD a_n3011_n3005# a_n4406_n3031# DVDD s=2268,138 d=2268,138 l=30 w=84 x=-2790 y=-3004 sky130_fd_pr__pfet_01v8
+x a_n7925_n293# DVDD a_n8574_n1171# DVDD s=5400,254 d=5400,254 l=30 w=200 x=-7912 y=-524 sky130_fd_pr__pfet_01v8
+x a_n6508_351# a_n6550_95# a_n6454_95# DGND s=2772,150 d=1764,126 l=30 w=84 x=-6483 y=95 sky130_fd_pr__nfet_01v8
+x a1 a_n591_n205# a_n591_n525# DGND s=3510,184 d=6760,364 l=30 w=130 x=-536 y=-204 sky130_fd_pr__nfet_01v8
+x a_n1295_345# DGND a_169_n1145# DGND s=6384,320 d=2520,144 l=30 w=84 x=139 y=-1144 sky130_fd_pr__nfet_01v8
+x a_2300_n2129# a_2468_n2257# a_3219_n2019# DVDD s=2268,138 d=2520,144 l=30 w=84 x=3189 y=-2018 sky130_fd_pr__pfet_01v8
+x a_4505_n1445# DVDD a_4883_n1445# DVDD s=12000,520 d=6600,266 l=30 w=200 x=4943 y=-1764 sky130_fd_pr__pfet_01v8
+x a_3024_95# DVDD m2 DVDD s=10400,504 d=10400,504 l=30 w=200 x=3644 y=345 sky130_fd_pr__pfet_01v8
+x a_n6412_n551# DGND a_n6286_n159# DGND s=2268,138 d=2268,138 l=30 w=84 x=-6142 y=-158 sky130_fd_pr__nfet_01v8
+x a_n3596_n889# a_n3638_n779# a_n3542_n779# DVDD s=2772,150 d=1764,126 l=30 w=84 x=-3571 y=-778 sky130_fd_pr__pfet_01v8
+x a_n1295_345# a_343_n779# DVDD DVDD s=2268,138 d=2268,138 l=30 w=84 x=397 y=-778 sky130_fd_pr__pfet_01v8
+x a_n6933_n1765# a_n7925_n293# DGND DGND s=10010,284 d=8320,388 l=30 w=130 x=-6444 y=-1444 sky130_fd_pr__nfet_01v8
+x a_2580_n1791# a_3571_n1399# DGND DGND s=2520,144 d=6384,320 l=30 w=84 x=3631 y=-1398 sky130_fd_pr__nfet_01v8
+x a_n7645_n293# a_n8852_351# DVDD DVDD s=10400,504 d=10400,504 l=30 w=200 x=-7577 y=345 sky130_fd_pr__pfet_01v8
+x a_n6508_n397# a_n5923_n159# DGND DGND s=4368,272 d=2268,138 l=30 w=84 x=-5870 y=-158 sky130_fd_pr__nfet_01v8
+x a_1975_n525# a_3341_n159# a_3431_n525# DGND s=2520,144 d=2268,138 l=30 w=84 x=3401 y=-158 sky130_fd_pr__nfet_01v8
+x a_n239_n525# DGND a_699_95# DGND s=4368,272 d=2268,138 l=30 w=84 x=669 y=95 sky130_fd_pr__nfet_01v8
+x DVDD a_n7866_n2639# a_n7770_n2639# DGND s=2772,150 d=1764,126 l=30 w=84 x=-7799 y=-2638 sky130_fd_pr__nfet_01v8
+x a_n8852_351# a_n8630_95# DGND DGND s=2268,138 d=4368,272 l=30 w=84 x=-8402 y=95 sky130_fd_pr__nfet_01v8
+x a_n3596_n1637# a_n3374_n1765# DVDD DVDD s=2268,138 d=4368,272 l=30 w=84 x=-3146 y=-1764 sky130_fd_pr__pfet_01v8
+x b3 DVDD a_n3668_n2411# DVDD s=10400,504 d=5400,254 l=30 w=200 x=-2028 y=-1764 sky130_fd_pr__pfet_01v8
+x a_n3668_n3031# DGND a_n3011_n2639# DGND s=2268,138 d=2268,138 l=30 w=84 x=-2874 y=-2638 sky130_fd_pr__nfet_01v8
+x a_n7118_n1791# a_n8273_n993# a_n5534_n1765# DVDD s=2772,150 d=2478,143 l=30 w=84 x=-5563 y=-1764 sky130_fd_pr__pfet_01v8
+x a_2396_n2411# DGND a_2522_n2385# DGND s=2268,138 d=2268,138 l=30 w=84 x=2665 y=-2384 sky130_fd_pr__nfet_01v8
+x a_n5052_351# a_n6580_69# a_n4133_461# DVDD s=2268,138 d=2520,144 l=30 w=84 x=-4162 y=461 sky130_fd_pr__pfet_01v8
+x a_3431_n525# a_4523_n2135# DGND DGND s=3510,184 d=3510,184 l=30 w=130 x=4659 y=-2384 sky130_fd_pr__nfet_01v8
+x a_259_n525# a_2059_n159# DGND DGND s=2268,138 d=2268,138 l=30 w=84 x=2113 y=-158 sky130_fd_pr__nfet_01v8
+x a_1975_n1145# a_4296_n1145# DGND DGND s=2772,150 d=4704,280 l=30 w=84 x=4362 y=-1144 sky130_fd_pr__nfet_01v8
+x a_n7896_n3031# DVDD a_n7239_n3005# DVDD s=2268,138 d=2268,138 l=30 w=84 x=-7102 y=-3004 sky130_fd_pr__pfet_01v8
+x a_n8259_n525# a_n6887_n2019# a_n7728_n3031# DVDD s=2268,138 d=2268,138 l=30 w=84 x=-6666 y=-2018 sky130_fd_pr__pfet_01v8
+x a_n3470_95# DGND a_2059_n1145# DGND s=2268,138 d=4368,272 l=30 w=84 x=2197 y=-1144 sky130_fd_pr__nfet_01v8
+x a_n8273_n993# a_n8063_n1145# a_n8021_n293# DGND s=3510,184 d=10010,284 l=30 w=130 x=-8008 y=-1144 sky130_fd_pr__nfet_01v8
+x a_956_n1765# a_2672_n1145# a_2768_n779# DVDD s=2772,150 d=1764,126 l=30 w=84 x=2738 y=-778 sky130_fd_pr__pfet_01v8
+x a_n3668_n1791# a_n3374_n1399# DGND DGND s=2478,143 d=2268,138 l=30 w=84 x=-3314 y=-1398 sky130_fd_pr__nfet_01v8
+x a_n3668_n551# a_n2677_n159# DGND DGND s=2520,144 d=6384,320 l=30 w=84 x=-2616 y=-158 sky130_fd_pr__nfet_01v8
+x a_n5756_n1637# a_n5798_n1399# a_n5702_n1399# DGND s=2772,150 d=1764,126 l=30 w=84 x=-5731 y=-1398 sky130_fd_pr__nfet_01v8
+x a_n239_n2135# DGND a_699_n1399# DGND s=4368,272 d=2268,138 l=30 w=84 x=669 y=-1398 sky130_fd_pr__nfet_01v8
+x a_n5756_n2877# a_n5171_n3005# DVDD DVDD s=4368,272 d=2268,138 l=30 w=84 x=-5118 y=-3004 sky130_fd_pr__pfet_01v8
+x a_n591_n2135# DGND a_343_n2385# DGND s=2268,138 d=4368,272 l=30 w=84 x=481 y=-2384 sky130_fd_pr__nfet_01v8
+x a_n3596_n2129# a_n3374_n2019# DVDD DVDD s=2268,138 d=4368,272 l=30 w=84 x=-3146 y=-2018 sky130_fd_pr__pfet_01v8
+x a_n9234_69# a_n8798_95# m7 DGND s=1764,126 d=2772,150 l=30 w=84 x=-8755 y=95 sky130_fd_pr__nfet_01v8
+x a_n8313_n895# a_n8021_n293# DGND DGND s=10010,284 d=8320,388 l=30 w=130 x=-7824 y=-1144 sky130_fd_pr__nfet_01v8
+x a_n8668_n1637# a_n8083_n1765# DVDD DVDD s=4368,272 d=2268,138 l=30 w=84 x=-8030 y=-1764 sky130_fd_pr__pfet_01v8
+x a_n7544_n2411# a_n7394_n1791# a_n5534_n2019# DVDD s=2772,150 d=2478,143 l=30 w=84 x=-5563 y=-2018 sky130_fd_pr__pfet_01v8
+x a_n5476_n1171# a_n5182_n779# DVDD DVDD s=2478,143 d=2268,138 l=30 w=84 x=-5122 y=-778 sky130_fd_pr__pfet_01v8
+x a_n943_n525# a_1052_n1145# a_1124_n1145# DGND s=1764,126 d=2772,150 l=30 w=84 x=1094 y=-1144 sky130_fd_pr__nfet_01v8
+x a_n591_345# DGND a_699_95# DGND s=2268,138 d=2478,143 l=30 w=84 x=837 y=95 sky130_fd_pr__nfet_01v8
+x a_2580_n3031# a_2874_n2639# DGND DGND s=2478,143 d=2268,138 l=30 w=84 x=2933 y=-2638 sky130_fd_pr__nfet_01v8
+x a_n591_n3005# a_699_n3005# DVDD DVDD s=2268,138 d=2268,138 l=30 w=84 x=753 y=-3004 sky130_fd_pr__pfet_01v8
+x a_n9234_69# a_n8798_461# m7 DVDD s=1764,126 d=2772,150 l=30 w=84 x=-8755 y=461 sky130_fd_pr__pfet_01v8
+x a_259_n1145# DVDD a_1885_n779# DVDD s=6300,318 d=2520,144 l=30 w=84 x=1855 y=-778 sky130_fd_pr__pfet_01v8
+x DGND a_3237_n1765# a_2396_n2411# DVDD s=2268,138 d=2268,138 l=30 w=84 x=3457 y=-1764 sky130_fd_pr__pfet_01v8
+x a_n6412_69# DVDD a_n6286_461# DVDD s=2268,138 d=2268,138 l=30 w=84 x=-6142 y=461 sky130_fd_pr__pfet_01v8
+x a_n5476_n1171# DVDD a_n5446_n779# DVDD s=6300,318 d=2772,150 l=30 w=84 x=-5475 y=-778 sky130_fd_pr__pfet_01v8
+x a_n943_n525# a_1052_n779# a_1124_n779# DVDD s=1764,126 d=2772,150 l=30 w=84 x=1094 y=-778 sky130_fd_pr__pfet_01v8
+x a_n239_n895# a_699_n525# DVDD DVDD s=2268,138 d=2268,138 l=30 w=84 x=753 y=-524 sky130_fd_pr__pfet_01v8
+x a_n3668_n2411# DGND a_n3011_n2385# DGND s=2268,138 d=2268,138 l=30 w=84 x=-2874 y=-2384 sky130_fd_pr__nfet_01v8
+x a_n5052_351# a_n6580_69# a_n4133_95# DGND s=2268,138 d=2520,144 l=30 w=84 x=-4162 y=95 sky130_fd_pr__nfet_01v8
+x a_n1295_n1765# a_343_n2639# DGND DGND s=2268,138 d=2268,138 l=30 w=84 x=397 y=-2638 sky130_fd_pr__nfet_01v8
+x b2 DVDD a_n3500_69# DVDD s=10400,504 d=5400,254 l=30 w=200 x=-972 y=-894 sky130_fd_pr__pfet_01v8
+x a_n8668_n1637# a_n8643_n257# a_n7749_n1765# DVDD s=2268,138 d=2520,144 l=30 w=84 x=-7778 y=-1764 sky130_fd_pr__pfet_01v8
+x a4 a_n3596_n889# DVDD DVDD s=5400,254 d=10400,504 l=30 w=200 x=-1592 y=-894 sky130_fd_pr__pfet_01v8
+x a_n1295_n1765# DGND a_699_n2639# DGND s=2268,138 d=2478,143 l=30 w=84 x=837 y=-2638 sky130_fd_pr__nfet_01v8
+x a_n8684_223# m7 a_n8630_461# DVDD s=2772,150 d=2478,143 l=30 w=84 x=-8659 y=461 sky130_fd_pr__pfet_01v8
+x a_n8924_69# DGND a_n8894_95# DGND s=4704,280 d=2772,150 l=30 w=84 x=-8923 y=95 sky130_fd_pr__nfet_01v8
+x a_n4956_n551# a_n4467_n525# a_n6580_n551# DVDD s=2268,138 d=2268,138 l=30 w=84 x=-4246 y=-524 sky130_fd_pr__pfet_01v8
+x a_2228_n2411# a_2522_n2019# DVDD DVDD s=2478,143 d=2268,138 l=30 w=84 x=2581 y=-2018 sky130_fd_pr__pfet_01v8
+x a_n5052_351# a_n4830_461# DVDD DVDD s=2268,138 d=4368,272 l=30 w=84 x=-4602 y=461 sky130_fd_pr__pfet_01v8
+x a_n6382_95# a_4171_n3005# a_4253_n3005# DVDD s=10400,504 d=5400,254 l=30 w=200 x=4223 y=-3004 sky130_fd_pr__pfet_01v8
+x a_n3668_n3031# a_n2677_n2639# DGND DGND s=2520,144 d=6384,320 l=30 w=84 x=-2616 y=-2638 sky130_fd_pr__nfet_01v8
+x a_2672_n1145# a_3515_n525# DVDD DVDD s=2268,138 d=2268,138 l=30 w=84 x=3569 y=-524 sky130_fd_pr__pfet_01v8
+x a_2580_n1791# a_4171_n1765# DGND DGND s=3510,184 d=3510,184 l=30 w=130 x=4307 y=-1444 sky130_fd_pr__nfet_01v8
+x a_n5124_69# a_n4133_461# DVDD DVDD s=2520,144 d=6300,318 l=30 w=84 x=-4072 y=461 sky130_fd_pr__pfet_01v8
+x a_n3500_n551# a_n3011_n525# a_n5124_n551# DVDD s=2268,138 d=2268,138 l=30 w=84 x=-2790 y=-524 sky130_fd_pr__pfet_01v8
+x a_956_n1145# DVDD a_2415_n525# DVDD s=4368,272 d=2268,138 l=30 w=84 x=2385 y=-524 sky130_fd_pr__pfet_01v8
+x a_n7118_n1791# DGND a_n6683_n1445# DGND s=3510,184 d=3510,184 l=30 w=130 x=-6712 y=-1444 sky130_fd_pr__nfet_01v8
+x a_n6382_95# a_4421_n3005# DVDD DVDD s=5400,254 d=10400,504 l=30 w=200 x=4475 y=-3004 sky130_fd_pr__pfet_01v8
+x a4 a_n3668_69# DVDD DVDD s=5400,254 d=10400,504 l=30 w=200 x=-1592 y=345 sky130_fd_pr__pfet_01v8
+x a_n8740_n1791# DGND a_n8083_n1399# DGND s=2268,138 d=2268,138 l=30 w=84 x=-7946 y=-1398 sky130_fd_pr__nfet_01v8
+x a5 a_n4054_n1171# DVDD DVDD s=5400,254 d=10400,504 l=30 w=200 x=-1944 y=-894 sky130_fd_pr__pfet_01v8
+x a_n8643_n257# m9 a_n8446_n1399# DGND s=2772,150 d=2478,143 l=30 w=84 x=-8475 y=-1398 sky130_fd_pr__nfet_01v8
+x a_n6508_351# a_n5923_461# DVDD DVDD s=4368,272 d=2268,138 l=30 w=84 x=-5870 y=461 sky130_fd_pr__pfet_01v8
+x a_n3500_n1791# a_n3011_n1765# a_n4406_n1791# DVDD s=2268,138 d=2268,138 l=30 w=84 x=-2790 y=-1764 sky130_fd_pr__pfet_01v8
+x a_n6382_95# a_2874_n2639# DGND DGND s=2268,138 d=4368,272 l=30 w=84 x=3101 y=-2638 sky130_fd_pr__nfet_01v8
+x a_2580_n3031# a_3571_n3005# DVDD DVDD s=2520,144 d=6300,318 l=30 w=84 x=3631 y=-3004 sky130_fd_pr__pfet_01v8
+x a_n5124_69# DGND a_n4467_95# DGND s=2268,138 d=2268,138 l=30 w=84 x=-4330 y=95 sky130_fd_pr__nfet_01v8
+x a_n7549_n551# a_n8924_69# DGND DGND s=6760,364 d=6760,364 l=30 w=130 x=-7225 y=95 sky130_fd_pr__nfet_01v8
+x a_n7728_n3031# a_n7239_n3005# a_n7656_n2749# DVDD s=2268,138 d=2268,138 l=30 w=84 x=-7018 y=-3004 sky130_fd_pr__pfet_01v8
+x a_n5124_69# a_n3470_95# a_n3374_461# DVDD s=2772,150 d=2478,143 l=30 w=84 x=-3403 y=461 sky130_fd_pr__pfet_01v8
+x a_259_95# DGND a_2237_95# DGND s=6384,320 d=2520,144 l=30 w=84 x=2207 y=95 sky130_fd_pr__nfet_01v8
+x a_n3596_n889# a_n3638_n1145# a_n3542_n1145# DGND s=2772,150 d=1764,126 l=30 w=84 x=-3571 y=-1144 sky130_fd_pr__nfet_01v8
+x a_n8924_69# a_n8630_95# DGND DGND s=2478,143 d=2268,138 l=30 w=84 x=-8570 y=95 sky130_fd_pr__nfet_01v8
+x a_n239_n895# a_259_n525# a_343_n159# DGND s=2268,138 d=2268,138 l=30 w=84 x=313 y=-158 sky130_fd_pr__nfet_01v8
+x a_n943_n1765# a_343_n2385# DGND DGND s=2268,138 d=2268,138 l=30 w=84 x=397 y=-2384 sky130_fd_pr__nfet_01v8
+x a_n3596_n397# a_n5124_n551# a_n2677_n159# DGND s=2268,138 d=2520,144 l=30 w=84 x=-2706 y=-158 sky130_fd_pr__nfet_01v8
+x a_2580_n3031# DGND a_2610_n2639# DGND s=4704,280 d=2772,150 l=30 w=84 x=2580 y=-2638 sky130_fd_pr__nfet_01v8
+x a_n8939_n486# DVDD a_n8757_n486# DVDD s=2772,150 d=1764,126 l=30 w=84 x=-8786 y=-485 sky130_fd_pr__pfet_01v8
+x a_956_n1145# a_2768_n159# a_2840_n159# DGND s=1764,126 d=2772,150 l=30 w=84 x=2810 y=-158 sky130_fd_pr__nfet_01v8
+x a_n943_n1765# DGND a_699_n2385# DGND s=2268,138 d=2478,143 l=30 w=84 x=837 y=-2384 sky130_fd_pr__nfet_01v8
+x a_2672_n1145# DVDD a_3341_n525# DVDD s=6300,318 d=2520,144 l=30 w=84 x=3311 y=-524 sky130_fd_pr__pfet_01v8
+x a_n7118_n1791# a_n8740_n1791# DGND DGND s=6760,364 d=6760,364 l=30 w=130 x=-7117 y=-1444 sky130_fd_pr__nfet_01v8
+x a_n3668_n3031# a_n3374_n3005# DVDD DVDD s=2478,143 d=2268,138 l=30 w=84 x=-3314 y=-3004 sky130_fd_pr__pfet_01v8
+x a_n3500_n2411# a_n3011_n2019# a_n4406_n2411# DVDD s=2268,138 d=2268,138 l=30 w=84 x=-2790 y=-2018 sky130_fd_pr__pfet_01v8
+x a_259_95# a_699_461# m1 DVDD s=2478,143 d=2772,150 l=30 w=84 x=926 y=461 sky130_fd_pr__pfet_01v8
+x DVDD a_2580_n1791# a_4219_95# DGND s=2268,138 d=2268,138 l=30 w=84 x=4189 y=95 sky130_fd_pr__nfet_01v8
+x a_n943_n2135# DVDD a_699_n3005# DVDD s=4368,272 d=2268,138 l=30 w=84 x=669 y=-3004 sky130_fd_pr__pfet_01v8
+x a_n1295_n1765# DGND a_169_n2639# DGND s=6384,320 d=2520,144 l=30 w=84 x=139 y=-2638 sky130_fd_pr__nfet_01v8
+x a_n3668_n2411# a_n2677_n2385# DGND DGND s=2520,144 d=6384,320 l=30 w=84 x=-2616 y=-2384 sky130_fd_pr__nfet_01v8
+x a_n6412_69# DGND a_n6286_95# DGND s=2268,138 d=2268,138 l=30 w=84 x=-6142 y=95 sky130_fd_pr__nfet_01v8
+x a_4171_n3005# a_4505_n2685# DGND DGND s=10010,284 d=8320,388 l=30 w=130 x=4659 y=-2684 sky130_fd_pr__nfet_01v8
+x a_n5756_n2877# a_n5798_n3005# a_n5702_n3005# DVDD s=2772,150 d=1764,126 l=30 w=84 x=-5731 y=-3004 sky130_fd_pr__pfet_01v8
+x a_n8259_n525# a_n7418_n2385# a_n7930_n2411# DGND s=1764,126 d=2772,150 l=30 w=84 x=-7375 y=-2384 sky130_fd_pr__nfet_01v8
+x a_n3470_95# a_1885_n779# a_1975_n1145# DVDD s=2520,144 d=2268,138 l=30 w=84 x=1945 y=-778 sky130_fd_pr__pfet_01v8
+x a_n5756_n1637# a_n5171_n1765# DVDD DVDD s=4368,272 d=2268,138 l=30 w=84 x=-5118 y=-1764 sky130_fd_pr__pfet_01v8
+x DVDD a_259_95# a_343_95# DGND s=2268,138 d=2268,138 l=30 w=84 x=313 y=95 sky130_fd_pr__nfet_01v8
+x a_n8852_351# a_n8684_223# a_n7933_95# DGND s=2268,138 d=2520,144 l=30 w=84 x=-7962 y=95 sky130_fd_pr__nfet_01v8
+x a_2327_95# a_4928_461# a_5000_461# DVDD s=1764,126 d=2772,150 l=30 w=84 x=4970 y=461 sky130_fd_pr__pfet_01v8
+x a_n591_n895# a_259_n1145# a_343_n1145# DGND s=2268,138 d=2268,138 l=30 w=84 x=313 y=-1144 sky130_fd_pr__nfet_01v8
+x a_n8177_n1171# DGND a_n6459_n1145# DGND s=2268,138 d=2268,138 l=30 w=84 x=-6322 y=-1144 sky130_fd_pr__nfet_01v8
+x a_4883_n1445# DGND a_4981_n2992# DGND s=6760,364 d=6760,364 l=30 w=130 x=5512 y=-1444 sky130_fd_pr__nfet_01v8
+x DVDD a_699_n1765# DVDD DVDD s=2268,138 d=2268,138 l=30 w=84 x=753 y=-1764 sky130_fd_pr__pfet_01v8
+x DGND a_2767_95# DGND DGND s=2268,138 d=2268,138 l=30 w=84 x=2821 y=95 sky130_fd_pr__nfet_01v8
+x a_2672_n1145# a_4296_n159# DGND DGND s=2772,150 d=4704,280 l=30 w=84 x=4362 y=-158 sky130_fd_pr__nfet_01v8
+x a_2300_n2129# a_2885_n2019# DVDD DVDD s=4368,272 d=2268,138 l=30 w=84 x=2937 y=-2018 sky130_fd_pr__pfet_01v8
+x a_n5052_351# a_n5094_95# a_n4998_95# DGND s=2772,150 d=1764,126 l=30 w=84 x=-5027 y=95 sky130_fd_pr__nfet_01v8
+x a_n7394_n1791# a_n6683_n1445# a_n7925_n293# DGND s=3510,184 d=10010,284 l=30 w=130 x=-6628 y=-1444 sky130_fd_pr__nfet_01v8
+x DVDD DGND a_n5534_n2639# DGND s=2268,138 d=2268,138 l=30 w=84 x=-5390 y=-2638 sky130_fd_pr__nfet_01v8
+x a_2327_95# DGND a_4219_95# DGND s=2268,138 d=4368,272 l=30 w=84 x=4357 y=95 sky130_fd_pr__nfet_01v8
+x a_n5476_n1171# DVDD a_n4819_n779# DVDD s=2268,138 d=2268,138 l=30 w=84 x=-4682 y=-778 sky130_fd_pr__pfet_01v8
+x a_2194_n3031# m6 DGND DGND s=6760,364 d=6760,364 l=30 w=130 x=2194 y=-2684 sky130_fd_pr__nfet_01v8
+x a_n5756_n2129# a_n5171_n2019# DVDD DVDD s=4368,272 d=2268,138 l=30 w=84 x=-5118 y=-2018 sky130_fd_pr__pfet_01v8
+x a_n239_n2135# DGND a_343_n1399# DGND s=2268,138 d=4368,272 l=30 w=84 x=481 y=-1398 sky130_fd_pr__nfet_01v8
+x a_n7896_n3031# DGND a_n7866_n2639# DGND s=4704,280 d=2772,150 l=30 w=84 x=-7895 y=-2638 sky130_fd_pr__nfet_01v8
+x a_n5308_n1171# a_n5350_n1145# a_n6508_n397# DGND s=1764,126 d=2772,150 l=30 w=84 x=-5307 y=-1144 sky130_fd_pr__nfet_01v8
+x DVDD a_n5702_n2639# a_n7472_n2129# DGND s=1764,126 d=2772,150 l=30 w=84 x=-5659 y=-2638 sky130_fd_pr__nfet_01v8
+x a_3650_n2411# a_4773_n2135# DVDD DVDD s=5400,254 d=10400,504 l=30 w=200 x=4827 y=-2134 sky130_fd_pr__pfet_01v8
+x a_2580_n1791# a_4575_95# m3 DGND s=2478,143 d=2772,150 l=30 w=84 x=4802 y=95 sky130_fd_pr__nfet_01v8
+x b2 DVDD a_n3500_n551# DVDD s=10400,504 d=5400,254 l=30 w=200 x=-1324 y=-894 sky130_fd_pr__pfet_01v8
+x a_n3596_n889# a_n5476_n1171# a_n2677_n1145# DGND s=2268,138 d=2520,144 l=30 w=84 x=-2706 y=-1144 sky130_fd_pr__nfet_01v8
+x a_n943_n2135# a_1052_n2639# a_1124_n2639# DGND s=1764,126 d=2772,150 l=30 w=84 x=1094 y=-2638 sky130_fd_pr__nfet_01v8
+x a_n8684_223# a_n6990_n779# a_n7502_n1171# DVDD s=1764,126 d=2772,150 l=30 w=84 x=-6947 y=-778 sky130_fd_pr__pfet_01v8
+x a_2468_n2257# DGND a_2874_n2639# DGND s=2268,138 d=2268,138 l=30 w=84 x=3017 y=-2638 sky130_fd_pr__nfet_01v8
+x a_n943_n1765# DGND a_169_n2385# DGND s=6384,320 d=2520,144 l=30 w=84 x=139 y=-2384 sky130_fd_pr__nfet_01v8
+x a4 a_n3596_n397# DVDD DVDD s=5400,254 d=10400,504 l=30 w=200 x=-1592 y=-524 sky130_fd_pr__pfet_01v8
+x b1 DVDD a_n943_n525# DVDD s=10400,504 d=5400,254 l=30 w=200 x=-972 y=-524 sky130_fd_pr__pfet_01v8
+x a_n239_n3005# a_699_n2019# DVDD DVDD s=2268,138 d=2268,138 l=30 w=84 x=753 y=-2018 sky130_fd_pr__pfet_01v8
+x a_n7645_n293# a_n8852_351# DGND DGND s=6760,364 d=6760,364 l=30 w=130 x=-7577 y=95 sky130_fd_pr__nfet_01v8
+x a_n3596_n889# a_n3011_n1145# DGND DGND s=4368,272 d=2268,138 l=30 w=84 x=-2958 y=-1144 sky130_fd_pr__nfet_01v8
+x a_2652_n1637# a_4171_n1765# a_4253_n1765# DVDD s=10400,504 d=5400,254 l=30 w=200 x=4223 y=-1764 sky130_fd_pr__pfet_01v8
+x a_4505_n2685# a_5153_n1445# DGND DGND s=3510,184 d=6760,364 l=30 w=130 x=5207 y=-1444 sky130_fd_pr__nfet_01v8
+x a_n3470_95# a_1885_n1145# a_1975_n1145# DGND s=2520,144 d=2268,138 l=30 w=84 x=1945 y=-1144 sky130_fd_pr__nfet_01v8
+x a_n7472_n2129# a_n7514_n2385# a_n7418_n2385# DGND s=2772,150 d=1764,126 l=30 w=84 x=-7447 y=-2384 sky130_fd_pr__nfet_01v8
+x a_2652_n1637# a_4421_n1765# DVDD DVDD s=5400,254 d=10400,504 l=30 w=200 x=4475 y=-1764 sky130_fd_pr__pfet_01v8
+x a_n7645_n293# a_n7685_n525# a_n7603_n525# DVDD s=10400,504 d=5400,254 l=30 w=200 x=-7632 y=-524 sky130_fd_pr__pfet_01v8
+x a_n7394_n1791# a_n6933_n1765# a_n6851_n1765# DVDD s=10400,504 d=5400,254 l=30 w=200 x=-6880 y=-1764 sky130_fd_pr__pfet_01v8
+x a_n3668_n1791# DGND a_n3011_n1399# DGND s=2268,138 d=2268,138 l=30 w=84 x=-2874 y=-1398 sky130_fd_pr__nfet_01v8
+x a_n6412_n551# DVDD a_n6286_n525# DVDD s=2268,138 d=2268,138 l=30 w=84 x=-6142 y=-524 sky130_fd_pr__pfet_01v8
+x a5 a_n3668_n1171# DVDD DVDD s=5400,254 d=10400,504 l=30 w=200 x=-1944 y=-524 sky130_fd_pr__pfet_01v8
+x a_n7656_n2749# m11 a_n7602_n3005# DVDD s=2772,150 d=2478,143 l=30 w=84 x=-7631 y=-3004 sky130_fd_pr__pfet_01v8
+x a_n1295_345# a_1124_n1145# DGND DGND s=2772,150 d=4704,280 l=30 w=84 x=1190 y=-1144 sky130_fd_pr__nfet_01v8
+x a_2580_n1791# a_3571_n1765# DVDD DVDD s=2520,144 d=6300,318 l=30 w=84 x=3631 y=-1764 sky130_fd_pr__pfet_01v8
+x a_n6412_69# a_n5923_95# a_n7549_n551# DGND s=2268,138 d=2268,138 l=30 w=84 x=-5702 y=95 sky130_fd_pr__nfet_01v8
+x a_n6508_n397# a_n5923_n525# DVDD DVDD s=4368,272 d=2268,138 l=30 w=84 x=-5870 y=-524 sky130_fd_pr__pfet_01v8
+x a_n8684_223# m7 a_n8630_95# DGND s=2772,150 d=2478,143 l=30 w=84 x=-8659 y=95 sky130_fd_pr__nfet_01v8
+x DGND a_3024_95# a_3120_95# DGND s=2772,150 d=1764,126 l=30 w=84 x=3090 y=95 sky130_fd_pr__nfet_01v8
+x a_n7925_n293# a_n7883_n205# DGND DGND s=3510,184 d=6760,364 l=30 w=130 x=-7828 y=-204 sky130_fd_pr__nfet_01v8
+x a_1975_n525# a_3341_n525# a_3431_n525# DVDD s=2520,144 d=2268,138 l=30 w=84 x=3401 y=-524 sky130_fd_pr__pfet_01v8
+x a_2396_n2411# a_2885_n2019# a_2468_n2257# DVDD s=2268,138 d=2268,138 l=30 w=84 x=3105 y=-2018 sky130_fd_pr__pfet_01v8
+x DVDD DGND a_n5534_n2385# DGND s=2268,138 d=2268,138 l=30 w=84 x=-5390 y=-2384 sky130_fd_pr__nfet_01v8
+x DVDD a_n5702_n2385# a_n7394_n1791# DGND s=1764,126 d=2772,150 l=30 w=84 x=-5659 y=-2384 sky130_fd_pr__nfet_01v8
+x a_259_n525# a_2059_n525# DVDD DVDD s=2268,138 d=2268,138 l=30 w=84 x=2113 y=-524 sky130_fd_pr__pfet_01v8
+x a_n591_n2135# a_1052_n2385# a_1124_n2385# DGND s=1764,126 d=2772,150 l=30 w=84 x=1094 y=-2384 sky130_fd_pr__nfet_01v8
+x a_2228_n2411# a_3219_n2019# DVDD DVDD s=2520,144 d=6300,318 l=30 w=84 x=3279 y=-2018 sky130_fd_pr__pfet_01v8
+x a_n6508_351# a_n6286_461# DVDD DVDD s=2268,138 d=4368,272 l=30 w=84 x=-6058 y=461 sky130_fd_pr__pfet_01v8
+x b0 DGND a_n591_95# DGND s=6760,364 d=3510,184 l=30 w=130 x=-620 y=95 sky130_fd_pr__nfet_01v8
+x a_n943_n525# a_169_n1145# a_259_n1145# DGND s=2520,144 d=2268,138 l=30 w=84 x=229 y=-1144 sky130_fd_pr__nfet_01v8
+x a_2580_n1791# a_2874_n1399# DGND DGND s=2478,143 d=2268,138 l=30 w=84 x=2933 y=-1398 sky130_fd_pr__nfet_01v8
+x a_n239_n525# DVDD a_343_461# DVDD s=2268,138 d=4368,272 l=30 w=84 x=481 y=461 sky130_fd_pr__pfet_01v8
+x a_n8684_223# a_n6459_n1145# a_n8572_n1791# DGND s=2268,138 d=2268,138 l=30 w=84 x=-6238 y=-1144 sky130_fd_pr__nfet_01v8
+x a_n7394_n1791# a_n8668_n1637# DGND DGND s=6760,364 d=6760,364 l=30 w=130 x=-7393 y=-1444 sky130_fd_pr__nfet_01v8
+x a_n3668_n1791# a_n3374_n1765# DVDD DVDD s=2478,143 d=2268,138 l=30 w=84 x=-3314 y=-1764 sky130_fd_pr__pfet_01v8
+x a_956_n525# DVDD a_2411_461# DVDD s=2268,138 d=4368,272 l=30 w=84 x=2549 y=461 sky130_fd_pr__pfet_01v8
+x a_n239_n2135# DVDD a_699_n1765# DVDD s=4368,272 d=2268,138 l=30 w=84 x=669 y=-1764 sky130_fd_pr__pfet_01v8
+x DVDD m1 a_1052_461# DVDD s=2772,150 d=1764,126 l=30 w=84 x=1022 y=461 sky130_fd_pr__pfet_01v8
+x a_n3668_n551# a_n2677_n525# DVDD DVDD s=2520,144 d=6300,318 l=30 w=84 x=-2616 y=-524 sky130_fd_pr__pfet_01v8
+x a_1975_n525# a_2415_n159# a_2672_n525# DGND s=2478,143 d=2772,150 l=30 w=84 x=2642 y=-158 sky130_fd_pr__nfet_01v8
+x a_n5756_n1637# a_n5798_n1765# a_n5702_n1765# DVDD s=2772,150 d=1764,126 l=30 w=84 x=-5731 y=-1764 sky130_fd_pr__pfet_01v8
+x a_n3596_n2877# a_n3638_n2639# a_n3542_n2639# DGND s=2772,150 d=1764,126 l=30 w=84 x=-3571 y=-2638 sky130_fd_pr__nfet_01v8
+x a_3650_n2411# a_4773_n2385# a_4857_n2385# DGND s=3510,184 d=10010,284 l=30 w=130 x=4827 y=-2384 sky130_fd_pr__nfet_01v8
+x a_259_n1145# a_2059_n1145# DGND DGND s=2268,138 d=2268,138 l=30 w=84 x=2113 y=-1144 sky130_fd_pr__nfet_01v8
+x a_n239_n525# DGND a_343_95# DGND s=2268,138 d=4368,272 l=30 w=84 x=481 y=95 sky130_fd_pr__nfet_01v8
+x a_n8852_351# a_n8894_95# a_n8798_95# DGND s=2772,150 d=1764,126 l=30 w=84 x=-8827 y=95 sky130_fd_pr__nfet_01v8
+x a_n5052_n397# a_n4830_n159# DGND DGND s=2268,138 d=4368,272 l=30 w=84 x=-4602 y=-158 sky130_fd_pr__nfet_01v8
+x a_n7472_n2129# a_n6887_n2019# DVDD DVDD s=4368,272 d=2268,138 l=30 w=84 x=-6834 y=-2018 sky130_fd_pr__pfet_01v8
+x a_n8572_n1791# a_n8614_n1399# m9 DGND s=1764,126 d=2772,150 l=30 w=84 x=-8571 y=-1398 sky130_fd_pr__nfet_01v8
+x a_n591_n1765# a_343_n1399# DGND DGND s=2268,138 d=2268,138 l=30 w=84 x=397 y=-1398 sky130_fd_pr__nfet_01v8
+x a_n591_n1765# DGND a_699_n1399# DGND s=2268,138 d=2478,143 l=30 w=84 x=837 y=-1398 sky130_fd_pr__nfet_01v8
+x DVDD a_3871_n159# DGND DGND s=2268,138 d=2268,138 l=30 w=84 x=3925 y=-158 sky130_fd_pr__nfet_01v8
+x b0 DVDD a_n3668_n551# DVDD s=10400,504 d=5400,254 l=30 w=200 x=-2028 y=345 sky130_fd_pr__pfet_01v8
+x a_n4956_n551# a_n4998_n159# a_n6508_351# DGND s=1764,126 d=2772,150 l=30 w=84 x=-4955 y=-158 sky130_fd_pr__nfet_01v8
+x a_n3668_n1791# a_n2677_n1399# DGND DGND s=2520,144 d=6384,320 l=30 w=84 x=-2616 y=-1398 sky130_fd_pr__nfet_01v8
+x a_n3668_n2411# a_n3374_n2019# DVDD DVDD s=2478,143 d=2268,138 l=30 w=84 x=-3314 y=-2018 sky130_fd_pr__pfet_01v8
+x a_n3668_n551# a_n3374_n159# DGND DGND s=2478,143 d=2268,138 l=30 w=84 x=-3314 y=-158 sky130_fd_pr__nfet_01v8
+x a_2580_n3031# a_4171_n3005# DGND DGND s=3510,184 d=3510,184 l=30 w=130 x=4307 y=-2684 sky130_fd_pr__nfet_01v8
+x a_n591_n2135# DVDD a_699_n2019# DVDD s=4368,272 d=2268,138 l=30 w=84 x=669 y=-2018 sky130_fd_pr__pfet_01v8
+x a_n5756_n2129# a_n5798_n2019# a_n5702_n2019# DVDD s=2772,150 d=1764,126 l=30 w=84 x=-5731 y=-2018 sky130_fd_pr__pfet_01v8
+x a_n943_n2135# DVDD a_343_n3005# DVDD s=2268,138 d=4368,272 l=30 w=84 x=481 y=-3004 sky130_fd_pr__pfet_01v8
+x a_n6580_69# DVDD a_n5923_461# DVDD s=2268,138 d=2268,138 l=30 w=84 x=-5786 y=461 sky130_fd_pr__pfet_01v8
+x a_2327_95# a_4045_461# a_2580_n1791# DVDD s=2520,144 d=2268,138 l=30 w=84 x=4105 y=461 sky130_fd_pr__pfet_01v8
+x a_n4926_95# DVDD a_3871_n779# DVDD s=4368,272 d=2268,138 l=30 w=84 x=3841 y=-778 sky130_fd_pr__pfet_01v8
+x a0 a_n239_n895# DVDD DVDD s=5400,254 d=10400,504 l=30 w=200 x=-184 y=-894 sky130_fd_pr__pfet_01v8
+x a_2327_95# a_4928_95# a_5000_95# DGND s=1764,126 d=2772,150 l=30 w=84 x=4970 y=95 sky130_fd_pr__nfet_01v8
+x a_n3668_n551# DGND a_n3638_n159# DGND s=4704,280 d=2772,150 l=30 w=84 x=-3667 y=-158 sky130_fd_pr__nfet_01v8
+x a_1975_n1145# DVDD a_3871_n779# DVDD s=2268,138 d=2478,143 l=30 w=84 x=4009 y=-778 sky130_fd_pr__pfet_01v8
+x a_n7118_n1791# a_n6851_n1765# DVDD DVDD s=5400,254 d=5400,254 l=30 w=200 x=-6796 y=-1764 sky130_fd_pr__pfet_01v8
+x a_n6580_n551# a_n5589_n159# DGND DGND s=2520,144 d=6384,320 l=30 w=84 x=-5528 y=-158 sky130_fd_pr__nfet_01v8
+x DVDD a_2652_n1637# a_4224_n159# DGND s=2772,150 d=1764,126 l=30 w=84 x=4194 y=-158 sky130_fd_pr__nfet_01v8
+x DVDD DVDD a_n3374_n779# DVDD s=2268,138 d=2268,138 l=30 w=84 x=-3230 y=-778 sky130_fd_pr__pfet_01v8
+x a_2652_n1637# a_2874_n1399# DGND DGND s=2268,138 d=4368,272 l=30 w=84 x=3101 y=-1398 sky130_fd_pr__nfet_01v8
+x a_n591_n3005# a_n5404_n889# a_343_n2639# DGND s=2268,138 d=2268,138 l=30 w=84 x=313 y=-2638 sky130_fd_pr__nfet_01v8
+x a_3431_n525# a_2228_n2411# DVDD DVDD s=10400,504 d=10400,504 l=30 w=200 x=4262 y=-2134 sky130_fd_pr__pfet_01v8
+x b1 DGND a_n1647_n205# DGND s=6760,364 d=3510,184 l=30 w=130 x=-1676 y=-204 sky130_fd_pr__nfet_01v8
+x a_259_n1145# DVDD a_2415_n779# DVDD s=2268,138 d=2478,143 l=30 w=84 x=2553 y=-778 sky130_fd_pr__pfet_01v8
+x a_2194_n3031# m6 DVDD DVDD s=10400,504 d=10400,504 l=30 w=200 x=2194 y=-3004 sky130_fd_pr__pfet_01v8
+x b1 DVDD a_n3596_351# DVDD s=10400,504 d=5400,254 l=30 w=200 x=-1324 y=-524 sky130_fd_pr__pfet_01v8
+x a_n8740_n1791# DVDD a_n8083_n1765# DVDD s=2268,138 d=2268,138 l=30 w=84 x=-7946 y=-1764 sky130_fd_pr__pfet_01v8
+x DVDD a_n7866_n3005# a_n7770_n3005# DVDD s=2772,150 d=1764,126 l=30 w=84 x=-7799 y=-3004 sky130_fd_pr__pfet_01v8
+x a_n3596_n2129# a_n3638_n2385# a_n3542_n2385# DGND s=2772,150 d=1764,126 l=30 w=84 x=-3571 y=-2384 sky130_fd_pr__nfet_01v8
+x a_4505_n2685# DVDD a_4883_n1445# DVDD s=5400,254 d=5400,254 l=30 w=200 x=5123 y=-1764 sky130_fd_pr__pfet_01v8
+x a1 a_n591_n895# DVDD DVDD s=5400,254 d=10400,504 l=30 w=200 x=-536 y=-894 sky130_fd_pr__pfet_01v8
+x a_n8643_n257# m9 a_n8446_n1765# DVDD s=2772,150 d=2478,143 l=30 w=84 x=-8475 y=-1764 sky130_fd_pr__pfet_01v8
+x a_n3668_n3031# DVDD a_n3011_n3005# DVDD s=2268,138 d=2268,138 l=30 w=84 x=-2874 y=-3004 sky130_fd_pr__pfet_01v8
+x a_2580_n1791# DGND a_2610_n1399# DGND s=4704,280 d=2772,150 l=30 w=84 x=2580 y=-1398 sky130_fd_pr__nfet_01v8
+x a_n6508_351# a_n5923_95# DGND DGND s=4368,272 d=2268,138 l=30 w=84 x=-5870 y=95 sky130_fd_pr__nfet_01v8
+x a_n3596_351# a_n3011_95# DGND DGND s=4368,272 d=2268,138 l=30 w=84 x=-2958 y=95 sky130_fd_pr__nfet_01v8
+x a_n3596_n2877# a_n4406_n3031# a_n2677_n2639# DGND s=2268,138 d=2520,144 l=30 w=84 x=-2706 y=-2638 sky130_fd_pr__nfet_01v8
+x b0 DGND a_n943_95# DGND s=6760,364 d=3510,184 l=30 w=130 x=-972 y=95 sky130_fd_pr__nfet_01v8
+x a_n7549_n551# DVDD a_n7435_n525# DVDD s=5400,254 d=5400,254 l=30 w=200 x=-7464 y=-524 sky130_fd_pr__pfet_01v8
+x a_n8668_n1637# a_n8710_n1399# a_n8614_n1399# DGND s=2772,150 d=1764,126 l=30 w=84 x=-8643 y=-1398 sky130_fd_pr__nfet_01v8
+x a_n591_n1765# DGND a_169_n1399# DGND s=6384,320 d=2520,144 l=30 w=84 x=139 y=-1398 sky130_fd_pr__nfet_01v8
+x a_n3596_n2877# a_n3011_n2639# DGND DGND s=4368,272 d=2268,138 l=30 w=84 x=-2958 y=-2638 sky130_fd_pr__nfet_01v8
+x a_n239_n895# a_259_n525# a_343_n525# DVDD s=2268,138 d=2268,138 l=30 w=84 x=313 y=-524 sky130_fd_pr__pfet_01v8
+x a_2300_n2129# a_2522_n2385# DGND DGND s=2268,138 d=4368,272 l=30 w=84 x=2749 y=-2384 sky130_fd_pr__nfet_01v8
+x a_956_n1765# a_1975_n1145# a_2059_n1145# DGND s=2268,138 d=2268,138 l=30 w=84 x=2029 y=-1144 sky130_fd_pr__nfet_01v8
+x a_n3596_n397# a_n5124_n551# a_n2677_n525# DVDD s=2268,138 d=2520,144 l=30 w=84 x=-2706 y=-524 sky130_fd_pr__pfet_01v8
+x a_956_n1145# a_2768_n525# a_2840_n525# DVDD s=1764,126 d=2772,150 l=30 w=84 x=2810 y=-524 sky130_fd_pr__pfet_01v8
+x a_n8572_n1791# a_n7502_n1171# a_n6822_n1145# DGND s=2772,150 d=2478,143 l=30 w=84 x=-6851 y=-1144 sky130_fd_pr__nfet_01v8
+x a_2580_n3031# a_2874_n3005# DVDD DVDD s=2478,143 d=2268,138 l=30 w=84 x=2933 y=-3004 sky130_fd_pr__pfet_01v8
+x a_n239_n3005# a_n5052_n397# a_343_n2385# DGND s=2268,138 d=2268,138 l=30 w=84 x=313 y=-2384 sky130_fd_pr__nfet_01v8
+x a_n7728_n3031# a_n7930_n2411# a_n7250_n2019# DVDD s=2772,150 d=2478,143 l=30 w=84 x=-7279 y=-2018 sky130_fd_pr__pfet_01v8
+x a_2672_n525# DVDD a_4045_461# DVDD s=6300,318 d=2520,144 l=30 w=84 x=4015 y=461 sky130_fd_pr__pfet_01v8
+x a_n1295_n1765# a_1124_n2639# DGND DGND s=2772,150 d=4704,280 l=30 w=84 x=1190 y=-2638 sky130_fd_pr__nfet_01v8
+x a_n5660_n1791# DGND a_n5534_n1399# DGND s=2268,138 d=2268,138 l=30 w=84 x=-5390 y=-1398 sky130_fd_pr__nfet_01v8
+x a_n1295_n1765# a_343_n3005# DVDD DVDD s=2268,138 d=2268,138 l=30 w=84 x=397 y=-3004 sky130_fd_pr__pfet_01v8
+x a_3431_n525# a_2228_n2411# DGND DGND s=6760,364 d=6760,364 l=30 w=130 x=4262 y=-2384 sky130_fd_pr__nfet_01v8
+x a_259_95# a_2411_461# DVDD DVDD s=2268,138 d=2268,138 l=30 w=84 x=2465 y=461 sky130_fd_pr__pfet_01v8
+x a_n8924_69# a_n8630_461# DVDD DVDD s=2478,143 d=2268,138 l=30 w=84 x=-8570 y=461 sky130_fd_pr__pfet_01v8
+x a_n1295_n1765# DVDD a_699_n3005# DVDD s=2268,138 d=2478,143 l=30 w=84 x=837 y=-3004 sky130_fd_pr__pfet_01v8
+x a_n7544_n2411# DGND a_n7514_n2385# DGND s=4704,280 d=2772,150 l=30 w=84 x=-7543 y=-2384 sky130_fd_pr__nfet_01v8
+x a_2672_n525# DGND a_4045_95# DGND s=6384,320 d=2520,144 l=30 w=84 x=4015 y=95 sky130_fd_pr__nfet_01v8
+x a_n5660_n1791# a_n5702_n1399# a_n8273_n993# DGND s=1764,126 d=2772,150 l=30 w=84 x=-5659 y=-1398 sky130_fd_pr__nfet_01v8
+x a_n239_n2135# a_1052_n1399# a_1124_n1399# DGND s=1764,126 d=2772,150 l=30 w=84 x=1094 y=-1398 sky130_fd_pr__nfet_01v8
+x a_n239_n1765# DGND a_1866_n1765# DGND s=6760,364 d=6760,364 l=30 w=130 x=1836 y=-1444 sky130_fd_pr__nfet_01v8
+x a_n3668_n3031# a_n2677_n3005# DVDD DVDD s=2520,144 d=6300,318 l=30 w=84 x=-2616 y=-3004 sky130_fd_pr__pfet_01v8
+x DGND DGND a_2874_n1399# DGND s=2268,138 d=2268,138 l=30 w=84 x=3017 y=-1398 sky130_fd_pr__nfet_01v8
+x a_n943_n2135# a_169_n2639# a_n5404_n889# DGND s=2520,144 d=2268,138 l=30 w=84 x=229 y=-2638 sky130_fd_pr__nfet_01v8
+x a_n3596_n2129# a_n4406_n2411# a_n2677_n2385# DGND s=2268,138 d=2520,144 l=30 w=84 x=-2706 y=-2384 sky130_fd_pr__nfet_01v8
+x a_n6508_n397# a_n8177_n1171# a_n5589_n159# DGND s=2268,138 d=2520,144 l=30 w=84 x=-5618 y=-158 sky130_fd_pr__nfet_01v8
+x a_n943_345# DGND a_699_n159# DGND s=2268,138 d=2478,143 l=30 w=84 x=837 y=-158 sky130_fd_pr__nfet_01v8
+x a_956_n2385# DVDD a_1866_n2385# DVDD s=10400,504 d=10400,504 l=30 w=200 x=1836 y=-2134 sky130_fd_pr__pfet_01v8
+x a_2672_n1145# a_4296_n525# DVDD DVDD s=2772,150 d=6300,318 l=30 w=84 x=4362 y=-524 sky130_fd_pr__pfet_01v8
+x a_n3596_n2129# a_n3011_n2385# DGND DGND s=4368,272 d=2268,138 l=30 w=84 x=-2958 y=-2384 sky130_fd_pr__nfet_01v8
+C a_n6412_69# DVDD 3.0
+C a_n5404_n889# DVDD 2.7
+C a_n6382_95# DVDD 2.4
+C a_2580_n1791# a_2652_n1637# 2.2
+C a_n3470_95# DVDD 2.9
+C a_n7728_n3031# DVDD 2.1
+C a_n9234_69# DVDD 2.2
+R m6 1164
+R m11 705
+R b5 5522
+R m5 705
+R m10 1164
+R b4 5522
+R m4 1164
+R m9 705
+R b3 5522
+R m8 1164
+R b2 5522
+R b1 5522
+R m3 705
+R m2 1164
+R m0 1164
+R m1 705
+R m7 705
+R a0 6018
+R a1 6018
+R a2 6018
+R a3 6018
+R a4 6018
+R a5 6018
+R b0 5522
+C DVDD0 99.8
+R DVDD 480585
+R DGND 191324
+R a_5393_n2966# 227
+R a_5107_n2966# 394
+R a_4421_n3005# 2068
+R a_4253_n3005# 730
+R a_3571_n3005# 276
+R a_3237_n3005# 1359
+R a_2874_n3005# 1343
+R a_2706_n3005# 394
+R a_2610_n3005# 251
+R a_5400_n2639# 153
+R a_5179_n2639# 153
+R a_4421_n2685# 289
+R a_1124_n3005# 251
+R a_1052_n3005# 394
+R a_699_n3005# 1343
+R a_343_n3005# 1359
+R a_169_n3005# 276
+R a_3571_n2639# 168
+R a_3237_n2639# 883
+R a_2874_n2639# 869
+R a_2706_n2639# 240
+R a_2610_n2639# 153
+R a_n2677_n3005# 276
+R a_n3011_n3005# 1359
+R a_n3374_n3005# 1343
+R a_n3542_n3005# 394
+R a_n3638_n3005# 251
+R a_1124_n2639# 153
+R a_1052_n2639# 240
+R a_699_n2639# 869
+R a_343_n2639# 883
+R a_169_n2639# 168
+R a_n239_n2685# 289
+R a_n591_n2685# 289
+R a_n943_n2685# 289
+R a_n1295_n2685# 289
+R a_n1647_n2685# 289
+R a_n1999_n2685# 289
+R a_n4837_n3005# 276
+R a_n5171_n3005# 1359
+R a_n5534_n3005# 1343
+R a_n5702_n3005# 394
+R a_n5798_n3005# 251
+R a_n2677_n2639# 168
+R a_n3011_n2639# 883
+R a_n3374_n2639# 869
+R a_n3542_n2639# 240
+R a_n3638_n2639# 153
+R a_n6905_n3005# 276
+R a_n7239_n3005# 1359
+R a_n7602_n3005# 1343
+R a_n7770_n3005# 394
+R a_n7866_n3005# 251
+R a_n4837_n2639# 168
+R a_n5171_n2639# 883
+R a_n5534_n2639# 869
+R a_n5702_n2639# 240
+R a_n5798_n2639# 153
+R a_n6905_n2639# 168
+R a_n7239_n2639# 883
+R a_n7602_n2639# 869
+R a_n7770_n2639# 240
+R a_n7866_n2639# 153
+R a_5179_n2966# 1667
+R a_4925_n2966# 1487
+R a_4171_n3005# 2156
+R a_2820_n2749# 2683
+R a_2194_n3031# 1603
+R a_956_n3005# 1699
+R a_n591_n3005# 4108
+R a_n3596_n2877# 4742
+R a_n4054_n3031# 1603
+R a_n4406_n3031# 2549
+R a_n5756_n2877# 4767
+C a_n5828_n3031#0 2.1
+R a_n5828_n3031# 4835
+R a_n6474_n3031# 2502
+R a_n7656_n2749# 1567
+R a_n7896_n3031# 4853
+R a_4773_n2385# 289
+R a_3219_n2385# 168
+R a_2885_n2385# 883
+R a_2522_n2385# 869
+R a_2354_n2385# 240
+R a_2258_n2385# 153
+R a_4773_n2135# 2068
+R a_4605_n2135# 730
+R a_1124_n2385# 153
+R a_1052_n2385# 240
+R a_699_n2385# 869
+R a_343_n2385# 883
+R a_169_n2385# 168
+R a_3219_n2019# 276
+R a_2885_n2019# 1359
+R a_2522_n2019# 1343
+R a_2354_n2019# 394
+R a_2258_n2019# 251
+R a_n239_n2385# 289
+R a_n591_n2385# 289
+R a_n943_n2385# 289
+R a_n1295_n2385# 289
+R a_n1647_n2385# 289
+R a_n1999_n2385# 289
+R a_n2677_n2385# 168
+R a_n3011_n2385# 883
+R a_n3374_n2385# 869
+R a_n3542_n2385# 240
+R a_n3638_n2385# 153
+R a_1124_n2019# 251
+R a_1052_n2019# 394
+R a_699_n2019# 1343
+R a_343_n2019# 1359
+R a_169_n2019# 276
+R a_n943_n2135# 4745
+R a_n3668_n3031# 4826
+R a_n4837_n2385# 168
+R a_n5171_n2385# 883
+R a_n5534_n2385# 869
+R a_n5702_n2385# 240
+R a_n5798_n2385# 153
+R a_n2677_n2019# 276
+R a_n3011_n2019# 1359
+R a_n3374_n2019# 1343
+R a_n3542_n2019# 394
+R a_n3638_n2019# 251
+R a_n6553_n2385# 168
+R a_n6887_n2385# 883
+R a_n7250_n2385# 869
+R a_n7418_n2385# 240
+R a_n7514_n2385# 153
+R a_n4837_n2019# 276
+R a_n5171_n2019# 1359
+R a_n5534_n2019# 1343
+R a_n5702_n2019# 394
+R a_n5798_n2019# 251
+R a_n6553_n2019# 276
+R a_n6887_n2019# 1359
+R a_n7250_n2019# 1343
+R a_n7418_n2019# 394
+R a_n7514_n2019# 251
+R a_4523_n2135# 2156
+R a_2468_n2257# 4639
+R a_2300_n2129# 4767
+R a_2228_n2411# 4906
+R a_956_n2385# 1699
+R a_n239_n3005# 4109
+R a_n591_n2135# 4741
+R a_n3500_n2411# 4113
+R a_n3596_n2129# 4742
+R a_n4054_n2411# 1603
+R a_n4406_n2411# 2549
+R a_n5756_n2129# 4767
+R a_n5828_n2411# 4857
+R a_n7728_n3031# 4643
+R a_n7472_n2129# 4323
+R a_n7544_n2411# 5357
+R a_n7930_n2411# 1603
+R a_4421_n1765# 2068
+R a_4253_n1765# 730
+R a_3571_n1765# 276
+R a_3237_n1765# 1359
+R a_2874_n1765# 1343
+R a_2706_n1765# 394
+R a_2610_n1765# 251
+R a_4981_n2992# 3097
+R a_5153_n1445# 289
+R a_5069_n1445# 289
+R a_4973_n1445# 236
+R a_4421_n1445# 289
+R a_1124_n1765# 251
+R a_1052_n1765# 394
+R a_699_n1765# 1343
+R a_343_n1765# 1359
+R a_169_n1765# 276
+R a_3571_n1399# 168
+R a_3237_n1399# 883
+R a_2874_n1399# 869
+R a_2706_n1399# 240
+R a_2610_n1399# 153
+R a_n2677_n1765# 276
+R a_n3011_n1765# 1359
+R a_n3374_n1765# 1343
+R a_n3542_n1765# 394
+R a_n3638_n1765# 251
+R a_1124_n1399# 153
+R a_1052_n1399# 240
+R a_699_n1399# 869
+R a_343_n1399# 883
+R a_169_n1399# 168
+R a_n239_n1445# 289
+R a_n591_n1445# 289
+R a_n943_n1765# 4826
+R a_n943_n1445# 289
+R a_n1295_n1765# 4831
+R a_n1295_n1445# 289
+R a_n1647_n1445# 289
+R a_n3668_n2411# 4823
+R a_n1999_n1445# 289
+R a_n4837_n1765# 276
+R a_n5171_n1765# 1359
+R a_n5534_n1765# 1343
+R a_n5702_n1765# 394
+R a_n5798_n1765# 251
+R a_n2677_n1399# 168
+R a_n3011_n1399# 883
+R a_n3374_n1399# 869
+R a_n3542_n1399# 240
+R a_n3638_n1399# 153
+R a_n6683_n1765# 2068
+R a_n6851_n1765# 730
+R a_n7749_n1765# 276
+R a_n8083_n1765# 1359
+R a_n8446_n1765# 1343
+R a_n8614_n1765# 394
+R a_n8710_n1765# 251
+R a_n4837_n1399# 168
+R a_n5171_n1399# 883
+R a_n5534_n1399# 869
+R a_n5702_n1399# 240
+R a_n5798_n1399# 153
+R a_n6683_n1445# 289
+R a_n7749_n1399# 168
+R a_n8083_n1399# 883
+R a_n8446_n1399# 869
+R a_n8614_n1399# 240
+R a_n8710_n1399# 153
+R a_4883_n1445# 3109
+R a_4505_n2685# 2832
+R a_4857_n2385# 1888
+R a_4505_n1445# 1872
+R a_4171_n1765# 2156
+R a_2396_n2411# 4644
+R a_2194_n1791# 1603
+R a_n239_n1765# 2033
+R a_n239_n2135# 4743
+R a_n591_n1765# 4824
+R a_n3500_n1791# 4116
+R a_n3596_n1637# 4748
+R a_n3668_n1791# 4830
+R a_n4054_n1791# 1603
+R a_n4406_n1791# 2546
+R a_n5660_n1791# 4141
+R a_n5756_n1637# 4767
+R a_n6933_n1765# 2156
+R a_n7118_n1791# 4146
+R a_n7394_n1791# 3530
+R a_n8668_n1637# 4771
+R a_n8740_n1791# 4854
+R a_4296_n1145# 153
+R a_4224_n1145# 240
+R a_3871_n1145# 869
+R a_3515_n1145# 883
+R a_3341_n1145# 168
+R a_2840_n1145# 153
+R a_2768_n1145# 240
+R a_2415_n1145# 869
+R a_2059_n1145# 883
+R a_1885_n1145# 168
+R a_1124_n1145# 153
+R a_1052_n1145# 240
+R a_699_n1145# 869
+R a_343_n1145# 883
+R a_169_n1145# 168
+R a_4296_n779# 251
+R a_4224_n779# 394
+R a_3650_n2411# 3696
+R a_3871_n779# 1343
+R a_3515_n779# 1359
+R a_3341_n779# 276
+R a_2840_n779# 251
+R a_2768_n779# 394
+R a_2415_n779# 1343
+R a_2059_n779# 1359
+R a_1885_n779# 276
+R a_n239_n1145# 289
+R a_n591_n1145# 289
+R a_n943_n1145# 289
+R a_n1295_n1145# 289
+R a_n1647_n1145# 289
+R a_n1999_n1145# 289
+R a_n2677_n1145# 168
+R a_n3011_n1145# 883
+R a_n3374_n1145# 869
+R a_n3542_n1145# 240
+R a_n3638_n1145# 153
+R a_1124_n779# 251
+R a_1052_n779# 394
+R a_699_n779# 1343
+R a_343_n779# 1359
+R a_169_n779# 276
+R a_n4485_n1145# 168
+R a_n4819_n1145# 883
+R a_n5182_n1145# 869
+R a_n5350_n1145# 240
+R a_n5446_n1145# 153
+R a_n2677_n779# 276
+R a_n3011_n779# 1359
+R a_n3374_n779# 1343
+R a_n3542_n779# 394
+R a_n3638_n779# 251
+R a_n6125_n1145# 168
+R a_n6459_n1145# 883
+R a_n6822_n1145# 869
+R a_n6990_n1145# 240
+R a_n7086_n1145# 153
+R a_n4485_n779# 276
+R a_n4819_n779# 1359
+R a_n5182_n779# 1343
+R a_n5350_n779# 394
+R a_n5446_n779# 251
+R a_n8063_n1145# 289
+R a_n6125_n779# 276
+R a_n6459_n779# 1359
+R a_n6822_n779# 1343
+R a_n6990_n779# 394
+R a_n7086_n779# 251
+R a_n8063_n895# 2068
+R a_n8231_n895# 730
+C a_2580_n3031#0 3.2
+R a_2580_n3031# 7012
+R a_1866_n2385# 4153
+R a_1975_n1145# 5356
+R a_956_n1765# 3695
+R a_259_n1145# 5357
+R a_n591_n895# 4108
+R a_n3596_n889# 4742
+R a_n4054_n1171# 2021
+R a_n5828_n1791# 5358
+R a_n5308_n1171# 4180
+C a_n5404_n889#0 2.5
+R a_n5404_n889# 5301
+C a_n5476_n1171#0 2.3
+R a_n5476_n1171# 5371
+R a_n8572_n1791# 4644
+R a_n7502_n1171# 1603
+R a_n8313_n895# 2156
+R a_n8273_n993# 6300
+R a_4296_n525# 251
+R a_4224_n525# 394
+R a_3871_n525# 1343
+R a_3515_n525# 1359
+R a_3341_n525# 276
+R a_2840_n525# 251
+R a_2768_n525# 394
+R a_2415_n525# 1343
+R a_2059_n525# 1359
+R a_1885_n525# 276
+R a_1124_n525# 251
+R a_1052_n525# 394
+R a_699_n525# 1343
+R a_343_n525# 1359
+R a_169_n525# 276
+R a_4296_n159# 153
+R a_4224_n159# 240
+R a_2652_n1637# 6300
+R a_3871_n159# 869
+R a_3515_n159# 883
+R a_3341_n159# 168
+R a_2840_n159# 153
+R a_2768_n159# 240
+R a_2415_n159# 869
+R a_2059_n159# 883
+R a_1885_n159# 168
+R a_n2677_n525# 276
+R a_n3011_n525# 1359
+R a_n3374_n525# 1343
+R a_n3542_n525# 394
+R a_n3638_n525# 251
+R a_n4133_n525# 276
+R a_n4467_n525# 1359
+R a_n4830_n525# 1343
+R a_n4998_n525# 394
+R a_n5094_n525# 251
+R a_n5589_n525# 276
+R a_n5923_n525# 1359
+R a_n6286_n525# 1343
+R a_n6454_n525# 394
+R a_n6550_n525# 251
+R a_1124_n159# 153
+R a_1052_n159# 240
+R a_699_n159# 869
+R a_343_n159# 883
+R a_169_n159# 168
+R a_n239_n205# 289
+R a_n591_n205# 289
+R a_n943_n525# 4745
+R a_n943_n205# 289
+R a_n1295_n205# 289
+R a_n1647_n205# 289
+R a_n3668_n1171# 4824
+R a_n1999_n205# 289
+R a_n7435_n525# 2068
+R a_n7603_n525# 730
+R a_n8471_n486# 227
+R a_n8757_n486# 394
+R a_n2677_n159# 168
+R a_n3011_n159# 883
+R a_n3374_n159# 869
+R a_n3542_n159# 240
+R a_n3638_n159# 153
+R a_n4133_n159# 168
+R a_n4467_n159# 883
+R a_n4830_n159# 869
+R a_n4998_n159# 240
+R a_n5094_n159# 153
+R a_n5589_n159# 168
+R a_n5923_n159# 883
+R a_n6286_n159# 869
+R a_n6454_n159# 240
+R a_n6550_n159# 153
+R a_n7435_n205# 289
+R a_n7883_n205# 289
+R a_n7967_n205# 289
+R a_n8063_n205# 236
+R a_n8574_n1171# 3120
+R a_n8259_n525# 4167
+R a_n8464_n159# 153
+R a_n8685_n159# 153
+R a_3431_n525# 4199
+R a_2672_n1145# 4409
+R a_1975_n525# 5271
+R a_1866_n1765# 4142
+R a_956_n1145# 4321
+R a_259_n525# 5357
+R a_n239_n895# 4109
+R a_n591_n525# 4741
+R a_n3500_n551# 4113
+R a_n3596_n397# 4742
+R a_n4956_n551# 3672
+C a_n5052_n397#0 2.1
+R a_n5052_n397# 5276
+R a_n5124_n551# 5356
+R a_n8177_n1171# 7001
+R a_n6412_n551# 4150
+R a_n6508_n397# 4320
+R a_n6580_n551# 5356
+R a_n7685_n525# 2156
+R a_n7925_n293# 2829
+R a_n8021_n293# 1887
+R a_n8159_n293# 1858
+R a_n8685_n486# 1667
+R a_n8643_n257# 2680
+R a_n8939_n486# 1487
+R a_n8883_n512# 3096
+R a_5000_95# 153
+R a_4928_95# 240
+R a_4575_95# 869
+R a_4219_95# 883
+R a_4045_95# 168
+R a_3192_95# 153
+R a_3120_95# 240
+R a_2767_95# 869
+R a_2411_95# 883
+R a_2237_95# 168
+R a_5000_461# 251
+R a_4928_461# 394
+R a_4575_461# 1343
+R a_4219_461# 1359
+R a_4045_461# 276
+R a_1124_95# 153
+R a_1052_95# 240
+R a_699_95# 869
+R a_343_95# 883
+R a_169_95# 168
+R a_3192_461# 251
+R a_3120_461# 394
+R a_2767_461# 1343
+R a_2411_461# 1359
+R a_2237_461# 276
+R a_n239_95# 289
+R a_n591_95# 289
+R a_n943_95# 289
+R a_n1295_95# 289
+R a_n1647_95# 289
+R a_n1999_95# 289
+R a_n2677_95# 168
+R a_n3011_95# 883
+R a_n3374_95# 869
+R a_n3542_95# 240
+R a_n3638_95# 153
+R a_n4133_95# 168
+R a_n4467_95# 883
+R a_n4830_95# 869
+R a_n4998_95# 240
+R a_n5094_95# 153
+R a_n5589_95# 168
+R a_n5923_95# 883
+R a_n6286_95# 869
+R a_n6454_95# 240
+R a_n6550_95# 153
+R a_1124_461# 251
+R a_1052_461# 394
+R a_699_461# 1343
+R a_343_461# 1359
+R a_169_461# 276
+R a_n943_345# 4828
+R a_n1295_345# 4825
+R a_n3668_n551# 4827
+R a_n7933_95# 168
+R a_n8267_95# 883
+R a_n8630_95# 869
+R a_n8798_95# 240
+R a_n8894_95# 153
+R a_n2677_461# 276
+R a_n3011_461# 1359
+R a_n3374_461# 1343
+R a_n3470_95# 4324
+R a_n3542_461# 394
+R a_n3638_461# 251
+R a_n4133_461# 276
+R a_n4467_461# 1359
+R a_n4830_461# 1343
+C a_n4926_95#0 3.4
+R a_n4926_95# 4326
+R a_n4998_461# 394
+R a_n5094_461# 251
+R a_n5589_461# 276
+R a_n5923_461# 1359
+R a_n6286_461# 1343
+C a_n6382_95#0 4.3
+R a_n6382_95# 6359
+R a_n6454_461# 394
+R a_n6550_461# 251
+R a_n7933_461# 276
+R a_n8267_461# 1359
+R a_n8630_461# 1343
+R a_n8798_461# 394
+R a_n8894_461# 251
+R a_n9286_95# 2146
+C a_2580_n1791#0 2.6
+R a_2580_n1791# 7005
+R a_2672_n525# 4412
+R a_3024_95# 1603
+R a_2327_95# 5272
+R a_956_n525# 4324
+R a_n239_345# 2033
+C a_259_95#0 2.3
+R a_259_95# 5363
+R a_n239_n525# 4742
+R a_n591_345# 4824
+R a_n3500_69# 4110
+R a_n3596_351# 4747
+R a_n3668_69# 4825
+R a_n4956_69# 3677
+C a_n5052_351#0 2.4
+R a_n5052_351# 5276
+C a_n5124_69#0 2.1
+R a_n5124_69# 5370
+C a_n6412_69#0 3.0
+R a_n6412_69# 4182
+R a_n6508_351# 4360
+R a_n6580_69# 5356
+R a_n7549_n551# 4206
+R a_n7645_n293# 3581
+R a_n8684_223# 4643
+R a_n8852_351# 4768
+R a_n8924_69# 4855
+C a_n9234_69#0 6.5
+R a_n9234_69# 5213

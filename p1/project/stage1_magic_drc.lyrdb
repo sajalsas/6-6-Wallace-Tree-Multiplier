@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<report-database>
+ <description>SKY130 DRC runset (converted from magic)</description>
+ <original-file>stage1.gds</original-file>
+ <generator>magic drc listall why (converted by run_magic_drc.lym)</generator>
+ <top-cell>stage1</top-cell>
+ <tags>
+ </tags>
+ <categories>
+  <category>
+   <name>li.3</name>
+   <description>li.3 : min. li spacing outside or crossing areaid:ce : 0.17um</description>
+   <categories>
+   </categories>
+  </category>
+ </categories>
+ <cells>
+  <cell>
+   <name>stage1</name>
+   <variant/>
+   <layout-name/>
+   <references>
+   </references>
+  </cell>
+ </cells>
+ <items>
+  <item>
+   <tags/>
+   <category>'li.3'</category>
+   <cell>stage1</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>box: (-2.05,2.705;-1.97,3.215)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'li.3'</category>
+   <cell>stage1</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>box: (-2.22,2.875;-2.14,3.045)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'li.3'</category>
+   <cell>stage1</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>box: (-1.76,2.875;-1.71,3.045)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'li.3'</category>
+   <cell>stage1</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>box: (-1.93,2.705;-1.88,3.215)</value>
+   </values>
+  </item>
+ </items>
+</report-database>

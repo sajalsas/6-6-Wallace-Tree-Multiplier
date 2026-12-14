@@ -1,0 +1,140 @@
+// sch_path: /home/student/ee5311/project/simulation.sch
+//subckt simulation ( )
+x1 ( net2 net2 net2 net2 net2 net2 net3 net2 net1 net2 net2 net2 net2 net2 m0 m1 m2 m3 m4 m5 m6 m7 m8 m9 m10 m11 ) fs 
+V1 ( net2 GND ) vsource '1.8' 
+V2 ( net1 GND ) vsource 0 
+V3 ( net3 GND ) vsource '1.8' 
+//// begin user architecture code
+
+
+.control
+tran 100p 0.1n
+plot v(m0)
+plot v(m1)
+plot v(m2)
+plot v(m3)
+plot v(m4)
+plot v(m5)
+plot v(m6)
+plot v(m7)
+plot v(m8)
+plot v(m9)
+plot v(m10)
+plot v(m11)
+.endc
+
+//// end user architecture code
+//ends
+
+// expanding   symbol:  fs.sym # of pins=26
+// sym_path: /home/student/ee5311/project/fs.sym
+// sch_path: /home/student/ee5311/project/fs.sch
+subckt fs ( a0 a1 a2 a3 a4 a5 DVDD b0 DGND b1 b2 b3 b4 b5 m0 m1 m2 m3 m4 m5 m6 m7 m8 m9 m10 m11 )
+//.ipin a0
+//.ipin a1
+//.ipin a2
+//.ipin a3
+//.ipin a4
+//.ipin a5
+//.ipin b0
+//.ipin b1
+//.ipin b2
+//.ipin b3
+//.ipin b4
+//.ipin b5
+//.iopin DVDD
+//.iopin DGND
+//.opin m2
+//.opin m1
+//.opin m0
+//.opin m3
+//.opin m4
+//.opin m5
+//.opin m6
+//.opin m7
+//.opin m8
+//.opin m9
+//.opin m10
+//.opin m11
+ends 
+
+
+// expanding   symbol:  /home/student/ee5311/project/sch_sym_files/sch_sym_files/nand2.sym # of pins=5
+// sym_path: /home/student/ee5311/project/sch_sym_files/sch_sym_files/nand2.sym
+// sch_path: /home/student/ee5311/project/sch_sym_files/sch_sym_files/nand2.sch
+subckt nand2 ( )
+//.opin Y
+//.ipin A
+//.iopin DVDD
+//.iopin DGND
+//.ipin B
+ends 
+
+
+// expanding   symbol:  /home/student/ee5311/project/sch_sym_files/sch_sym_files/inv.sym # of pins=4
+// sym_path: /home/student/ee5311/project/sch_sym_files/sch_sym_files/inv.sym
+// sch_path: /home/student/ee5311/project/sch_sym_files/sch_sym_files/inv.sch
+subckt inv ( )
+//.opin Y
+//.ipin A
+//.iopin DVDD
+//.iopin DGND
+ends 
+
+
+// expanding   symbol:  /home/student/ee5311/project/sch_sym_files/sch_sym_files/fa.sym # of pins=7
+// sym_path: /home/student/ee5311/project/sch_sym_files/sch_sym_files/fa.sym
+// sch_path: /home/student/ee5311/project/sch_sym_files/sch_sym_files/fa.sch
+subckt fa ( )
+//.opin COUTB
+//.ipin CIN
+//.iopin DVDD
+//.iopin DGND
+//.opin SUMB
+//.ipin B
+//.ipin A
+ends 
+
+
+// expanding   symbol:  /home/student/ee5311/project/sch_sym_files/sch_sym_files/mux2.sym # of pins=6
+// sym_path: /home/student/ee5311/project/sch_sym_files/sch_sym_files/mux2.sym
+// sch_path: /home/student/ee5311/project/sch_sym_files/sch_sym_files/mux2.sch
+subckt mux2 ( )
+//.iopin DVDD
+//.iopin DGND
+//.ipin A0
+//.ipin A1
+//.ipin S
+//.opin X
+ends 
+
+
+// expanding   symbol:  /home/student/ee5311/project/sch_sym_files/sch_sym_files/nand4.sym # of pins=7
+// sym_path: /home/student/ee5311/project/sch_sym_files/sch_sym_files/nand4.sym
+// sch_path: /home/student/ee5311/project/sch_sym_files/sch_sym_files/nand4.sch
+subckt nand4 ( )
+//.opin Y
+//.ipin A
+//.iopin DVDD
+//.iopin DGND
+//.ipin B
+//.ipin C
+//.ipin D
+ends 
+
+
+// expanding   symbol:  /home/student/ee5311/project/sch_sym_files/sch_sym_files/xor2.sym # of pins=5
+// sym_path: /home/student/ee5311/project/sch_sym_files/sch_sym_files/xor2.sym
+// sch_path: /home/student/ee5311/project/sch_sym_files/sch_sym_files/xor2.sch
+subckt xor2 ( )
+//.iopin DVDD
+//.iopin DGND
+//.ipin A
+//.ipin B
+//.opin Y
+ends 
+
+ground GND 
+//// begin user architecture code
+model vsource vsource
+//// end user architecture code

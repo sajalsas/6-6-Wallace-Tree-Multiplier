@@ -1,0 +1,7 @@
+* NGSPICE file created from inv.ext - technology: sky130A
+
+.subckt inv
+X0 a_150_95# a_64_247# w_n38_309# w_n38_309# sky130_fd_pr__pfet_01v8 ad=0.26 pd=2.52 as=0.26 ps=2.52 w=1 l=0.15
+X1 a_150_95# a_64_247# a_68_95# a_68_95# sky130_fd_pr__nfet_01v8 ad=0.169 pd=1.82 as=0.169 ps=1.82 w=0.65 l=0.15
+.ends
+
