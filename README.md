@@ -181,7 +181,7 @@ The physical layout was verified through:
 
 **Sajal Kumar Singh**
 
-B.Tech – Electronics and Communication Engineering
+M.Tech – MVLSI
 
 IIT Madras
 
