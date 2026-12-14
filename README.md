@@ -49,18 +49,18 @@ The multiplier consists of three major stages:
 
 For two 6-bit operands:
 
-\[
-A=\sum_{i=0}^{5}a_i2^i,\quad
-B=\sum_{j=0}^{5}b_j2^j
-\]
+$$
+A = \sum_{i=0}^{5} a_i 2^i, \qquad
+B = \sum_{j=0}^{5} b_j 2^j
+$$
 
 The partial products are generated as:
 
-\[
-p_{i,j}=a_i\cdot b_j
-\]
+$$
+p_{i,j} = a_i \cdot b_j
+$$
 
-A total of 36 partial products are generated and arranged according to their binary weights.
+A total of **36 partial products** are generated and arranged according to their binary weights.
 
 ### 2. Wallace Tree Reduction
 
