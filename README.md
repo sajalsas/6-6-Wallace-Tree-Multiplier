@@ -183,7 +183,7 @@ The physical layout was verified through:
 
 B.Tech – Electronics and Communication Engineering
 
-Malaviya National Institute of Technology Jaipur
+IIT Madras
 
 **Course:** EE5311 – Digital IC Design
 
